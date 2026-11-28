@@ -8,67 +8,88 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4823436@vidiotsfoundation.org
-DTSTAMP:20261128T204500Z
-DTSTART;TZID=America/Los_Angeles:20261128T124500
-DTEND;TZID=America/Los_Angeles:20261128T144900
-SUMMARY:Fantasia on 35mm
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4823436/
-DESCRIPTION:Run time: 124 min | Format: 35mm Film | Rating: All Ages\n\nSer
- ies: 35mm Film\, Films for Everyone\, In the Eagle\n\nWalt Disney's timele
- ss masterpiece is a breathtaking extravaganza of sight and sound!\n\nTicke
- ts: https://vidiotsfoundation.org/purchase/4823436/\n\nDetails: https://vi
- diotsfoundation.org/movies/fantasia/
+UID:4883376@vidiotsfoundation.org
+DTSTAMP:20261128T203000Z
+DTSTART;TZID=America/Los_Angeles:20261128T123000
+DTEND;TZID=America/Los_Angeles:20261128T135200
+SUMMARY:Fatherland
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4883376/
+DESCRIPTION:Run time: 82 min | Format: Digital | Release year: 2026\n\nSeri
+ es: In the MUBI Microcinema\, Additional Shows\n\nSandra Hüller illuminat
+ es the screen in Pawel Pawlikowski's stunning and existential gem of famil
+ y\, fascism\, and Goethe in post-WWII Germany.\n\nTickets: https://vidiots
+ foundation.org/purchase/4883376/\n\nDetails: https://vidiotsfoundation.org
+ /movies/fatherland/
 END:VEVENT
 BEGIN:VEVENT
-UID:4823438@vidiotsfoundation.org
-DTSTAMP:20261129T001500Z
-DTSTART;TZID=America/Los_Angeles:20261128T161500
-DTEND;TZID=America/Los_Angeles:20261128T174500
-SUMMARY:Cléo from 5 to 7
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4823438/
-DESCRIPTION:Run time: 90 min | Format: Digital | Release year: 1962\n\nSeri
- es: In the Eagle\, TeenTix LA\n\nOne of the most delightful films of the F
- rench New Wave\, iconic filmmaker Agnès Varda eloquently captures Paris i
- n the sixties with this real-time portrait of a singer set adrift in the c
- ity.\n\nTickets: https://vidiotsfoundation.org/purchase/4823438/\n\nDetail
- s: https://vidiotsfoundation.org/movies/cleo-from-5-to-7/
+UID:4883378@vidiotsfoundation.org
+DTSTAMP:20261128T230000Z
+DTSTART;TZID=America/Los_Angeles:20261128T150000
+DTEND;TZID=America/Los_Angeles:20261128T171100
+SUMMARY:Wildwood
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4883378/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 131 min | 
+ Format: Digital | Rating: PG-13\n\nSeries: In the MUBI Microcinema\, Addit
+ ional Shows\n\nA handmade stop-motion sweeping adventure about love\, sacr
+ ifice\, and the magic that reveals itself when we dare to look beyond the 
+ familiar.\n\nTickets: https://vidiotsfoundation.org/purchase/4883378/\n\nD
+ etails: https://vidiotsfoundation.org/movies/wildwood/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:4815432@vidiotsfoundation.org
-DTSTAMP:20261129T030000Z
-DTSTART;TZID=America/Los_Angeles:20261128T190000
-DTEND;TZID=America/Los_Angeles:20261128T205300
-SUMMARY:Twister
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4815432/
-DESCRIPTION:Run time: 113 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\n\nMore fun than an airborne cow\, with the perfect delirious
-  blend of thrills and schmaltz\, this is one high-flying adventure that re
- ally gets off the ground — and stays there!\n\nTickets: https://vidiotsf
- oundation.org/purchase/4815432/\n\nDetails: https://vidiotsfoundation.org/
- movies/twister/
+UID:4883382@vidiotsfoundation.org
+DTSTAMP:20261129T021500Z
+DTSTART;TZID=America/Los_Angeles:20261128T181500
+DTEND;TZID=America/Los_Angeles:20261128T193700
+SUMMARY:Fatherland
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4883382/
+DESCRIPTION:Run time: 82 min | Format: Digital | Release year: 2026\n\nSeri
+ es: In the MUBI Microcinema\, Additional Shows\n\nSandra Hüller illuminat
+ es the screen in Pawel Pawlikowski's stunning and existential gem of famil
+ y\, fascism\, and Goethe in post-WWII Germany.\n\nTickets: https://vidiots
+ foundation.org/purchase/4883382/\n\nDetails: https://vidiotsfoundation.org
+ /movies/fatherland/
 END:VEVENT
 BEGIN:VEVENT
-UID:4823440@vidiotsfoundation.org
-DTSTAMP:20261129T054500Z
-DTSTART;TZID=America/Los_Angeles:20261128T214500
-DTEND;TZID=America/Los_Angeles:20261128T235900
-SUMMARY:Oldboy
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4823440/
-DESCRIPTION:Run time: 134 min | Format: 4K Digital | Rating: R | Release ye
- ar: 2003\n\nSeries: In the Eagle\n\nOne of the greatest - and most twisted
-  - revenge thrillers of all time\, this visceral thrill ride from Park Cha
- n-wook never gets old\, restored and remastered in 4K.\n\nTickets: https:/
- /vidiotsfoundation.org/purchase/4823440/\n\nDetails: https://vidiotsfounda
- tion.org/movies/oldboy/
+UID:4883383@vidiotsfoundation.org
+DTSTAMP:20261129T044500Z
+DTSTART;TZID=America/Los_Angeles:20261128T204500
+DTEND;TZID=America/Los_Angeles:20261128T233900
+SUMMARY:You Can See Everything
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4883383/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 174 min | 
+ Format: Digital | Rating: R\n\nSeries: In the MUBI Microcinema\, Additiona
+ l Shows\, Groundbreaking Non-Fiction\n\nJoin us in the microcinema for the
+  documentary event of the year - Nathan Fielder and Lance Oppenheim's mind
+ -blowing portrait of disgraced tech CEO Elizabeth Holmes\, and a post-mode
+ rn look at what money and the pursuit of entertainment can do to the truth
+ .\n\nTickets: https://vidiotsfoundation.org/purchase/4883383/\n\nDetails: 
+ https://vidiotsfoundation.org/movies/you-can-see-everything/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:4883399@vidiotsfoundation.org
+DTSTAMP:20261129T204500Z
+DTSTART;TZID=America/Los_Angeles:20261129T124500
+DTEND;TZID=America/Los_Angeles:20261129T140700
+SUMMARY:Fatherland
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4883399/
+DESCRIPTION:Run time: 82 min | Format: Digital | Release year: 2026\n\nSeri
+ es: In the MUBI Microcinema\, Additional Shows\n\nSandra Hüller illuminat
+ es the screen in Pawel Pawlikowski's stunning and existential gem of famil
+ y\, fascism\, and Goethe in post-WWII Germany.\n\nTickets: https://vidiots
+ foundation.org/purchase/4883399/\n\nDetails: https://vidiotsfoundation.org
+ /movies/fatherland/
 END:VEVENT
 BEGIN:VEVENT
 UID:4843402@vidiotsfoundation.org
@@ -88,6 +109,22 @@ DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 102 min |
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:4883397@vidiotsfoundation.org
+DTSTAMP:20261129T231500Z
+DTSTART;TZID=America/Los_Angeles:20261129T151500
+DTEND;TZID=America/Los_Angeles:20261129T172600
+SUMMARY:Wildwood
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4883397/
+DESCRIPTION:Run time: 131 min | Format: Digital | Rating: PG-13\n\nSeries: 
+ In the MUBI Microcinema\, Additional Shows\n\nA handmade stop-motion sweep
+ ing adventure about love\, sacrifice\, and the magic that reveals itself w
+ hen we dare to look beyond the familiar.\n\nTickets: https://vidiotsfounda
+ tion.org/purchase/4883397/\n\nDetails: https://vidiotsfoundation.org/movie
+ s/wildwood/
+END:VEVENT
+BEGIN:VEVENT
 UID:4843406@vidiotsfoundation.org
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=America/Los_Angeles:20261129T160000
@@ -102,6 +139,25 @@ DESCRIPTION:Run time: 113 min | Format: 35mm Film\n\nSeries: In the Eagle\,
  f crime cinema that's still as entertaining and influential as ever.\n\nTi
  ckets: https://vidiotsfoundation.org/purchase/4843406/\n\nDetails: https:/
  /vidiotsfoundation.org/movies/the-asphalt-jungle/
+END:VEVENT
+BEGIN:VEVENT
+UID:4883400@vidiotsfoundation.org
+DTSTAMP:20261130T023000Z
+DTSTART;TZID=America/Los_Angeles:20261129T183000
+DTEND;TZID=America/Los_Angeles:20261129T212400
+SUMMARY:You Can See Everything
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4883400/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 174 min | 
+ Format: Digital | Rating: R\n\nSeries: In the MUBI Microcinema\, Additiona
+ l Shows\, Groundbreaking Non-Fiction\n\nJoin us in the microcinema for the
+  documentary event of the year - Nathan Fielder and Lance Oppenheim's mind
+ -blowing portrait of disgraced tech CEO Elizabeth Holmes\, and a post-mode
+ rn look at what money and the pursuit of entertainment can do to the truth
+ .\n\nTickets: https://vidiotsfoundation.org/purchase/4883400/\n\nDetails: 
+ https://vidiotsfoundation.org/movies/you-can-see-everything/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:4843407@vidiotsfoundation.org
@@ -360,6 +416,24 @@ DESCRIPTION:Run time: 122 min | Format: 35mm Film\n\nSeries: 35mm Film\, In
  -place-in-the-sun/
 END:VEVENT
 BEGIN:VEVENT
+UID:4997996@vidiotsfoundation.org
+DTSTAMP:20261207T001500Z
+DTSTART;TZID=America/Los_Angeles:20261206T161500
+DTEND;TZID=America/Los_Angeles:20261206T190900
+SUMMARY:You Can See Everything
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4997996/
+DESCRIPTION:Run time: 174 min | Format: Digital | Rating: R\n\nSeries: In t
+ he MUBI Microcinema\, Additional Shows\, Groundbreaking Non-Fiction\n\nJoi
+ n us in the microcinema for the documentary event of the year - Nathan Fie
+ lder and Lance Oppenheim's mind-blowing portrait of disgraced tech CEO Eli
+ zabeth Holmes\, and a post-modern look at what money and the pursuit of en
+ tertainment can do to the truth.\n\nTickets: https://vidiotsfoundation.org
+ /purchase/4997996/\n\nDetails: https://vidiotsfoundation.org/movies/you-ca
+ n-see-everything/
+END:VEVENT
+BEGIN:VEVENT
 UID:4918268@vidiotsfoundation.org
 DTSTAMP:20261207T030000Z
 DTSTART;TZID=America/Los_Angeles:20261206T190000
@@ -393,6 +467,24 @@ DESCRIPTION:Run time: 91 min | Format: Digital\n\nSeries: Additional Shows\
  e Producer Lydia Storie in conversation with Dawn-Lyen Gardner after the D
  ecember 3rd screening!\n\nTickets: https://vidiotsfoundation.org/purchase/
  4997997/\n\nDetails: https://vidiotsfoundation.org/movies/take-me-home/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007801@vidiotsfoundation.org
+DTSTAMP:20261209T030000Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T215400
+SUMMARY:You Can See Everything
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007801/
+DESCRIPTION:Run time: 174 min | Format: Digital | Rating: R\n\nSeries: In t
+ he MUBI Microcinema\, Additional Shows\, Groundbreaking Non-Fiction\n\nJoi
+ n us in the microcinema for the documentary event of the year - Nathan Fie
+ lder and Lance Oppenheim's mind-blowing portrait of disgraced tech CEO Eli
+ zabeth Holmes\, and a post-modern look at what money and the pursuit of en
+ tertainment can do to the truth.\n\nTickets: https://vidiotsfoundation.org
+ /purchase/5007801/\n\nDetails: https://vidiotsfoundation.org/movies/you-ca
+ n-see-everything/
 END:VEVENT
 BEGIN:VEVENT
 UID:5003316@vidiotsfoundation.org
@@ -1291,117 +1383,66 @@ DESCRIPTION:Run time: 110 min | Format: Digital\n\nSeries: In the Eagle\n\n
  rd/
 END:VEVENT
 BEGIN:VEVENT
-UID:4883353@vidiotsfoundation.org
-DTSTAMP:20261127T200000Z
-DTSTART;TZID=America/Los_Angeles:20261127T120000
-DTEND;TZID=America/Los_Angeles:20261127T141100
-SUMMARY:Wildwood
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4883353/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 131 min | 
- Format: Digital | Rating: PG-13\n\nSeries: Additional Shows\, In the MUBI 
- Microcinema\n\nA handmade stop-motion sweeping adventure about love\, sacr
- ifice\, and the magic that reveals itself when we dare to look beyond the 
- familiar.\n\nTickets: https://vidiotsfoundation.org/purchase/4883353/\n\nD
- etails: https://vidiotsfoundation.org/movies/wildwood/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4815404@vidiotsfoundation.org
-DTSTAMP:20261127T203000Z
-DTSTART;TZID=America/Los_Angeles:20261127T123000
-DTEND;TZID=America/Los_Angeles:20261127T141300
-SUMMARY:Singin’ in the Rain
+UID:4823436@vidiotsfoundation.org
+DTSTAMP:20261128T204500Z
+DTSTART;TZID=America/Los_Angeles:20261128T124500
+DTEND;TZID=America/Los_Angeles:20261128T144900
+SUMMARY:Fantasia on 35mm
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4815404/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 103 min | 
- Format: Digital\n\nSeries: In the Eagle\n\nArguably the greatest movie mus
- ical ever made\, and considered by many to be one of the greatest films of
-  all time\, Singin' in the Rain remains a singular masterpiece of music\, 
- comedy\, romance\, and dance\, set against a breathtaking Technicolor back
- drop of imagination and artistry.\n\nTickets: https://vidiotsfoundation.or
- g/purchase/4815404/\n\nDetails: https://vidiotsfoundation.org/movies/singi
- n-in-the-rain/
-STATUS:TENTATIVE
+URL:https://vidiotsfoundation.org/purchase/4823436/
+DESCRIPTION:Run time: 124 min | Format: 35mm Film | Rating: All Ages\n\nSer
+ ies: 35mm Film\, Films for Everyone\, In the Eagle\n\nWalt Disney's timele
+ ss masterpiece is a breathtaking extravaganza of sight and sound!\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/4823436/\n\nDetails: https://vi
+ diotsfoundation.org/movies/fantasia/
 END:VEVENT
 BEGIN:VEVENT
-UID:4883355@vidiotsfoundation.org
-DTSTAMP:20261127T231500Z
-DTSTART;TZID=America/Los_Angeles:20261127T151500
-DTEND;TZID=America/Los_Angeles:20261127T163700
-SUMMARY:Fatherland
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4883355/
-DESCRIPTION:Run time: 82 min | Format: Digital | Release year: 2026\n\nSeri
- es: Additional Shows\, In the MUBI Microcinema\n\nSandra Hüller illuminat
- es the screen in Pawel Pawlikowski's stunning and existential gem of famil
- y\, fascism\, and Goethe in post-WWII Germany.\n\nTickets: https://vidiots
- foundation.org/purchase/4883355/\n\nDetails: https://vidiotsfoundation.org
- /movies/fatherland/
-END:VEVENT
-BEGIN:VEVENT
-UID:4815405@vidiotsfoundation.org
-DTSTAMP:20261127T233000Z
-DTSTART;TZID=America/Los_Angeles:20261127T153000
-DTEND;TZID=America/Los_Angeles:20261127T174600
-SUMMARY:North by Northwest
+UID:4823438@vidiotsfoundation.org
+DTSTAMP:20261129T001500Z
+DTSTART;TZID=America/Los_Angeles:20261128T161500
+DTEND;TZID=America/Los_Angeles:20261128T174500
+SUMMARY:Cléo from 5 to 7
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4815405/
-DESCRIPTION:Run time: 136 min | Format: Digital\n\nSeries: In the Eagle\, R
- emembering Eva Marie Saint\, TeenTix LA\n\nThe ultimate Hitchcock thrill r
- ide starring a luminous Eva Marie Saint!\n\nTickets: https://vidiotsfounda
- tion.org/purchase/4815405/\n\nDetails: https://vidiotsfoundation.org/movie
- s/north-by-northwest/
+URL:https://vidiotsfoundation.org/purchase/4823438/
+DESCRIPTION:Run time: 90 min | Format: Digital | Release year: 1962\n\nSeri
+ es: In the Eagle\, TeenTix LA\n\nOne of the most delightful films of the F
+ rench New Wave\, iconic filmmaker Agnès Varda eloquently captures Paris i
+ n the sixties with this real-time portrait of a singer set adrift in the c
+ ity.\n\nTickets: https://vidiotsfoundation.org/purchase/4823438/\n\nDetail
+ s: https://vidiotsfoundation.org/movies/cleo-from-5-to-7/
 END:VEVENT
 BEGIN:VEVENT
-UID:4883373@vidiotsfoundation.org
-DTSTAMP:20261128T020000Z
-DTSTART;TZID=America/Los_Angeles:20261127T180000
-DTEND;TZID=America/Los_Angeles:20261127T192200
-SUMMARY:Fatherland
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4883373/
-DESCRIPTION:Run time: 82 min | Format: Digital | Release year: 2026\n\nSeri
- es: Additional Shows\, In the MUBI Microcinema\n\nSandra Hüller illuminat
- es the screen in Pawel Pawlikowski's stunning and existential gem of famil
- y\, fascism\, and Goethe in post-WWII Germany.\n\nTickets: https://vidiots
- foundation.org/purchase/4883373/\n\nDetails: https://vidiotsfoundation.org
- /movies/fatherland/
-END:VEVENT
-BEGIN:VEVENT
-UID:4815406@vidiotsfoundation.org
-DTSTAMP:20261128T030000Z
-DTSTART;TZID=America/Los_Angeles:20261127T190000
-DTEND;TZID=America/Los_Angeles:20261127T204400
-SUMMARY:Desperately Seeking Susan
+UID:4815432@vidiotsfoundation.org
+DTSTAMP:20261129T030000Z
+DTSTART;TZID=America/Los_Angeles:20261128T190000
+DTEND;TZID=America/Los_Angeles:20261128T205300
+SUMMARY:Twister
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4815406/
-DESCRIPTION:Run time: 104 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\n\nSusan Seidelman's fresh and stylish New York fairy tale - 
- with an effervescent young Madonna in her first film role - is the fun 80s
-  romp you need this Black Friday!\n\nTickets: https://vidiotsfoundation.or
- g/purchase/4815406/\n\nDetails: https://vidiotsfoundation.org/movies/despe
- rately-seeking-susan/
+URL:https://vidiotsfoundation.org/purchase/4815432/
+DESCRIPTION:Run time: 113 min | Format: Digital | Rating: PG-13\n\nSeries: 
+ In the Eagle\n\nMore fun than an airborne cow\, with the perfect delirious
+  blend of thrills and schmaltz\, this is one high-flying adventure that re
+ ally gets off the ground — and stays there!\n\nTickets: https://vidiotsf
+ oundation.org/purchase/4815432/\n\nDetails: https://vidiotsfoundation.org/
+ movies/twister/
 END:VEVENT
 BEGIN:VEVENT
-UID:4815407@vidiotsfoundation.org
-DTSTAMP:20261128T054500Z
-DTSTART;TZID=America/Los_Angeles:20261127T214500
-DTEND;TZID=America/Los_Angeles:20261127T232700
-SUMMARY:Enter the Dragon
+UID:4823440@vidiotsfoundation.org
+DTSTAMP:20261129T054500Z
+DTSTART;TZID=America/Los_Angeles:20261128T214500
+DTEND;TZID=America/Los_Angeles:20261128T235900
+SUMMARY:Oldboy
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4815407/
-DESCRIPTION:Run time: 102 min | Format: Digital | Rating: R\n\nSeries: In t
- he Eagle\, TeenTix LA\n\nBruce Lee kicks all the ass in the ultimate marti
- al arts action masterpiece!\n\nTickets: https://vidiotsfoundation.org/purc
- hase/4815407/\n\nDetails: https://vidiotsfoundation.org/movies/enter-the-d
- ragon/
+URL:https://vidiotsfoundation.org/purchase/4823440/
+DESCRIPTION:Run time: 134 min | Format: 4K Digital | Rating: R | Release ye
+ ar: 2003\n\nSeries: In the Eagle\n\nOne of the greatest - and most twisted
+  - revenge thrillers of all time\, this visceral thrill ride from Park Cha
+ n-wook never gets old\, restored and remastered in 4K.\n\nTickets: https:/
+ /vidiotsfoundation.org/purchase/4823440/\n\nDetails: https://vidiotsfounda
+ tion.org/movies/oldboy/
 END:VEVENT
 END:VCALENDAR
