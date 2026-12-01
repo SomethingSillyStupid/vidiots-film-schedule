@@ -8,42 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4883400@vidiotsfoundation.org
-DTSTAMP:20261130T023000Z
-DTSTART;TZID=America/Los_Angeles:20261129T183000
-DTEND;TZID=America/Los_Angeles:20261129T212400
-SUMMARY:You Can See Everything
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4883400/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 174 min | 
- Format: Digital | Rating: R\n\nSeries: Additional Shows\, Groundbreaking N
- on-Fiction\, In the MUBI Microcinema\n\nJoin us in the microcinema for the
-  documentary event of the year - Nathan Fielder and Lance Oppenheim's mind
- -blowing portrait of disgraced tech CEO Elizabeth Holmes\, and a post-mode
- rn look at what money and the pursuit of entertainment can do to the truth
- .\n\nTickets: https://vidiotsfoundation.org/purchase/4883400/\n\nDetails: 
- https://vidiotsfoundation.org/movies/you-can-see-everything/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4933638@vidiotsfoundation.org
-DTSTAMP:20261201T033000Z
-DTSTART;TZID=America/Los_Angeles:20261130T193000
-DTEND;TZID=America/Los_Angeles:20261130T214700
-SUMMARY:Dune
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4933638/
-DESCRIPTION:Run time: 137 min | Format: Digital | Rating: PG-13\n\nSeries: 
- Doors Open at 6\, In the Eagle\, Remembering Sir Patrick Stewart\n\nA worl
- d beyond your experience\, beyond your imagination.\nVidiots remembers eve
- ryone's interstellar Captain\, the great Patrick Stewart with a special sc
- reening of David Lynch's epic space opera Dune !\n\nTickets: https://vidio
- tsfoundation.org/purchase/4933638/\n\nDetails: https://vidiotsfoundation.o
- rg/movies/dune/
-END:VEVENT
-BEGIN:VEVENT
 UID:4964612@vidiotsfoundation.org
 DTSTAMP:20261204T030000Z
 DTSTART;TZID=America/Los_Angeles:20261203T190000
@@ -71,11 +35,11 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4998209/
 DESCRIPTION:Run time: 76 min | Format: Digital | Release year: 1966\n\nSeri
- es: Doors Open at 6\, In the Eagle\n\nAn audacious and gleeful shock to th
- e system\, Věra Chytilová's Czech New Wave masterpiece is punk as f*&k\,
-  but also as sweet\, goofy\, and girly as the name would imply.\n\nTickets
- : https://vidiotsfoundation.org/purchase/4998209/\n\nDetails: https://vidi
- otsfoundation.org/movies/daisies/
+ es: Doors Open at 6\, In the Eagle\, TeenTix LA\n\nAn audacious and gleefu
+ l shock to the system\, Věra Chytilová's Czech New Wave masterpiece is p
+ unk as f*&k\, but also as sweet\, goofy\, and girly as the name would impl
+ y.\n\nTickets: https://vidiotsfoundation.org/purchase/4998209/\n\nDetails:
+  https://vidiotsfoundation.org/movies/daisies/
 END:VEVENT
 BEGIN:VEVENT
 UID:4941362@vidiotsfoundation.org
@@ -259,12 +223,12 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918267/
 DESCRIPTION:Run time: 122 min | Format: 35mm Film\n\nSeries: 35mm Film\, In
-  the Eagle\, Special Guests in Attendance\n\nWe’re excited to welcome ba
- ck our Founding Member and forever bestie Author/ Film Historian/ Podcaste
- r Karina Longworth for screening of George Stevens' Oscar-winning true cri
- me romantic drama A Place in the Sun!\n\nTickets: https://vidiotsfoundatio
- n.org/purchase/4918267/\n\nDetails: https://vidiotsfoundation.org/movies/a
- -place-in-the-sun/
+  the Eagle\, Special Guests in Attendance\, TeenTix LA\n\nWe’re excited 
+ to welcome back our Founding Member and forever bestie Author/ Film Histor
+ ian/ Podcaster Karina Longworth for screening of George Stevens' Oscar-win
+ ning true crime romantic drama A Place in the Sun!\n\nTickets: https://vid
+ iotsfoundation.org/purchase/4918267/\n\nDetails: https://vidiotsfoundation
+ .org/movies/a-place-in-the-sun/
 END:VEVENT
 BEGIN:VEVENT
 UID:4997996@vidiotsfoundation.org
@@ -423,10 +387,10 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918280/
 DESCRIPTION:Run time: 103 min | Format: 35mm Film | Rating: PG-13\n\nSeries
- : 35mm Film\, In the Eagle\n\nTwo of our favorite curmudgeons are teaming 
- up for a comedy that's equal parts snark and feel-good fun!\n\nTickets: ht
- tps://vidiotsfoundation.org/purchase/4918280/\n\nDetails: https://vidiotsf
- oundation.org/movies/grumpy-old-men/
+ : 35mm Film\, In the Eagle\, TeenTix LA\n\nTwo of our favorite curmudgeons
+  are teaming up for a comedy that's equal parts snark and feel-good fun!\n
+ \nTickets: https://vidiotsfoundation.org/purchase/4918280/\n\nDetails: htt
+ ps://vidiotsfoundation.org/movies/grumpy-old-men/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918281@vidiotsfoundation.org
@@ -471,11 +435,12 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4912777/
 DESCRIPTION:Run time: 95 min | Format: Digital\n\nSeries: Community Partner
- s\, In the Eagle\, Live DJ Set\n\nJoin Vidiots and community partners El C
- ine and The Hello Stranger Foundation for a special screening of the docum
- entary Dolores in celebration of the life and legacy of Chicana labor acti
- vist Dolores Huerta .\n\nTickets: https://vidiotsfoundation.org/purchase/4
- 912777/\n\nDetails: https://vidiotsfoundation.org/movies/dolores/
+ s\, In the Eagle\, Live DJ Set\, TeenTix LA\n\nJoin Vidiots and community 
+ partners El Cine and The Hello Stranger Foundation for a special screening
+  of the documentary Dolores in celebration of the life and legacy of Chica
+ na labor activist Dolores Huerta .\nCome early for a live DJ Set from DJ J
+ oey T from 2:30-3:30pm!\n\nTickets: https://vidiotsfoundation.org/purchase
+ /4912777/\n\nDetails: https://vidiotsfoundation.org/movies/dolores/
 END:VEVENT
 BEGIN:VEVENT
 UID:5007760@vidiotsfoundation.org
@@ -605,10 +570,10 @@ SUMMARY:Coming to America
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918291/
-DESCRIPTION:Run time: 117 min | Format: Digital\n\nSeries: In the Eagle\n\n
- Join us all the way from Zamunda for one of the funniest movies ever made!
- \n\nTickets: https://vidiotsfoundation.org/purchase/4918291/\n\nDetails: h
- ttps://vidiotsfoundation.org/movies/coming-to-america/
+DESCRIPTION:Run time: 117 min | Format: Digital\n\nSeries: In the Eagle\, T
+ eenTix LA\n\nJoin us all the way from Zamunda for one of the funniest movi
+ es ever made!\n\nTickets: https://vidiotsfoundation.org/purchase/4918291/\
+ n\nDetails: https://vidiotsfoundation.org/movies/coming-to-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:5007535@vidiotsfoundation.org
@@ -775,10 +740,10 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918310/
 DESCRIPTION:Run time: 99 min | Format: Digital | Rating: R\n\nSeries: In th
- e Eagle\n\nPark Chan-Wook's sensorial and sensual thriller with a quiet el
- egant subversion that will sneak under your skin and chill you down to the
-  bone.\n\nTickets: https://vidiotsfoundation.org/purchase/4918310/\n\nDeta
- ils: https://vidiotsfoundation.org/movies/stoker/
+ e Eagle\, TeenTix LA\n\nPark Chan-Wook's sensorial and sensual thriller wi
+ th a quiet elegant subversion that will sneak under your skin and chill yo
+ u down to the bone.\n\nTickets: https://vidiotsfoundation.org/purchase/491
+ 8310/\n\nDetails: https://vidiotsfoundation.org/movies/stoker/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918311@vidiotsfoundation.org
@@ -790,10 +755,10 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918311/
 DESCRIPTION:Run time: 96 min | Format: Digital | Rating: All Ages\n\nSeries
- : Films for Everyone\, In the Eagle\n\nCapture the spirit of Christmas wit
- h this timeless classic!\n\nTickets: https://vidiotsfoundation.org/purchas
- e/4918311/\n\nDetails: https://vidiotsfoundation.org/movies/miracle-on-34t
- h-street/
+ : Films for Everyone\, In the Eagle\, TeenTix LA\n\nCapture the spirit of 
+ Christmas with this timeless classic!\n\nTickets: https://vidiotsfoundatio
+ n.org/purchase/4918311/\n\nDetails: https://vidiotsfoundation.org/movies/m
+ iracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918312@vidiotsfoundation.org
@@ -805,9 +770,9 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918312/
 DESCRIPTION:Run time: 142 min | Format: Digital | Rating: PG\n\nSeries: Fil
- ms for Everyone\, In the Eagle\n\nWhat if Peter Pan grew up?\n\nTickets: h
- ttps://vidiotsfoundation.org/purchase/4918312/\n\nDetails: https://vidiots
- foundation.org/movies/hook/
+ ms for Everyone\, In the Eagle\, TeenTix LA\n\nWhat if Peter Pan grew up?\
+ n\nTickets: https://vidiotsfoundation.org/purchase/4918312/\n\nDetails: ht
+ tps://vidiotsfoundation.org/movies/hook/
 END:VEVENT
 BEGIN:VEVENT
 UID:5007711@vidiotsfoundation.org
@@ -840,11 +805,12 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918322/
 DESCRIPTION:Run time: 132 min | Format: Digital | Rating: PG\n\nSeries: In 
- the Eagle\n\nGet ready for an emotional powerhouse when iconic diva Barbra
-  Streisand stands behind the camera for the first time as director and in 
- front of it for the first time in drag in this moving story of gender\, tr
- adition\, and forbidden romance.\n\nTickets: https://vidiotsfoundation.org
- /purchase/4918322/\n\nDetails: https://vidiotsfoundation.org/movies/yentl/
+ the Eagle\, TeenTix LA\n\nGet ready for an emotional powerhouse when iconi
+ c diva Barbra Streisand stands behind the camera for the first time as dir
+ ector and in front of it for the first time in drag in this moving story o
+ f gender\, tradition\, and forbidden romance.\n\nTickets: https://vidiotsf
+ oundation.org/purchase/4918322/\n\nDetails: https://vidiotsfoundation.org/
+ movies/yentl/
 END:VEVENT
 BEGIN:VEVENT
 UID:5007712@vidiotsfoundation.org
@@ -872,12 +838,12 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918324/
 DESCRIPTION:Run time: 126 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\n\nFire up the batmobile and set your sights on Gotham City f
- or Tim Burton's second sinister and campy installment of the Batman franch
- ise featuring two of our favorite villains - Danny DeVito as the Penguin a
- nd Michelle Pfeiffer's phenomenally feline turn as Catwoman!\n\nTickets: h
- ttps://vidiotsfoundation.org/purchase/4918324/\n\nDetails: https://vidiots
- foundation.org/movies/batman-returns/
+ In the Eagle\, TeenTix LA\n\nFire up the batmobile and set your sights on 
+ Gotham City for Tim Burton's second sinister and campy installment of the 
+ Batman franchise featuring two of our favorite villains - Danny DeVito as 
+ the Penguin and Michelle Pfeiffer's phenomenally feline turn as Catwoman!\
+ n\nTickets: https://vidiotsfoundation.org/purchase/4918324/\n\nDetails: ht
+ tps://vidiotsfoundation.org/movies/batman-returns/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918326@vidiotsfoundation.org
@@ -919,9 +885,9 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918327/
 DESCRIPTION:Run time: 130 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\n\nAll you have to do is dream.\n\nTickets: https://vidiotsfo
- undation.org/purchase/4918327/\n\nDetails: https://vidiotsfoundation.org/m
- ovies/dreamgirls/
+ In the Eagle\, TeenTix LA\n\nAll you have to do is dream.\n\nTickets: http
+ s://vidiotsfoundation.org/purchase/4918327/\n\nDetails: https://vidiotsfou
+ ndation.org/movies/dreamgirls/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918332@vidiotsfoundation.org
@@ -1023,9 +989,9 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4914090/
 DESCRIPTION:Run time: 75 min | Format: Digital | Rating: All Ages\n\nSeries
- : Films for Everyone\, In the Eagle\n\nWe're all mad here!\n\nTickets: htt
- ps://vidiotsfoundation.org/purchase/4914090/\n\nDetails: https://vidiotsfo
- undation.org/movies/alice-in-wonderland/
+ : Films for Everyone\, In the Eagle\, TeenTix LA\n\nWe're all mad here!\n\
+ nTickets: https://vidiotsfoundation.org/purchase/4914090/\n\nDetails: http
+ s://vidiotsfoundation.org/movies/alice-in-wonderland/
 END:VEVENT
 BEGIN:VEVENT
 UID:4914089@vidiotsfoundation.org
@@ -1036,10 +1002,10 @@ SUMMARY:The Apartment
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4914089/
-DESCRIPTION:Run time: 125 min | Format: Digital\n\nSeries: In the Eagle\n\n
- Join us for this adorably romantic classic from Billy Wilder!\n\nTickets: 
- https://vidiotsfoundation.org/purchase/4914089/\n\nDetails: https://vidiot
- sfoundation.org/movies/the-apartment/
+DESCRIPTION:Run time: 125 min | Format: Digital\n\nSeries: In the Eagle\, T
+ eenTix LA\n\nJoin us for this adorably romantic classic from Billy Wilder!
+ \n\nTickets: https://vidiotsfoundation.org/purchase/4914089/\n\nDetails: h
+ ttps://vidiotsfoundation.org/movies/the-apartment/
 END:VEVENT
 BEGIN:VEVENT
 UID:4914076@vidiotsfoundation.org
@@ -1132,11 +1098,11 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4933226/
 DESCRIPTION:Run time: 143 min | Format: Digital | Rating: PG\n\nSeries: Fil
- ms for Everyone\, In the Eagle\n\nFollow Vidiots through the wardrobe for 
- this fantastical and lush adaptation of the beloved C.S. Lewis novel!\n\nT
- ickets: https://vidiotsfoundation.org/purchase/4933226/\n\nDetails: https:
- //vidiotsfoundation.org/movies/the-chronicles-of-narnia-the-lion-the-witch
- -and-the-wardrobe/
+ ms for Everyone\, In the Eagle\, TeenTix LA\n\nFollow Vidiots through the 
+ wardrobe for this fantastical and lush adaptation of the beloved C.S. Lewi
+ s novel!\n\nTickets: https://vidiotsfoundation.org/purchase/4933226/\n\nDe
+ tails: https://vidiotsfoundation.org/movies/the-chronicles-of-narnia-the-l
+ ion-the-witch-and-the-wardrobe/
 END:VEVENT
 BEGIN:VEVENT
 UID:4933227@vidiotsfoundation.org
@@ -1163,11 +1129,11 @@ SUMMARY:Ocean’s Eleven (1960)
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4933256/
-DESCRIPTION:Run time: 127 min | Format: Digital\n\nSeries: In the Eagle\n\n
- Get ready to steal all of Las Vegas with the original Rat Pack in this gen
- re-defining hep cat heist movie!\n\nTickets: https://vidiotsfoundation.org
- /purchase/4933256/\n\nDetails: https://vidiotsfoundation.org/movies/oceans
- -eleven-1960/
+DESCRIPTION:Run time: 127 min | Format: Digital\n\nSeries: In the Eagle\, T
+ eenTix LA\n\nGet ready to steal all of Las Vegas with the original Rat Pac
+ k in this genre-defining hep cat heist movie!\n\nTickets: https://vidiotsf
+ oundation.org/purchase/4933256/\n\nDetails: https://vidiotsfoundation.org/
+ movies/oceans-eleven-1960/
 END:VEVENT
 BEGIN:VEVENT
 UID:4942966@vidiotsfoundation.org
@@ -1232,5 +1198,22 @@ DESCRIPTION:Run time: 110 min | Format: Digital\n\nSeries: In the Eagle\n\n
  diots and Norma Desmond!\n\nTickets: https://vidiotsfoundation.org/purchas
  e/4933287/\n\nDetails: https://vidiotsfoundation.org/movies/sunset-bouleva
  rd/
+END:VEVENT
+BEGIN:VEVENT
+UID:4933638@vidiotsfoundation.org
+DTSTAMP:20261201T033000Z
+DTSTART;TZID=America/Los_Angeles:20261130T193000
+DTEND;TZID=America/Los_Angeles:20261130T214700
+SUMMARY:Dune
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4933638/
+DESCRIPTION:Run time: 137 min | Format: Digital | Rating: PG-13\n\nSeries: 
+ Doors Open at 6\, In the Eagle\, Remembering Sir Patrick Stewart\n\nA worl
+ d beyond your experience\, beyond your imagination.\nVidiots remembers eve
+ ryone's interstellar Captain\, the great Patrick Stewart with a special sc
+ reening of David Lynch's epic space opera Dune !\n\nTickets: https://vidio
+ tsfoundation.org/purchase/4933638/\n\nDetails: https://vidiotsfoundation.o
+ rg/movies/dune/
 END:VEVENT
 END:VCALENDAR
