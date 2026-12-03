@@ -16,14 +16,17 @@ SUMMARY:Take Me Home
 LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
   CA 90041
 URL:https://vidiotsfoundation.org/purchase/4964612/
-DESCRIPTION:Run time: 91 min | Format: Digital\n\nSeries: Additional Shows\
- , In the MUBI Microcinema\, Special Guests in Attendance\n\nJoin us in the
-  microcinema for Liz Sargent’s powerful and intimate debut drama examine
- s the shifting demands placed on a unique — and uniquely challenged — 
- family in a Florida suburb.\nWith Writer/Director Liz Sargent and Executiv
- e Producer Lydia Storie in conversation with Dawn-Lyen Gardner after the D
- ecember 3rd screening!\n\nTickets: https://vidiotsfoundation.org/purchase/
- 4964612/\n\nDetails: https://vidiotsfoundation.org/movies/take-me-home/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 91 min | F
+ ormat: Digital\n\nSeries: Additional Shows\, In the MUBI Microcinema\, Spe
+ cial Guests in Attendance\n\nJoin us in the microcinema for Liz Sargent’
+ s powerful and intimate debut drama examines the shifting demands placed o
+ n a unique — and uniquely challenged — family in a Florida suburb.\nWi
+ th Writer/Director Liz Sargent and Executive Producer Lydia Storie in conv
+ ersation with Dawn-Lyen Gardner after the December 3rd screening and a spe
+ cial introduction from Liz Sargent at the December 6th screening!\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/4964612/\n\nDetails: https://vi
+ diotsfoundation.org/movies/take-me-home/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:4998209@vidiotsfoundation.org
@@ -286,7 +289,8 @@ DESCRIPTION:Run time: 91 min | Format: Digital\n\nSeries: Additional Shows\
  s the shifting demands placed on a unique — and uniquely challenged — 
  family in a Florida suburb.\nWith Writer/Director Liz Sargent and Executiv
  e Producer Lydia Storie in conversation with Dawn-Lyen Gardner after the D
- ecember 3rd screening!\n\nTickets: https://vidiotsfoundation.org/purchase/
+ ecember 3rd screening and a special introduction from Liz Sargent at the D
+ ecember 6th screening!\n\nTickets: https://vidiotsfoundation.org/purchase/
  4997997/\n\nDetails: https://vidiotsfoundation.org/movies/take-me-home/
 END:VEVENT
 BEGIN:VEVENT
@@ -322,6 +326,22 @@ DESCRIPTION:Run time: 91 min | Format: Digital\n\nKCRW\, Vidiots\, and Pict
  i Gold) moderated by KCRW’s Madeleine Brand .\n\nTickets: https://events
  .humanitix.com/kcrw-partner-screening-brother-verses-brother\n\nDetails: h
  ttps://vidiotsfoundation.org/movies/brother-verses-brother/
+END:VEVENT
+BEGIN:VEVENT
+UID:4942886@vidiotsfoundation.org
+DTSTAMP:20261211T231500Z
+DTSTART;TZID=America/Los_Angeles:20261211T151500
+DTEND;TZID=America/Los_Angeles:20261211T174000
+SUMMARY:Paris\, Texas
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4942886/
+DESCRIPTION:Run time: 145 min | Format: 4K Digital\n\nSeries: 100 Years of 
+ Harry Dean Stanton\, In the Eagle\n\nOur beloved Harry Dean Stanton stars 
+ in Wim Wenders' dreamy and ponderous Paris\, Texas \, a profoundly moving 
+ character study written by Pulitzer Prize–winning playwright Sam Shepard
+ .\n4K Restoration\n\nTickets: https://vidiotsfoundation.org/purchase/49428
+ 86/\n\nDetails: https://vidiotsfoundation.org/movies/paris-texas/
 END:VEVENT
 BEGIN:VEVENT
 UID:5003316@vidiotsfoundation.org
@@ -428,6 +448,23 @@ DESCRIPTION:Run time: 113 min | Format: 35mm Film | Rating: R\n\nSeries: 35
   screen in this overtly erotic Neo-Noir from Lawrence Kasdan.\n\nTickets: 
  https://vidiotsfoundation.org/purchase/4918281/\n\nDetails: https://vidiot
  sfoundation.org/movies/body-heat/
+END:VEVENT
+BEGIN:VEVENT
+UID:5039863@vidiotsfoundation.org
+DTSTAMP:20261213T054500Z
+DTSTART;TZID=America/Los_Angeles:20261212T214500
+DTEND;TZID=America/Los_Angeles:20261213T000000
+SUMMARY:Twin Peaks: Fire Walk with Me
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5039863/
+DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R\n\nSeries: In t
+ he Eagle\, The Lynchian Legacy\n\nAn unparalleled cinematic nightmare with
+  some of the most disturbing imagery of Lynch's vast career - and certainl
+ y within the mythology of the Twin Peaks universe - you won't want to slee
+ p on this big screen treasure.\n\nTickets: https://vidiotsfoundation.org/p
+ urchase/5039863/\n\nDetails: https://vidiotsfoundation.org/movies/twin-pea
+ ks-fire-walk-with-me/
 END:VEVENT
 BEGIN:VEVENT
 UID:4912781@vidiotsfoundation.org
@@ -755,6 +792,21 @@ DESCRIPTION:Run time: 74 min | Format: Digital | Release year: 2025\n\nSeri
  hase/5007705/\n\nDetails: https://vidiotsfoundation.org/movies/orfeo/
 END:VEVENT
 BEGIN:VEVENT
+UID:4918310@vidiotsfoundation.org
+DTSTAMP:20261220T054500Z
+DTSTART;TZID=America/Los_Angeles:20261219T214500
+DTEND;TZID=America/Los_Angeles:20261219T231700
+SUMMARY:Phantom of the Paradise
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4918310/
+DESCRIPTION:Run time: 92 min | Format: Digital | Rating: PG\n\nSeries: In t
+ he Eagle\n\nBrian De Palma joins forces with songwriting superstar Paul Wi
+ lliams for one hell of a Faustian rock opera!\n\nTickets: https://vidiotsf
+ oundation.org/purchase/4918310/\n\nDetails: https://vidiotsfoundation.org/
+ movies/phantom-of-the-paradise/
+END:VEVENT
+BEGIN:VEVENT
 UID:4918311@vidiotsfoundation.org
 DTSTAMP:20261220T203000Z
 DTSTART;TZID=America/Los_Angeles:20261220T123000
@@ -1077,11 +1129,11 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
 URL:https://vidiotsfoundation.org/purchase/4918348/
 DESCRIPTION:Run time: 179 min | Format: Digital | Rating: PG-13\n\nSeries: 
  In the Eagle\n\nVidiots is finally bringing you the full day of hobbits\, 
- wizards\, elves and masterful fantasy you've been asking for with an entir
- e day of Peter Jackson's original epic Lord of the Rings trilogy! Continue
-  on the magical journey with The Two Towers!\n\nTickets: https://vidiotsfo
- undation.org/purchase/4918348/\n\nDetails: https://vidiotsfoundation.org/m
- ovies/the-lord-of-the-rings-the-two-towers/
+ wizards\, elves\, and masterful fantasy you've been asking for with an ent
+ ire day of Peter Jackson's original epic Lord of the Rings trilogy! Contin
+ ue on the magical journey with The Two Towers!\n\nTickets: https://vidiots
+ foundation.org/purchase/4918348/\n\nDetails: https://vidiotsfoundation.org
+ /movies/the-lord-of-the-rings-the-two-towers/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918349@vidiotsfoundation.org
