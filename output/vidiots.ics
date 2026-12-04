@@ -8,61 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4964612@vidiotsfoundation.org
-DTSTAMP:20261204T030000Z
-DTSTART;TZID=America/Los_Angeles:20261203T190000
-DTEND;TZID=America/Los_Angeles:20261203T203100
-SUMMARY:Take Me Home
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4964612/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 91 min | F
- ormat: Digital\n\nSeries: Additional Shows\, In the MUBI Microcinema\, Spe
- cial Guests in Attendance\n\nJoin us in the microcinema for Liz Sargent’
- s powerful and intimate debut drama examines the shifting demands placed o
- n a unique — and uniquely challenged — family in a Florida suburb.\nWi
- th Writer/Director Liz Sargent and Executive Producer Lydia Storie in conv
- ersation with Dawn-Lyen Gardner after the December 3rd screening and a spe
- cial introduction from Liz Sargent at the December 6th screening!\n\nTicke
- ts: https://vidiotsfoundation.org/purchase/4964612/\n\nDetails: https://vi
- diotsfoundation.org/movies/take-me-home/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4941362@vidiotsfoundation.org
-DTSTAMP:20261205T030000Z
-DTSTART;TZID=America/Los_Angeles:20261204T190000
-DTEND;TZID=America/Los_Angeles:20261204T212400
-SUMMARY:Opening Night on 35mm
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4941362/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 144 min | 
- Format: 35mm Film\n\nSeries: 35mm Film\, Community Partners\, In the Eagle
- \, Special Guests in Attendance\n\nVidiots and community partners Huron St
- ation Playhouse are thrilled to welcome award-winning actor and director A
- lden Ehrenreich to introduce this Cassavetes classic!\n\nTickets: https://
- vidiotsfoundation.org/purchase/4941362/\n\nDetails: https://vidiotsfoundat
- ion.org/movies/opening-night/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4918266@vidiotsfoundation.org
-DTSTAMP:20261205T060000Z
-DTSTART;TZID=America/Los_Angeles:20261204T220000
-DTEND;TZID=America/Los_Angeles:20261204T233400
-SUMMARY:Christmas Evil
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918266/
-DESCRIPTION:Run time: 94 min | Format: Digital\n\nSeries: In the Eagle\, Wh
- at the Friday?!?\n\nFor those of you who get your Christmas kicks watching
-  Santa Claus slaughter throngs of people\, we've got you covered with one 
- of the best holiday horror films of all time!\n\nTickets: https://vidiotsf
- oundation.org/purchase/4918266/\n\nDetails: https://vidiotsfoundation.org/
- movies/christmas-evil/
-END:VEVENT
-BEGIN:VEVENT
 UID:4912646@vidiotsfoundation.org
 DTSTAMP:20261205T200000Z
 DTSTART;TZID=America/Los_Angeles:20261205T120000
@@ -144,16 +89,15 @@ SUMMARY:Annette
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4912651/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 140 min | 
- Format: Digital | Rating: R | Release year: 2021\n\nSeries: In the Eagle\,
-  Special Guests in Attendance\n\nVidiots and our friends and community par
- tners at 7th House \, the film programming arm of the Philosophical Resear
- ch Society are thrilled to welcome Los Angeles musical royalty Sparks for 
- a special 5th Anniversary screening of Leos Carax's mind-bending musical o
- ddity Annette (written and scored by Sparks!) followed by a conversation w
- ith the Mael Brothers!\n\nTickets: https://vidiotsfoundation.org/purchase/
- 4912651/\n\nDetails: https://vidiotsfoundation.org/movies/annette/
-STATUS:TENTATIVE
+DESCRIPTION:Run time: 140 min | Format: Digital | Rating: R | Release year:
+  2021\n\nSeries: In the Eagle\, Special Guests in Attendance\n\nVidiots an
+ d our friends and community partners at 7th House \, the film programming 
+ arm of the Philosophical Research Society are thrilled to welcome Los Ange
+ les musical royalty Sparks for a special 5th Anniversary screening of Leos
+  Carax's mind-bending musical oddity Annette (written and scored by Sparks
+ !) followed by a conversation with the Mael Brothers!\n\nTickets: https://
+ vidiotsfoundation.org/purchase/4912651/\n\nDetails: https://vidiotsfoundat
+ ion.org/movies/annette/
 END:VEVENT
 BEGIN:VEVENT
 UID:4875731@vidiotsfoundation.org
@@ -591,12 +535,14 @@ SUMMARY:Desert Hearts
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4912784/
-DESCRIPTION:Run time: 91 min | Format: Digital | Rating: R\n\nSeries: Commu
- nity Partners\, In the Eagle\, Special Guests in Attendance\n\nVidiots and
-  community partners Outfest are thrilled to welcome Director/Producer Donn
- a Deitch for a special 40th Anniversary screening of her seminal sapphic r
- omance Desert Hearts .\n\nTickets: https://vidiotsfoundation.org/purchase/
- 4912784/\n\nDetails: https://vidiotsfoundation.org/movies/desert-hearts/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 91 min | F
+ ormat: Digital | Rating: R\n\nSeries: Community Partners\, In the Eagle\, 
+ Special Guests in Attendance\n\nVidiots and community partners Outfest are
+  thrilled to welcome Director/Producer Donna Deitch for a special 40th Ann
+ iversary screening of her seminal sapphic romance Desert Hearts .\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/4912784/\n\nDetails: https://vi
+ diotsfoundation.org/movies/desert-hearts/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:4946180@vidiotsfoundation.org
@@ -1295,6 +1241,24 @@ DESCRIPTION:Run time: 132 min | Format: Digital | Rating: R\n\nSeries: In t
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:5043991@vidiotsfoundation.org
+DTSTAMP:20261226T033000Z
+DTSTART;TZID=America/Los_Angeles:20261225T193000
+DTEND;TZID=America/Los_Angeles:20261225T212100
+SUMMARY:Bitter Christmas
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5043991/
+DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nMay your ho
+ lidays be as vibrant and heartfelt as this bittersweet treasure of a film 
+ from maestro Pedro Almodóvar. Narrating the close relationship between re
+ ality and fiction\, between inspiration and life\, this gorgeous treasure 
+ from one of the greatest living legends of world cinema is a true cinemati
+ c gift!\n\nTickets: https://vidiotsfoundation.org/purchase/5043991/\n\nDet
+ ails: https://vidiotsfoundation.org/movies/bitter-christmas/
+END:VEVENT
+BEGIN:VEVENT
 UID:4914090@vidiotsfoundation.org
 DTSTAMP:20261226T200000Z
 DTSTART;TZID=America/Los_Angeles:20261226T120000
@@ -1307,6 +1271,22 @@ DESCRIPTION:Run time: 75 min | Format: Digital | Rating: All Ages\n\nSeries
  : Films for Everyone\, In the Eagle\, TeenTix LA\n\nWe're all mad here!\n\
  nTickets: https://vidiotsfoundation.org/purchase/4914090/\n\nDetails: http
  s://vidiotsfoundation.org/movies/alice-in-wonderland/
+END:VEVENT
+BEGIN:VEVENT
+UID:5044012@vidiotsfoundation.org
+DTSTAMP:20261226T210000Z
+DTSTART;TZID=America/Los_Angeles:20261226T130000
+DTEND;TZID=America/Los_Angeles:20261226T141000
+SUMMARY:CatVideoFest 2026
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044012/
+DESCRIPTION:Run time: 70 min | Format: Digital | Rating: All Ages\n\nSeries
+ : Additional Shows\, Films for Everyone\, In the MUBI Microcinema\n\nOur f
+ uzzy overlords return to the big screen! There's no cure for the holiday b
+ lues like hundreds of kitties!\n\nTickets: https://vidiotsfoundation.org/p
+ urchase/5044012/\n\nDetails: https://vidiotsfoundation.org/movies/catvideo
+ fest-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:4914089@vidiotsfoundation.org
@@ -1323,6 +1303,25 @@ DESCRIPTION:Run time: 125 min | Format: Digital\n\nSeries: In the Eagle\, T
  ttps://vidiotsfoundation.org/movies/the-apartment/
 END:VEVENT
 BEGIN:VEVENT
+UID:5044013@vidiotsfoundation.org
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=America/Los_Angeles:20261226T160000
+DTEND;TZID=America/Los_Angeles:20261226T173700
+SUMMARY:The Friend’s House is Here
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044013/
+DESCRIPTION:Run time: 97 min | Format: Digital | Release year: 2026\n\nSeri
+ es: Additional Shows\, In the MUBI Microcinema\n\nShot covertly but far re
+ moved from familiar portrayals of Iran\, directors Maryam Ataei and Hossei
+ n Keshavarz blur the boundaries between theatrical performance and lived e
+ xperience\, crafting a luminous portrait of sisterhood where art becomes i
+ nseparable from life and even the smallest creative choices can become act
+ s of resistance.\n\nTickets: https://vidiotsfoundation.org/purchase/504401
+ 3/\n\nDetails: https://vidiotsfoundation.org/movies/the-friends-house-is-h
+ ere/
+END:VEVENT
+BEGIN:VEVENT
 UID:4914076@vidiotsfoundation.org
 DTSTAMP:20261227T020000Z
 DTSTART;TZID=America/Los_Angeles:20261226T180000
@@ -1337,6 +1336,24 @@ DESCRIPTION:Run time: 163 min | Format: Digital | Rating: PG\n\nSeries: In
  magnetic Liza Minnelli and Robert De Niro.\n\nTickets: https://vidiotsfoun
  dation.org/purchase/4914076/\n\nDetails: https://vidiotsfoundation.org/mov
  ies/new-york-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:5044014@vidiotsfoundation.org
+DTSTAMP:20261227T024500Z
+DTSTART;TZID=America/Los_Angeles:20261226T184500
+DTEND;TZID=America/Los_Angeles:20261226T203600
+SUMMARY:Bitter Christmas
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044014/
+DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nMay your ho
+ lidays be as vibrant and heartfelt as this bittersweet treasure of a film 
+ from maestro Pedro Almodóvar. Narrating the close relationship between re
+ ality and fiction\, between inspiration and life\, this gorgeous treasure 
+ from one of the greatest living legends of world cinema is a true cinemati
+ c gift!\n\nTickets: https://vidiotsfoundation.org/purchase/5044014/\n\nDet
+ ails: https://vidiotsfoundation.org/movies/bitter-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:4914078@vidiotsfoundation.org
@@ -1420,6 +1437,43 @@ DESCRIPTION:Run time: 179 min | Format: Digital | Rating: PG-13\n\nSeries:
  /movies/the-lord-of-the-rings-the-two-towers/
 END:VEVENT
 BEGIN:VEVENT
+UID:5044048@vidiotsfoundation.org
+DTSTAMP:20261228T003000Z
+DTSTART;TZID=America/Los_Angeles:20261227T163000
+DTEND;TZID=America/Los_Angeles:20261227T182100
+SUMMARY:Bitter Christmas
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044048/
+DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nMay your ho
+ lidays be as vibrant and heartfelt as this bittersweet treasure of a film 
+ from maestro Pedro Almodóvar. Narrating the close relationship between re
+ ality and fiction\, between inspiration and life\, this gorgeous treasure 
+ from one of the greatest living legends of world cinema is a true cinemati
+ c gift!\n\nTickets: https://vidiotsfoundation.org/purchase/5044048/\n\nDet
+ ails: https://vidiotsfoundation.org/movies/bitter-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:5044049@vidiotsfoundation.org
+DTSTAMP:20261228T033000Z
+DTSTART;TZID=America/Los_Angeles:20261227T193000
+DTEND;TZID=America/Los_Angeles:20261227T210700
+SUMMARY:The Friend’s House is Here
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044049/
+DESCRIPTION:Run time: 97 min | Format: Digital | Release year: 2026\n\nSeri
+ es: Additional Shows\, In the MUBI Microcinema\n\nShot covertly but far re
+ moved from familiar portrayals of Iran\, directors Maryam Ataei and Hossei
+ n Keshavarz blur the boundaries between theatrical performance and lived e
+ xperience\, crafting a luminous portrait of sisterhood where art becomes i
+ nseparable from life and even the smallest creative choices can become act
+ s of resistance.\n\nTickets: https://vidiotsfoundation.org/purchase/504404
+ 9/\n\nDetails: https://vidiotsfoundation.org/movies/the-friends-house-is-h
+ ere/
+END:VEVENT
+BEGIN:VEVENT
 UID:4918349@vidiotsfoundation.org
 DTSTAMP:20261228T034500Z
 DTSTART;TZID=America/Los_Angeles:20261227T194500
@@ -1432,6 +1486,24 @@ DESCRIPTION:Run time: 201 min | Format: Digital | Rating: PG-13\n\nSeries:
  In the Eagle\n\nThe journey ends.\n\nTickets: https://vidiotsfoundation.or
  g/purchase/4918349/\n\nDetails: https://vidiotsfoundation.org/movies/the-l
  ord-of-the-rings-the-return-of-the-king/
+END:VEVENT
+BEGIN:VEVENT
+UID:5044093@vidiotsfoundation.org
+DTSTAMP:20261228T234500Z
+DTSTART;TZID=America/Los_Angeles:20261228T154500
+DTEND;TZID=America/Los_Angeles:20261228T173600
+SUMMARY:Bitter Christmas
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044093/
+DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nMay your ho
+ lidays be as vibrant and heartfelt as this bittersweet treasure of a film 
+ from maestro Pedro Almodóvar. Narrating the close relationship between re
+ ality and fiction\, between inspiration and life\, this gorgeous treasure 
+ from one of the greatest living legends of world cinema is a true cinemati
+ c gift!\n\nTickets: https://vidiotsfoundation.org/purchase/5044093/\n\nDet
+ ails: https://vidiotsfoundation.org/movies/bitter-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:4933226@vidiotsfoundation.org
@@ -1448,6 +1520,25 @@ DESCRIPTION:Run time: 143 min | Format: Digital | Rating: PG\n\nSeries: Fil
  s novel!\n\nTickets: https://vidiotsfoundation.org/purchase/4933226/\n\nDe
  tails: https://vidiotsfoundation.org/movies/the-chronicles-of-narnia-the-l
  ion-the-witch-and-the-wardrobe/
+END:VEVENT
+BEGIN:VEVENT
+UID:5044092@vidiotsfoundation.org
+DTSTAMP:20261229T030000Z
+DTSTART;TZID=America/Los_Angeles:20261228T190000
+DTEND;TZID=America/Los_Angeles:20261228T203700
+SUMMARY:The Friend’s House is Here
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044092/
+DESCRIPTION:Run time: 97 min | Format: Digital | Release year: 2026\n\nSeri
+ es: Additional Shows\, In the MUBI Microcinema\n\nShot covertly but far re
+ moved from familiar portrayals of Iran\, directors Maryam Ataei and Hossei
+ n Keshavarz blur the boundaries between theatrical performance and lived e
+ xperience\, crafting a luminous portrait of sisterhood where art becomes i
+ nseparable from life and even the smallest creative choices can become act
+ s of resistance.\n\nTickets: https://vidiotsfoundation.org/purchase/504409
+ 2/\n\nDetails: https://vidiotsfoundation.org/movies/the-friends-house-is-h
+ ere/
 END:VEVENT
 BEGIN:VEVENT
 UID:4933227@vidiotsfoundation.org
@@ -1477,6 +1568,40 @@ DESCRIPTION:Run time: 127 min | Format: Digital\n\nSeries: In the Eagle\, T
  k in this genre-defining hep cat heist movie!\n\nTickets: https://vidiotsf
  oundation.org/purchase/4933256/\n\nDetails: https://vidiotsfoundation.org/
  movies/oceans-eleven-1960/
+END:VEVENT
+BEGIN:VEVENT
+UID:5044095@vidiotsfoundation.org
+DTSTAMP:20261230T003000Z
+DTSTART;TZID=America/Los_Angeles:20261229T163000
+DTEND;TZID=America/Los_Angeles:20261229T174000
+SUMMARY:CatVideoFest 2026
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044095/
+DESCRIPTION:Run time: 70 min | Format: Digital | Rating: All Ages\n\nSeries
+ : Additional Shows\, Films for Everyone\, In the MUBI Microcinema\n\nOur f
+ uzzy overlords return to the big screen! There's no cure for the holiday b
+ lues like hundreds of kitties!\n\nTickets: https://vidiotsfoundation.org/p
+ urchase/5044095/\n\nDetails: https://vidiotsfoundation.org/movies/catvideo
+ fest-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:5044096@vidiotsfoundation.org
+DTSTAMP:20261230T030000Z
+DTSTART;TZID=America/Los_Angeles:20261229T190000
+DTEND;TZID=America/Los_Angeles:20261229T205100
+SUMMARY:Bitter Christmas
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044096/
+DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nMay your ho
+ lidays be as vibrant and heartfelt as this bittersweet treasure of a film 
+ from maestro Pedro Almodóvar. Narrating the close relationship between re
+ ality and fiction\, between inspiration and life\, this gorgeous treasure 
+ from one of the greatest living legends of world cinema is a true cinemati
+ c gift!\n\nTickets: https://vidiotsfoundation.org/purchase/5044096/\n\nDet
+ ails: https://vidiotsfoundation.org/movies/bitter-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:4942966@vidiotsfoundation.org
@@ -1512,6 +1637,40 @@ DESCRIPTION:Run time: 96 min | Format: Digital | Rating: R\n\nSeries: In th
  org/movies/when-harry-met-sally/
 END:VEVENT
 BEGIN:VEVENT
+UID:5044123@vidiotsfoundation.org
+DTSTAMP:20261231T004500Z
+DTSTART;TZID=America/Los_Angeles:20261230T164500
+DTEND;TZID=America/Los_Angeles:20261230T175500
+SUMMARY:CatVideoFest 2026
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044123/
+DESCRIPTION:Run time: 70 min | Format: Digital | Rating: All Ages\n\nSeries
+ : Additional Shows\, Films for Everyone\, In the MUBI Microcinema\n\nOur f
+ uzzy overlords return to the big screen! There's no cure for the holiday b
+ lues like hundreds of kitties!\n\nTickets: https://vidiotsfoundation.org/p
+ urchase/5044123/\n\nDetails: https://vidiotsfoundation.org/movies/catvideo
+ fest-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:5044117@vidiotsfoundation.org
+DTSTAMP:20261231T030000Z
+DTSTART;TZID=America/Los_Angeles:20261230T190000
+DTEND;TZID=America/Los_Angeles:20261230T205100
+SUMMARY:Bitter Christmas
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044117/
+DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nMay your ho
+ lidays be as vibrant and heartfelt as this bittersweet treasure of a film 
+ from maestro Pedro Almodóvar. Narrating the close relationship between re
+ ality and fiction\, between inspiration and life\, this gorgeous treasure 
+ from one of the greatest living legends of world cinema is a true cinemati
+ c gift!\n\nTickets: https://vidiotsfoundation.org/purchase/5044117/\n\nDet
+ ails: https://vidiotsfoundation.org/movies/bitter-christmas/
+END:VEVENT
+BEGIN:VEVENT
 UID:4933285@vidiotsfoundation.org
 DTSTAMP:20261231T033000Z
 DTSTART;TZID=America/Los_Angeles:20261230T193000
@@ -1543,19 +1702,55 @@ DESCRIPTION:Run time: 110 min | Format: Digital\n\nSeries: In the Eagle\n\n
  rd/
 END:VEVENT
 BEGIN:VEVENT
-UID:4998209@vidiotsfoundation.org
-DTSTAMP:20261204T033000Z
-DTSTART;TZID=America/Los_Angeles:20261203T193000
-DTEND;TZID=America/Los_Angeles:20261203T204600
-SUMMARY:Daisies
+UID:5044130@vidiotsfoundation.org
+DTSTAMP:20261231T223000Z
+DTSTART;TZID=America/Los_Angeles:20261231T143000
+DTEND;TZID=America/Los_Angeles:20261231T162100
+SUMMARY:Bitter Christmas
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5044130/
+DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nMay your ho
+ lidays be as vibrant and heartfelt as this bittersweet treasure of a film 
+ from maestro Pedro Almodóvar. Narrating the close relationship between re
+ ality and fiction\, between inspiration and life\, this gorgeous treasure 
+ from one of the greatest living legends of world cinema is a true cinemati
+ c gift!\n\nTickets: https://vidiotsfoundation.org/purchase/5044130/\n\nDet
+ ails: https://vidiotsfoundation.org/movies/bitter-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:4941362@vidiotsfoundation.org
+DTSTAMP:20261205T030000Z
+DTSTART;TZID=America/Los_Angeles:20261204T190000
+DTEND;TZID=America/Los_Angeles:20261204T212400
+SUMMARY:Opening Night on 35mm
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4998209/
-DESCRIPTION:Run time: 76 min | Format: Digital | Release year: 1966\n\nSeri
- es: Doors Open at 6\, In the Eagle\, TeenTix LA\n\nAn audacious and gleefu
- l shock to the system\, Věra Chytilová's Czech New Wave masterpiece is p
- unk as f*&k\, but also as sweet\, goofy\, and girly as the name would impl
- y.\n\nTickets: https://vidiotsfoundation.org/purchase/4998209/\n\nDetails:
-  https://vidiotsfoundation.org/movies/daisies/
+URL:https://vidiotsfoundation.org/purchase/4941362/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 144 min | 
+ Format: 35mm Film\n\nSeries: 35mm Film\, Community Partners\, In the Eagle
+ \, Special Guests in Attendance\n\nVidiots and community partners Huron St
+ ation Playhouse are thrilled to welcome award-winning actor and director A
+ lden Ehrenreich to introduce this Cassavetes classic!\n\nTickets: https://
+ vidiotsfoundation.org/purchase/4941362/\n\nDetails: https://vidiotsfoundat
+ ion.org/movies/opening-night/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:4918266@vidiotsfoundation.org
+DTSTAMP:20261205T060000Z
+DTSTART;TZID=America/Los_Angeles:20261204T220000
+DTEND;TZID=America/Los_Angeles:20261204T233400
+SUMMARY:Christmas Evil
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4918266/
+DESCRIPTION:Run time: 94 min | Format: Digital\n\nSeries: In the Eagle\, Wh
+ at the Friday?!?\n\nFor those of you who get your Christmas kicks watching
+  Santa Claus slaughter throngs of people\, we've got you covered with one 
+ of the best holiday horror films of all time!\n\nTickets: https://vidiotsf
+ oundation.org/purchase/4918266/\n\nDetails: https://vidiotsfoundation.org/
+ movies/christmas-evil/
 END:VEVENT
 END:VCALENDAR
