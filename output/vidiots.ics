@@ -8,138 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4912646@vidiotsfoundation.org
-DTSTAMP:20261205T200000Z
-DTSTART;TZID=America/Los_Angeles:20261205T120000
-DTEND;TZID=America/Los_Angeles:20261205T133600
-SUMMARY:Paddington
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4912646/
-DESCRIPTION:Run time: 96 min | Format: Digital | Rating: All Ages\n\nSeries
- : Films for Everyone\, In the Eagle\n\nTis the season to don your toggle c
- oat and go on marvelous adventures with an adorable British bear!\n\nTicke
- ts: https://vidiotsfoundation.org/purchase/4912646/\n\nDetails: https://vi
- diotsfoundation.org/movies/paddington/
-END:VEVENT
-BEGIN:VEVENT
-UID:4875733@vidiotsfoundation.org
-DTSTAMP:20261205T213000Z
-DTSTART;TZID=America/Los_Angeles:20261205T133000
-DTEND;TZID=America/Los_Angeles:20261205T144400
-SUMMARY:The Cinema Eye Shorts List – Program 1 – I Got My Brother\, The
-  Boys and the Bees\, An Open Field
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4875733/
-DESCRIPTION:Run time: 74 min | Format: Digital\n\nSeries: Community Partner
- s\, Groundbreaking Non-Fiction\, In the MUBI Microcinema\, Special Guests 
- in Attendance\n\nJoin Vidiots and the Cinema Eye Honors for a full day of 
- incredible documentary shorts - from the mind-blowing and groundbreaking t
- o the heartbreaking and vital\, don't miss your chance to see all the best
-  nonfiction short films of the year!\nFilmmakers in Person!\n\nTickets: ht
- tps://vidiotsfoundation.org/purchase/4875733/\n\nDetails: https://vidiotsf
- oundation.org/movies/the-cinema-eye-shorts-list-program-1-i-got-my-brother
- -the-boys-and-the-bees-an-open-field/
-END:VEVENT
-BEGIN:VEVENT
-UID:4912647@vidiotsfoundation.org
-DTSTAMP:20261205T230000Z
-DTSTART;TZID=America/Los_Angeles:20261205T150000
-DTEND;TZID=America/Los_Angeles:20261205T164800
-SUMMARY:Portrait of Jason on 35mm
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4912647/
-DESCRIPTION:Run time: 108 min | Format: 35mm Film\n\nSeries: 35mm Film\, Co
- mmunity Partners\, Groundbreaking Non-Fiction\, In the Eagle\n\nShirley Cl
- arke's game-changing cinematic portrait of loveably salty gay hustler Jaso
- n Holliday is a candid\, bitchy\, alarming\, and magnificently entertainin
- g masterpiece of nonfiction filmmaking.\nCo-presented by Founding Members 
- Cinema Eye Honors Legacy Awards!\n\nTickets: https://vidiotsfoundation.org
- /purchase/4912647/\n\nDetails: https://vidiotsfoundation.org/movies/portra
- it-of-jason/
-END:VEVENT
-BEGIN:VEVENT
-UID:4875732@vidiotsfoundation.org
-DTSTAMP:20261206T003000Z
-DTSTART;TZID=America/Los_Angeles:20261205T163000
-DTEND;TZID=America/Los_Angeles:20261205T174600
-SUMMARY:The Cinema Eye Shorts List – Program 2 – Sawyer Avenue\, Sunday
-  Morning\, La Tierra del Valor\, Free Joan Little
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4875732/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 76 min | F
- ormat: Digital\n\nSeries: Community Partners\, Groundbreaking Non-Fiction\
- , In the MUBI Microcinema\, Special Guests in Attendance\n\nJoin Vidiots a
- nd the Cinema Eye Honors for a full day of incredible documentary shorts -
-  from the mind-blowing and groundbreaking to the heartbreaking and vital\,
-  don't miss your chance to see all the best nonfiction short films of the 
- year in one glorious day!\nFilmmakers in Person!\n\nTickets: https://vidio
- tsfoundation.org/purchase/4875732/\n\nDetails: https://vidiotsfoundation.o
- rg/movies/the-cinema-eye-shorts-list-program-2-sawyer-avenue-sunday-mornin
- g-la-tierra-del-valor-free-joan-little/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4912651@vidiotsfoundation.org
-DTSTAMP:20261206T020000Z
-DTSTART;TZID=America/Los_Angeles:20261205T180000
-DTEND;TZID=America/Los_Angeles:20261205T202000
-SUMMARY:Annette
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4912651/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 140 min | 
- Format: Digital | Rating: R | Release year: 2021\n\nSeries: In the Eagle\,
-  Special Guests in Attendance\n\nVidiots and our friends and community par
- tners at 7th House \, the film programming arm of the Philosophical Resear
- ch Society are thrilled to welcome Los Angeles musical royalty Sparks for 
- a special 5th Anniversary screening of Leos Carax's mind-bending musical o
- ddity Annette (written and scored by Sparks!) followed by a conversation w
- ith the Mael Brothers!\n\nTickets: https://vidiotsfoundation.org/purchase/
- 4912651/\n\nDetails: https://vidiotsfoundation.org/movies/annette/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4875731@vidiotsfoundation.org
-DTSTAMP:20261206T031500Z
-DTSTART;TZID=America/Los_Angeles:20261205T191500
-DTEND;TZID=America/Los_Angeles:20261205T203500
-SUMMARY:The Cinema Eye Shorts List – Program 3 – Buckskin\, A Derailmen
- t\, Water Cooler\, They’re Here
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4875731/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 80 min | F
- ormat: Digital\n\nSeries: Community Partners\, Groundbreaking Non-Fiction\
- , In the MUBI Microcinema\, Special Guests in Attendance\n\nJoin Vidiots a
- nd the Cinema Eye Honors for a full day of incredible documentary shorts -
-  from the mind-blowing and groundbreaking to the heartbreaking and vital\,
-  don't miss your chance to see all the best nonfiction short films of the 
- year in one glorious day!\nFilmmakers in Person!\n\nTickets: https://vidio
- tsfoundation.org/purchase/4875731/\n\nDetails: https://vidiotsfoundation.o
- rg/movies/the-cinema-eye-shorts-list-program-3-buckskin-a-derailment-water
- -cooler-theyre-here/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4968391@vidiotsfoundation.org
-DTSTAMP:20261206T054500Z
-DTSTART;TZID=America/Los_Angeles:20261205T214500
-DTEND;TZID=America/Los_Angeles:20261205T232800
-SUMMARY:Scanners
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4968391/
-DESCRIPTION:Run time: 103 min | Format: Digital | Rating: R\n\nSeries: In t
- he Eagle\n\nA terrifying telepathic thriller with one of the most iconic p
- ractical effects in horror history\, Scanners will work its way into your 
- brain!\n\nTickets: https://vidiotsfoundation.org/purchase/4968391/\n\nDeta
- ils: https://vidiotsfoundation.org/movies/scanners/
-END:VEVENT
-BEGIN:VEVENT
 UID:4964786@vidiotsfoundation.org
 DTSTAMP:20261206T210000Z
 DTSTART;TZID=America/Los_Angeles:20261206T130000
@@ -1723,37 +1591,135 @@ DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
  ails: https://vidiotsfoundation.org/movies/bitter-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:4941362@vidiotsfoundation.org
-DTSTAMP:20261205T030000Z
-DTSTART;TZID=America/Los_Angeles:20261204T190000
-DTEND;TZID=America/Los_Angeles:20261204T212400
-SUMMARY:Opening Night on 35mm
+UID:4912646@vidiotsfoundation.org
+DTSTAMP:20261205T200000Z
+DTSTART;TZID=America/Los_Angeles:20261205T120000
+DTEND;TZID=America/Los_Angeles:20261205T133600
+SUMMARY:Paddington
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4941362/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 144 min | 
- Format: 35mm Film\n\nSeries: 35mm Film\, Community Partners\, In the Eagle
- \, Special Guests in Attendance\n\nVidiots and community partners Huron St
- ation Playhouse are thrilled to welcome award-winning actor and director A
- lden Ehrenreich to introduce this Cassavetes classic!\n\nTickets: https://
- vidiotsfoundation.org/purchase/4941362/\n\nDetails: https://vidiotsfoundat
- ion.org/movies/opening-night/
+URL:https://vidiotsfoundation.org/purchase/4912646/
+DESCRIPTION:Run time: 96 min | Format: Digital | Rating: All Ages\n\nSeries
+ : Films for Everyone\, In the Eagle\n\nTis the season to don your toggle c
+ oat and go on marvelous adventures with an adorable British bear!\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/4912646/\n\nDetails: https://vi
+ diotsfoundation.org/movies/paddington/
+END:VEVENT
+BEGIN:VEVENT
+UID:4875733@vidiotsfoundation.org
+DTSTAMP:20261205T213000Z
+DTSTART;TZID=America/Los_Angeles:20261205T133000
+DTEND;TZID=America/Los_Angeles:20261205T144400
+SUMMARY:The Cinema Eye Shorts List – Program 1 – I Got My Brother\, The
+  Boys and the Bees\, An Open Field
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4875733/
+DESCRIPTION:Run time: 74 min | Format: Digital\n\nSeries: Community Partner
+ s\, Groundbreaking Non-Fiction\, In the MUBI Microcinema\, Special Guests 
+ in Attendance\n\nJoin Vidiots and the Cinema Eye Honors for a full day of 
+ incredible documentary shorts - from the mind-blowing and groundbreaking t
+ o the heartbreaking and vital\, don't miss your chance to see all the best
+  nonfiction short films of the year!\nFilmmakers in Person!\n\nTickets: ht
+ tps://vidiotsfoundation.org/purchase/4875733/\n\nDetails: https://vidiotsf
+ oundation.org/movies/the-cinema-eye-shorts-list-program-1-i-got-my-brother
+ -the-boys-and-the-bees-an-open-field/
+END:VEVENT
+BEGIN:VEVENT
+UID:4912647@vidiotsfoundation.org
+DTSTAMP:20261205T230000Z
+DTSTART;TZID=America/Los_Angeles:20261205T150000
+DTEND;TZID=America/Los_Angeles:20261205T164800
+SUMMARY:Portrait of Jason on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4912647/
+DESCRIPTION:Run time: 108 min | Format: 35mm Film\n\nSeries: 35mm Film\, Co
+ mmunity Partners\, Groundbreaking Non-Fiction\, In the Eagle\n\nShirley Cl
+ arke's game-changing cinematic portrait of loveably salty gay hustler Jaso
+ n Holliday is a candid\, bitchy\, alarming\, and magnificently entertainin
+ g masterpiece of nonfiction filmmaking.\nCo-presented by Founding Members 
+ Cinema Eye Honors Legacy Awards!\n\nTickets: https://vidiotsfoundation.org
+ /purchase/4912647/\n\nDetails: https://vidiotsfoundation.org/movies/portra
+ it-of-jason/
+END:VEVENT
+BEGIN:VEVENT
+UID:4875732@vidiotsfoundation.org
+DTSTAMP:20261206T003000Z
+DTSTART;TZID=America/Los_Angeles:20261205T163000
+DTEND;TZID=America/Los_Angeles:20261205T174600
+SUMMARY:The Cinema Eye Shorts List – Program 2 – Sawyer Avenue\, Sunday
+  Morning\, La Tierra del Valor\, Free Joan Little
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4875732/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 76 min | F
+ ormat: Digital\n\nSeries: Community Partners\, Groundbreaking Non-Fiction\
+ , In the MUBI Microcinema\, Special Guests in Attendance\n\nJoin Vidiots a
+ nd the Cinema Eye Honors for a full day of incredible documentary shorts -
+  from the mind-blowing and groundbreaking to the heartbreaking and vital\,
+  don't miss your chance to see all the best nonfiction short films of the 
+ year in one glorious day!\nFilmmakers in Person!\n\nTickets: https://vidio
+ tsfoundation.org/purchase/4875732/\n\nDetails: https://vidiotsfoundation.o
+ rg/movies/the-cinema-eye-shorts-list-program-2-sawyer-avenue-sunday-mornin
+ g-la-tierra-del-valor-free-joan-little/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:4918266@vidiotsfoundation.org
-DTSTAMP:20261205T060000Z
-DTSTART;TZID=America/Los_Angeles:20261204T220000
-DTEND;TZID=America/Los_Angeles:20261204T233400
-SUMMARY:Christmas Evil
+UID:4912651@vidiotsfoundation.org
+DTSTAMP:20261206T020000Z
+DTSTART;TZID=America/Los_Angeles:20261205T180000
+DTEND;TZID=America/Los_Angeles:20261205T202000
+SUMMARY:Annette
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918266/
-DESCRIPTION:Run time: 94 min | Format: Digital\n\nSeries: In the Eagle\, Wh
- at the Friday?!?\n\nFor those of you who get your Christmas kicks watching
-  Santa Claus slaughter throngs of people\, we've got you covered with one 
- of the best holiday horror films of all time!\n\nTickets: https://vidiotsf
- oundation.org/purchase/4918266/\n\nDetails: https://vidiotsfoundation.org/
- movies/christmas-evil/
+URL:https://vidiotsfoundation.org/purchase/4912651/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 140 min | 
+ Format: Digital | Rating: R | Release year: 2021\n\nSeries: In the Eagle\,
+  Special Guests in Attendance\n\nVidiots and our friends and community par
+ tners at 7th House \, the film programming arm of the Philosophical Resear
+ ch Society are thrilled to welcome Los Angeles musical royalty Sparks for 
+ a special 5th Anniversary screening of Leos Carax's mind-bending musical o
+ ddity Annette (written and scored by Sparks!) followed by a conversation w
+ ith the Mael Brothers!\n\nTickets: https://vidiotsfoundation.org/purchase/
+ 4912651/\n\nDetails: https://vidiotsfoundation.org/movies/annette/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:4875731@vidiotsfoundation.org
+DTSTAMP:20261206T031500Z
+DTSTART;TZID=America/Los_Angeles:20261205T191500
+DTEND;TZID=America/Los_Angeles:20261205T203500
+SUMMARY:The Cinema Eye Shorts List – Program 3 – Buckskin\, A Derailmen
+ t\, Water Cooler\, They’re Here
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/4875731/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 80 min | F
+ ormat: Digital\n\nSeries: Community Partners\, Groundbreaking Non-Fiction\
+ , In the MUBI Microcinema\, Special Guests in Attendance\n\nJoin Vidiots a
+ nd the Cinema Eye Honors for a full day of incredible documentary shorts -
+  from the mind-blowing and groundbreaking to the heartbreaking and vital\,
+  don't miss your chance to see all the best nonfiction short films of the 
+ year in one glorious day!\nFilmmakers in Person!\n\nTickets: https://vidio
+ tsfoundation.org/purchase/4875731/\n\nDetails: https://vidiotsfoundation.o
+ rg/movies/the-cinema-eye-shorts-list-program-3-buckskin-a-derailment-water
+ -cooler-theyre-here/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:4968391@vidiotsfoundation.org
+DTSTAMP:20261206T054500Z
+DTSTART;TZID=America/Los_Angeles:20261205T214500
+DTEND;TZID=America/Los_Angeles:20261205T232800
+SUMMARY:Scanners
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4968391/
+DESCRIPTION:Run time: 103 min | Format: Digital | Rating: R\n\nSeries: In t
+ he Eagle\n\nA terrifying telepathic thriller with one of the most iconic p
+ ractical effects in horror history\, Scanners will work its way into your 
+ brain!\n\nTickets: https://vidiotsfoundation.org/purchase/4968391/\n\nDeta
+ ils: https://vidiotsfoundation.org/movies/scanners/
 END:VEVENT
 END:VCALENDAR
