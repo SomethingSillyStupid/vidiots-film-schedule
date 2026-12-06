@@ -8,37 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4964786@vidiotsfoundation.org
-DTSTAMP:20261206T210000Z
-DTSTART;TZID=America/Los_Angeles:20261206T130000
-DTEND;TZID=America/Los_Angeles:20261206T141800
-SUMMARY:The Jungle Book
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4964786/
-DESCRIPTION:Run time: 78 min | Format: Digital | Rating: All Ages\n\nSeries
- : Films for Everyone\, In the Eagle\n\nWho hasn't secretly longed to have 
- been raised by wolves?\n\nTickets: https://vidiotsfoundation.org/purchase/
- 4964786/\n\nDetails: https://vidiotsfoundation.org/movies/the-jungle-book/
-END:VEVENT
-BEGIN:VEVENT
-UID:4918267@vidiotsfoundation.org
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=America/Los_Angeles:20261206T160000
-DTEND;TZID=America/Los_Angeles:20261206T180200
-SUMMARY:A Place in the Sun on 35mm
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918267/
-DESCRIPTION:Run time: 122 min | Format: 35mm Film\n\nSeries: 35mm Film\, In
-  the Eagle\, Special Guests in Attendance\, TeenTix LA\n\nWe’re excited 
- to welcome back our Founding Member and forever bestie Author/ Film Histor
- ian/ Podcaster Karina Longworth for screening of George Stevens' Oscar-win
- ning true crime romantic drama A Place in the Sun!\n\nTickets: https://vid
- iotsfoundation.org/purchase/4918267/\n\nDetails: https://vidiotsfoundation
- .org/movies/a-place-in-the-sun/
-END:VEVENT
-BEGIN:VEVENT
 UID:4997996@vidiotsfoundation.org
 DTSTAMP:20261207T001500Z
 DTSTART;TZID=America/Los_Angeles:20261206T161500
@@ -56,42 +25,6 @@ DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 174 min |
  .\n\nTickets: https://vidiotsfoundation.org/purchase/4997996/\n\nDetails: 
  https://vidiotsfoundation.org/movies/you-can-see-everything/
 STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4918268@vidiotsfoundation.org
-DTSTAMP:20261207T030000Z
-DTSTART;TZID=America/Los_Angeles:20261206T190000
-DTEND;TZID=America/Los_Angeles:20261206T205700
-SUMMARY:Steel Magnolias
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918268/
-DESCRIPTION:Run time: 117 min | Format: Digital | Rating: PG\n\nSeries: Dol
- ly Parton - We Will Always Love You\, In the Eagle\n\nVidiots remembers th
- e extraordinary life\, talent\, style\, and humanism of one of the greates
- t American icons of all time - the eternal Goddess Dolly Parton with a tea
- rjerking screening of Steel Magnolias .\n\nTickets: https://vidiotsfoundat
- ion.org/purchase/4918268/\n\nDetails: https://vidiotsfoundation.org/movies
- /steel-magnolias/
-END:VEVENT
-BEGIN:VEVENT
-UID:4997997@vidiotsfoundation.org
-DTSTAMP:20261207T040000Z
-DTSTART;TZID=America/Los_Angeles:20261206T200000
-DTEND;TZID=America/Los_Angeles:20261206T213100
-SUMMARY:Take Me Home
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4997997/
-DESCRIPTION:Run time: 91 min | Format: Digital\n\nSeries: Additional Shows\
- , In the MUBI Microcinema\, Special Guests in Attendance\n\nJoin us in the
-  microcinema for Liz Sargent’s powerful and intimate debut drama examine
- s the shifting demands placed on a unique — and uniquely challenged — 
- family in a Florida suburb.\nWith Writer/Director Liz Sargent and Executiv
- e Producer Lydia Storie in conversation with Dawn-Lyen Gardner after the D
- ecember 3rd screening and a special introduction from Liz Sargent at the D
- ecember 6th screening!\n\nTickets: https://vidiotsfoundation.org/purchase/
- 4997997/\n\nDetails: https://vidiotsfoundation.org/movies/take-me-home/
 END:VEVENT
 BEGIN:VEVENT
 UID:5007801@vidiotsfoundation.org
@@ -1591,135 +1524,70 @@ DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
  ails: https://vidiotsfoundation.org/movies/bitter-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:4912646@vidiotsfoundation.org
-DTSTAMP:20261205T200000Z
-DTSTART;TZID=America/Los_Angeles:20261205T120000
-DTEND;TZID=America/Los_Angeles:20261205T133600
-SUMMARY:Paddington
+UID:4964786@vidiotsfoundation.org
+DTSTAMP:20261206T210000Z
+DTSTART;TZID=America/Los_Angeles:20261206T130000
+DTEND;TZID=America/Los_Angeles:20261206T141800
+SUMMARY:The Jungle Book
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4912646/
-DESCRIPTION:Run time: 96 min | Format: Digital | Rating: All Ages\n\nSeries
- : Films for Everyone\, In the Eagle\n\nTis the season to don your toggle c
- oat and go on marvelous adventures with an adorable British bear!\n\nTicke
- ts: https://vidiotsfoundation.org/purchase/4912646/\n\nDetails: https://vi
- diotsfoundation.org/movies/paddington/
+URL:https://vidiotsfoundation.org/purchase/4964786/
+DESCRIPTION:Run time: 78 min | Format: Digital | Rating: All Ages\n\nSeries
+ : Films for Everyone\, In the Eagle\n\nWho hasn't secretly longed to have 
+ been raised by wolves?\n\nTickets: https://vidiotsfoundation.org/purchase/
+ 4964786/\n\nDetails: https://vidiotsfoundation.org/movies/the-jungle-book/
 END:VEVENT
 BEGIN:VEVENT
-UID:4875733@vidiotsfoundation.org
-DTSTAMP:20261205T213000Z
-DTSTART;TZID=America/Los_Angeles:20261205T133000
-DTEND;TZID=America/Los_Angeles:20261205T144400
-SUMMARY:The Cinema Eye Shorts List – Program 1 – I Got My Brother\, The
-  Boys and the Bees\, An Open Field
+UID:4918267@vidiotsfoundation.org
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/Los_Angeles:20261206T160000
+DTEND;TZID=America/Los_Angeles:20261206T180200
+SUMMARY:A Place in the Sun on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4918267/
+DESCRIPTION:Run time: 122 min | Format: 35mm Film\n\nSeries: 35mm Film\, In
+  the Eagle\, Special Guests in Attendance\, TeenTix LA\n\nWe’re excited 
+ to welcome back our Founding Member and forever bestie Author/ Film Histor
+ ian/ Podcaster Karina Longworth for screening of George Stevens' Oscar-win
+ ning true crime romantic drama A Place in the Sun!\n\nTickets: https://vid
+ iotsfoundation.org/purchase/4918267/\n\nDetails: https://vidiotsfoundation
+ .org/movies/a-place-in-the-sun/
+END:VEVENT
+BEGIN:VEVENT
+UID:4918268@vidiotsfoundation.org
+DTSTAMP:20261207T030000Z
+DTSTART;TZID=America/Los_Angeles:20261206T190000
+DTEND;TZID=America/Los_Angeles:20261206T205700
+SUMMARY:Steel Magnolias
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4918268/
+DESCRIPTION:Run time: 117 min | Format: Digital | Rating: PG\n\nSeries: Dol
+ ly Parton - We Will Always Love You\, In the Eagle\n\nVidiots remembers th
+ e extraordinary life\, talent\, style\, and humanism of one of the greates
+ t American icons of all time - the eternal Goddess Dolly Parton with a tea
+ rjerking screening of Steel Magnolias .\n\nTickets: https://vidiotsfoundat
+ ion.org/purchase/4918268/\n\nDetails: https://vidiotsfoundation.org/movies
+ /steel-magnolias/
+END:VEVENT
+BEGIN:VEVENT
+UID:4997997@vidiotsfoundation.org
+DTSTAMP:20261207T040000Z
+DTSTART;TZID=America/Los_Angeles:20261206T200000
+DTEND;TZID=America/Los_Angeles:20261206T213100
+SUMMARY:Take Me Home
 LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
   CA 90041
-URL:https://vidiotsfoundation.org/purchase/4875733/
-DESCRIPTION:Run time: 74 min | Format: Digital\n\nSeries: Community Partner
- s\, Groundbreaking Non-Fiction\, In the MUBI Microcinema\, Special Guests 
- in Attendance\n\nJoin Vidiots and the Cinema Eye Honors for a full day of 
- incredible documentary shorts - from the mind-blowing and groundbreaking t
- o the heartbreaking and vital\, don't miss your chance to see all the best
-  nonfiction short films of the year!\nFilmmakers in Person!\n\nTickets: ht
- tps://vidiotsfoundation.org/purchase/4875733/\n\nDetails: https://vidiotsf
- oundation.org/movies/the-cinema-eye-shorts-list-program-1-i-got-my-brother
- -the-boys-and-the-bees-an-open-field/
-END:VEVENT
-BEGIN:VEVENT
-UID:4912647@vidiotsfoundation.org
-DTSTAMP:20261205T230000Z
-DTSTART;TZID=America/Los_Angeles:20261205T150000
-DTEND;TZID=America/Los_Angeles:20261205T164800
-SUMMARY:Portrait of Jason on 35mm
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4912647/
-DESCRIPTION:Run time: 108 min | Format: 35mm Film\n\nSeries: 35mm Film\, Co
- mmunity Partners\, Groundbreaking Non-Fiction\, In the Eagle\n\nShirley Cl
- arke's game-changing cinematic portrait of loveably salty gay hustler Jaso
- n Holliday is a candid\, bitchy\, alarming\, and magnificently entertainin
- g masterpiece of nonfiction filmmaking.\nCo-presented by Founding Members 
- Cinema Eye Honors Legacy Awards!\n\nTickets: https://vidiotsfoundation.org
- /purchase/4912647/\n\nDetails: https://vidiotsfoundation.org/movies/portra
- it-of-jason/
-END:VEVENT
-BEGIN:VEVENT
-UID:4875732@vidiotsfoundation.org
-DTSTAMP:20261206T003000Z
-DTSTART;TZID=America/Los_Angeles:20261205T163000
-DTEND;TZID=America/Los_Angeles:20261205T174600
-SUMMARY:The Cinema Eye Shorts List – Program 2 – Sawyer Avenue\, Sunday
-  Morning\, La Tierra del Valor\, Free Joan Little
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4875732/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 76 min | F
- ormat: Digital\n\nSeries: Community Partners\, Groundbreaking Non-Fiction\
- , In the MUBI Microcinema\, Special Guests in Attendance\n\nJoin Vidiots a
- nd the Cinema Eye Honors for a full day of incredible documentary shorts -
-  from the mind-blowing and groundbreaking to the heartbreaking and vital\,
-  don't miss your chance to see all the best nonfiction short films of the 
- year in one glorious day!\nFilmmakers in Person!\n\nTickets: https://vidio
- tsfoundation.org/purchase/4875732/\n\nDetails: https://vidiotsfoundation.o
- rg/movies/the-cinema-eye-shorts-list-program-2-sawyer-avenue-sunday-mornin
- g-la-tierra-del-valor-free-joan-little/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4912651@vidiotsfoundation.org
-DTSTAMP:20261206T020000Z
-DTSTART;TZID=America/Los_Angeles:20261205T180000
-DTEND;TZID=America/Los_Angeles:20261205T202000
-SUMMARY:Annette
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4912651/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 140 min | 
- Format: Digital | Rating: R | Release year: 2021\n\nSeries: In the Eagle\,
-  Special Guests in Attendance\n\nVidiots and our friends and community par
- tners at 7th House \, the film programming arm of the Philosophical Resear
- ch Society are thrilled to welcome Los Angeles musical royalty Sparks for 
- a special 5th Anniversary screening of Leos Carax's mind-bending musical o
- ddity Annette (written and scored by Sparks!) followed by a conversation w
- ith the Mael Brothers!\n\nTickets: https://vidiotsfoundation.org/purchase/
- 4912651/\n\nDetails: https://vidiotsfoundation.org/movies/annette/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4875731@vidiotsfoundation.org
-DTSTAMP:20261206T031500Z
-DTSTART;TZID=America/Los_Angeles:20261205T191500
-DTEND;TZID=America/Los_Angeles:20261205T203500
-SUMMARY:The Cinema Eye Shorts List – Program 3 – Buckskin\, A Derailmen
- t\, Water Cooler\, They’re Here
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4875731/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 80 min | F
- ormat: Digital\n\nSeries: Community Partners\, Groundbreaking Non-Fiction\
- , In the MUBI Microcinema\, Special Guests in Attendance\n\nJoin Vidiots a
- nd the Cinema Eye Honors for a full day of incredible documentary shorts -
-  from the mind-blowing and groundbreaking to the heartbreaking and vital\,
-  don't miss your chance to see all the best nonfiction short films of the 
- year in one glorious day!\nFilmmakers in Person!\n\nTickets: https://vidio
- tsfoundation.org/purchase/4875731/\n\nDetails: https://vidiotsfoundation.o
- rg/movies/the-cinema-eye-shorts-list-program-3-buckskin-a-derailment-water
- -cooler-theyre-here/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4968391@vidiotsfoundation.org
-DTSTAMP:20261206T054500Z
-DTSTART;TZID=America/Los_Angeles:20261205T214500
-DTEND;TZID=America/Los_Angeles:20261205T232800
-SUMMARY:Scanners
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4968391/
-DESCRIPTION:Run time: 103 min | Format: Digital | Rating: R\n\nSeries: In t
- he Eagle\n\nA terrifying telepathic thriller with one of the most iconic p
- ractical effects in horror history\, Scanners will work its way into your 
- brain!\n\nTickets: https://vidiotsfoundation.org/purchase/4968391/\n\nDeta
- ils: https://vidiotsfoundation.org/movies/scanners/
+URL:https://vidiotsfoundation.org/purchase/4997997/
+DESCRIPTION:Run time: 91 min | Format: Digital\n\nSeries: Additional Shows\
+ , In the MUBI Microcinema\, Special Guests in Attendance\n\nJoin us in the
+  microcinema for Liz Sargent’s powerful and intimate debut drama examine
+ s the shifting demands placed on a unique — and uniquely challenged — 
+ family in a Florida suburb.\nWith Writer/Director Liz Sargent and Executiv
+ e Producer Lydia Storie in conversation with Dawn-Lyen Gardner after the D
+ ecember 3rd screening and a special introduction from Liz Sargent at the D
+ ecember 6th screening!\n\nTickets: https://vidiotsfoundation.org/purchase/
+ 4997997/\n\nDetails: https://vidiotsfoundation.org/movies/take-me-home/
 END:VEVENT
 END:VCALENDAR
