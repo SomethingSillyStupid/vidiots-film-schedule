@@ -8,25 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4997996@vidiotsfoundation.org
-DTSTAMP:20261207T001500Z
-DTSTART;TZID=America/Los_Angeles:20261206T161500
-DTEND;TZID=America/Los_Angeles:20261206T190900
-SUMMARY:You Can See Everything
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4997996/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 174 min | 
- Format: Digital | Rating: R\n\nSeries: Additional Shows\, Groundbreaking N
- on-Fiction\, In the MUBI Microcinema\n\nJoin us in the microcinema for the
-  documentary event of the year - Nathan Fielder and Lance Oppenheim's mind
- -blowing portrait of disgraced tech CEO Elizabeth Holmes\, and a post-mode
- rn look at what money and the pursuit of entertainment can do to the truth
- .\n\nTickets: https://vidiotsfoundation.org/purchase/4997996/\n\nDetails: 
- https://vidiotsfoundation.org/movies/you-can-see-everything/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:5007801@vidiotsfoundation.org
 DTSTAMP:20261209T030000Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
@@ -35,14 +16,15 @@ SUMMARY:You Can See Everything
 LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
   CA 90041
 URL:https://vidiotsfoundation.org/purchase/5007801/
-DESCRIPTION:Run time: 174 min | Format: Digital | Rating: R\n\nSeries: Addi
- tional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinema\n\nJoi
- n us in the microcinema for the documentary event of the year - Nathan Fie
- lder and Lance Oppenheim's mind-blowing portrait of disgraced tech CEO Eli
- zabeth Holmes\, and a post-modern look at what money and the pursuit of en
- tertainment can do to the truth.\n\nTickets: https://vidiotsfoundation.org
- /purchase/5007801/\n\nDetails: https://vidiotsfoundation.org/movies/you-ca
- n-see-everything/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 174 min | 
+ Format: Digital | Rating: R\n\nSeries: Additional Shows\, Groundbreaking N
+ on-Fiction\, In the MUBI Microcinema\n\nJoin us in the microcinema for the
+  documentary event of the year - Nathan Fielder and Lance Oppenheim's mind
+ -blowing portrait of disgraced tech CEO Elizabeth Holmes\, and a post-mode
+ rn look at what money and the pursuit of entertainment can do to the truth
+ .\n\nTickets: https://vidiotsfoundation.org/purchase/5007801/\n\nDetails: 
+ https://vidiotsfoundation.org/movies/you-can-see-everything/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:5007379@vidiotsfoundation.org
@@ -272,14 +254,13 @@ SUMMARY:Home Alone 2: Lost in New York
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4912781/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 120 min | 
- Format: Digital | Rating: PG\n\nSeries: Be It!\, Films for Everyone\, In t
- he Eagle\, Remembering Catherine O'Hara\, Remembering Tim Curry - Don't Dr
- eam It\, Special Guests in Attendance\n\nA second helping of a very specia
- l Culkin Christmas with a special introduction from McCallister Family Mem
- bers!\n\nTickets: https://vidiotsfoundation.org/purchase/4912781/\n\nDetai
- ls: https://vidiotsfoundation.org/movies/home-alone-2-lost-in-new-york/
-STATUS:TENTATIVE
+DESCRIPTION:Run time: 120 min | Format: Digital | Rating: PG\n\nSeries: Be 
+ It!\, Films for Everyone\, In the Eagle\, Remembering Catherine O'Hara\, R
+ emembering Tim Curry - Don't Dream It\, Special Guests in Attendance\n\nA 
+ second helping of a very special Culkin Christmas with a special introduct
+ ion from McCallister Family Members!\n\nTickets: https://vidiotsfoundation
+ .org/purchase/4912781/\n\nDetails: https://vidiotsfoundation.org/movies/ho
+ me-alone-2-lost-in-new-york/
 END:VEVENT
 BEGIN:VEVENT
 UID:5007759@vidiotsfoundation.org
@@ -339,14 +320,12 @@ SUMMARY:Desert Hearts
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4912784/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 91 min | F
- ormat: Digital | Rating: R\n\nSeries: Community Partners\, In the Eagle\, 
- Special Guests in Attendance\n\nVidiots and community partners Outfest are
-  thrilled to welcome Director/Producer Donna Deitch for a special 40th Ann
- iversary screening of her seminal sapphic romance Desert Hearts .\n\nTicke
- ts: https://vidiotsfoundation.org/purchase/4912784/\n\nDetails: https://vi
- diotsfoundation.org/movies/desert-hearts/
-STATUS:TENTATIVE
+DESCRIPTION:Run time: 91 min | Format: Digital | Rating: R\n\nSeries: Commu
+ nity Partners\, In the Eagle\, Special Guests in Attendance\n\nVidiots and
+  community partners Outfest are thrilled to welcome Director/Producer Donn
+ a Deitch for a special 40th Anniversary screening of her seminal sapphic r
+ omance Desert Hearts .\n\nTickets: https://vidiotsfoundation.org/purchase/
+ 4912784/\n\nDetails: https://vidiotsfoundation.org/movies/desert-hearts/
 END:VEVENT
 BEGIN:VEVENT
 UID:4946180@vidiotsfoundation.org
@@ -357,17 +336,19 @@ SUMMARY:TheyDream
 LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
   CA 90041
 URL:https://vidiotsfoundation.org/purchase/4946180/
-DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
- es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
- a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
- the most heartfelt and imaginative documentaries of all time - William Cab
- allero's wonderfully creative and moving TheyDream. Presented in a variety
-  of animation styles\, this mixed media gem examines the transformative na
- ture of grief\, for the director\, his mother\, and other members of their
-  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
- r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
- December 14th screening!\n\nTickets: https://vidiotsfoundation.org/purchas
- e/4946180/\n\nDetails: https://vidiotsfoundation.org/movies/theydream/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 91 min | F
+ ormat: Digital | Release year: 2026\n\nSeries: Additional Shows\, Groundbr
+ eaking Non-Fiction\, In the MUBI Microcinema\, Special Guests in Attendanc
+ e\n\nJoin us in the microcinema for one of the most heartfelt and imaginat
+ ive documentaries of all time - William Caballero's wonderfully creative a
+ nd moving TheyDream. Presented in a variety of animation styles\, this mix
+ ed media gem examines the transformative nature of grief\, for the directo
+ r\, his mother\, and other members of their tight knit Puerto Rican family
+  in Fayetteville\, North Carolina.\nDirector William D. Caballero and prod
+ ucer Erin Ploss-Campoamor in person at the December 14th screening!\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/4946180/\n\nDetails: https://
+ vidiotsfoundation.org/movies/theydream/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:4918289@vidiotsfoundation.org
@@ -394,13 +375,11 @@ SUMMARY:Vidiots Hornyfest – Portrait of a Lady on Fire
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4933208/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 120 min | 
- Format: Digital | Release year: 2019\n\nSeries: Doors Open at 6\, In the E
- agle\, Vidiots Hornyfest\n\nCéline Sciamma's sumptuous eighteenth-century
-  romance between an artist and her subject.\n\nTickets: https://vidiotsfou
- ndation.org/purchase/4933208/\n\nDetails: https://vidiotsfoundation.org/mo
- vies/portrait-of-a-lady-on-fire/
-STATUS:TENTATIVE
+DESCRIPTION:Run time: 120 min | Format: Digital | Release year: 2019\n\nSer
+ ies: Doors Open at 6\, In the Eagle\, Vidiots Hornyfest\n\nCéline Sciamma
+ 's sumptuous eighteenth-century romance between an artist and her subject.
+ \n\nTickets: https://vidiotsfoundation.org/purchase/4933208/\n\nDetails: h
+ ttps://vidiotsfoundation.org/movies/portrait-of-a-lady-on-fire/
 END:VEVENT
 BEGIN:VEVENT
 UID:4942951@vidiotsfoundation.org
@@ -960,12 +939,11 @@ SUMMARY:The Muppet Christmas Carol
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918335/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 89 min | F
- ormat: Digital | Rating: All Ages\n\nSeries: Films for Everyone\, In the E
- agle\n\nLearn the true meaning of Christmas - with Puppets!\n\nTickets: ht
- tps://vidiotsfoundation.org/purchase/4918335/\n\nDetails: https://vidiotsf
- oundation.org/movies/the-muppet-christmas-carol/
-STATUS:TENTATIVE
+DESCRIPTION:Run time: 89 min | Format: Digital | Rating: All Ages\n\nSeries
+ : Films for Everyone\, In the Eagle\n\nLearn the true meaning of Christmas
+  - with Puppets!\n\nTickets: https://vidiotsfoundation.org/purchase/491833
+ 5/\n\nDetails: https://vidiotsfoundation.org/movies/the-muppet-christmas-c
+ arol/
 END:VEVENT
 BEGIN:VEVENT
 UID:5043986@vidiotsfoundation.org
