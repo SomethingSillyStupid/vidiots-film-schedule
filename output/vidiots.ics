@@ -8,41 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:5007801@vidiotsfoundation.org
-DTSTAMP:20261209T030000Z
-DTSTART;TZID=America/Los_Angeles:20261208T190000
-DTEND;TZID=America/Los_Angeles:20261208T215400
-SUMMARY:You Can See Everything
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007801/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 174 min | 
- Format: Digital | Rating: R\n\nSeries: Additional Shows\, Groundbreaking N
- on-Fiction\, In the MUBI Microcinema\n\nJoin us in the microcinema for the
-  documentary event of the year - Nathan Fielder and Lance Oppenheim's mind
- -blowing portrait of disgraced tech CEO Elizabeth Holmes\, and a post-mode
- rn look at what money and the pursuit of entertainment can do to the truth
- .\n\nTickets: https://vidiotsfoundation.org/purchase/5007801/\n\nDetails: 
- https://vidiotsfoundation.org/movies/you-can-see-everything/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:5007379@vidiotsfoundation.org
-DTSTAMP:20261209T033000Z
-DTSTART;TZID=America/Los_Angeles:20261208T193000
-DTEND;TZID=America/Los_Angeles:20261208T210100
-SUMMARY:Brother Verses Brother
-LOCATION:Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 90041
-URL:https://events.humanitix.com/kcrw-partner-screening-brother-verses-brot
- her
-DESCRIPTION:Run time: 91 min | Format: Digital\n\nKCRW\, Vidiots\, and Pict
- urehouse invite you to a special screening of Brother Verses Brother follo
- wed by a conversation and performance with The Brothers Gold (Ethan and Ar
- i Gold) moderated by KCRW’s Madeleine Brand .\n\nTickets: https://events
- .humanitix.com/kcrw-partner-screening-brother-verses-brother\n\nDetails: h
- ttps://vidiotsfoundation.org/movies/brother-verses-brother/
-END:VEVENT
-BEGIN:VEVENT
 UID:4942886@vidiotsfoundation.org
 DTSTAMP:20261211T231500Z
 DTSTART;TZID=America/Los_Angeles:20261211T151500
@@ -375,11 +340,13 @@ SUMMARY:Vidiots Hornyfest – Portrait of a Lady on Fire
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4933208/
-DESCRIPTION:Run time: 120 min | Format: Digital | Release year: 2019\n\nSer
- ies: Doors Open at 6\, In the Eagle\, Vidiots Hornyfest\n\nCéline Sciamma
- 's sumptuous eighteenth-century romance between an artist and her subject.
- \n\nTickets: https://vidiotsfoundation.org/purchase/4933208/\n\nDetails: h
- ttps://vidiotsfoundation.org/movies/portrait-of-a-lady-on-fire/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 120 min | 
+ Format: Digital | Release year: 2019\n\nSeries: Doors Open at 6\, In the E
+ agle\, Vidiots Hornyfest\n\nCéline Sciamma's sumptuous eighteenth-century
+  romance between an artist and her subject.\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/4933208/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/portrait-of-a-lady-on-fire/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:4942951@vidiotsfoundation.org
@@ -508,14 +475,15 @@ SUMMARY:Emmet Otter’s Jug-band Christmas + Pee-wee’s Playhouse Christma
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4968912/
-DESCRIPTION:Run time: 87 min | Format: Digital | Rating: All Ages\n\nSeries
- : Films for Everyone\, In the Eagle\n\nBring your little ones\, or your ad
- ult besties\, for a delightful double feature of epic holiday proportions 
- when Vidiots lights up our screen with two of the most enchanting holiday 
- specials of all time!\nSpecial Discounted Tickets!\n\nTickets: https://vid
- iotsfoundation.org/purchase/4968912/\n\nDetails: https://vidiotsfoundation
- .org/movies/emmet-otters-jugband-christmas-pee-wees-playhouse-christmas-sp
- ecial/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 87 min | F
+ ormat: Digital | Rating: All Ages\n\nSeries: Films for Everyone\, In the E
+ agle\n\nBring your little ones\, or your adult besties\, for a delightful 
+ double feature of epic holiday proportions when Vidiots lights up our scre
+ en with two of the most enchanting holiday specials of all time!\nSpecial 
+ Discounted Tickets!\n\nTickets: https://vidiotsfoundation.org/purchase/496
+ 8912/\n\nDetails: https://vidiotsfoundation.org/movies/emmet-otters-jugban
+ d-christmas-pee-wees-playhouse-christmas-special/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:5043944@vidiotsfoundation.org
@@ -939,11 +907,13 @@ SUMMARY:The Muppet Christmas Carol
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918335/
-DESCRIPTION:Run time: 89 min | Format: Digital | Rating: All Ages\n\nSeries
- : Films for Everyone\, In the Eagle\n\nLearn the true meaning of Christmas
-  - with Puppets!\n\nTickets: https://vidiotsfoundation.org/purchase/491833
- 5/\n\nDetails: https://vidiotsfoundation.org/movies/the-muppet-christmas-c
- arol/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 89 min | F
+ ormat: Digital | Rating: All Ages\n\nSeries: Films for Everyone\, In the E
+ agle\, Remembering Sir Michael Caine\n\nLearn the true meaning of Christma
+ s - with Puppets!\n\nTickets: https://vidiotsfoundation.org/purchase/49183
+ 35/\n\nDetails: https://vidiotsfoundation.org/movies/the-muppet-christmas-
+ carol/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:5043986@vidiotsfoundation.org
@@ -1500,5 +1470,40 @@ DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
  from one of the greatest living legends of world cinema is a true cinemati
  c gift!\n\nTickets: https://vidiotsfoundation.org/purchase/5044130/\n\nDet
  ails: https://vidiotsfoundation.org/movies/bitter-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007801@vidiotsfoundation.org
+DTSTAMP:20261209T030000Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T215400
+SUMMARY:You Can See Everything
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007801/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 174 min | 
+ Format: Digital | Rating: R\n\nSeries: Additional Shows\, Groundbreaking N
+ on-Fiction\, In the MUBI Microcinema\n\nJoin us in the microcinema for the
+  documentary event of the year - Nathan Fielder and Lance Oppenheim's mind
+ -blowing portrait of disgraced tech CEO Elizabeth Holmes\, and a post-mode
+ rn look at what money and the pursuit of entertainment can do to the truth
+ .\n\nTickets: https://vidiotsfoundation.org/purchase/5007801/\n\nDetails: 
+ https://vidiotsfoundation.org/movies/you-can-see-everything/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:5007379@vidiotsfoundation.org
+DTSTAMP:20261209T033000Z
+DTSTART;TZID=America/Los_Angeles:20261208T193000
+DTEND;TZID=America/Los_Angeles:20261208T210100
+SUMMARY:Brother Verses Brother
+LOCATION:Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 90041
+URL:https://events.humanitix.com/kcrw-partner-screening-brother-verses-brot
+ her
+DESCRIPTION:Run time: 91 min | Format: Digital\n\nKCRW\, Vidiots\, and Pict
+ urehouse invite you to a special screening of Brother Verses Brother follo
+ wed by a conversation and performance with The Brothers Gold (Ethan and Ar
+ i Gold) moderated by KCRW’s Madeleine Brand .\n\nTickets: https://events
+ .humanitix.com/kcrw-partner-screening-brother-verses-brother\n\nDetails: h
+ ttps://vidiotsfoundation.org/movies/brother-verses-brother/
 END:VEVENT
 END:VCALENDAR
