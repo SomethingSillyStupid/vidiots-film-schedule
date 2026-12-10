@@ -48,12 +48,13 @@ SUMMARY:Mouse
 LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
   CA 90041
 URL:https://vidiotsfoundation.org/purchase/5003310/
-DESCRIPTION:Run time: 120 min | Format: Digital | Rating: R\n\nSeries: Addi
- tional Shows\, In the MUBI Microcinema\n\nBring your mom and a box of tiss
- ues and get ready to feel all the feels with this exceptional\, naturalist
- ic\, and incredibly moving queer coming-of-age triumph!\n\nTickets: https:
- //vidiotsfoundation.org/purchase/5003310/\n\nDetails: https://vidiotsfound
- ation.org/movies/mouse/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 120 min | 
+ Format: Digital | Rating: R\n\nSeries: Additional Shows\, In the MUBI Micr
+ ocinema\n\nBring your mom and a box of tissues and get ready to feel all t
+ he feels with this exceptional\, naturalistic\, and incredibly moving quee
+ r coming-of-age triumph!\n\nTickets: https://vidiotsfoundation.org/purchas
+ e/5003310/\n\nDetails: https://vidiotsfoundation.org/movies/mouse/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:4918276@vidiotsfoundation.org
@@ -313,9 +314,9 @@ DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 91 min | F
  ed media gem examines the transformative nature of grief\, for the directo
  r\, his mother\, and other members of their tight knit Puerto Rican family
   in Fayetteville\, North Carolina.\nDirector William D. Caballero and prod
- ucer Erin Ploss-Campoamor in person at the December 14th screening!\n\nTic
- kets: https://vidiotsfoundation.org/purchase/4946180/\n\nDetails: https://
- vidiotsfoundation.org/movies/theydream/
+ ucer Erin Ploss-Campoamor in person at the December 14th screening\, 18th\
+ , and 19th screenings!\n\nTickets: https://vidiotsfoundation.org/purchase/
+ 4946180/\n\nDetails: https://vidiotsfoundation.org/movies/theydream/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
@@ -434,8 +435,9 @@ DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
  ture of grief\, for the director\, his mother\, and other members of their
   tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
  r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
- December 14th screening!\n\nTickets: https://vidiotsfoundation.org/purchas
- e/5007535/\n\nDetails: https://vidiotsfoundation.org/movies/theydream/
+ December 14th screening\, 18th\, and 19th screenings!\n\nTickets: https://
+ vidiotsfoundation.org/purchase/5007535/\n\nDetails: https://vidiotsfoundat
+ ion.org/movies/theydream/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918292@vidiotsfoundation.org
@@ -537,8 +539,9 @@ DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
  ture of grief\, for the director\, his mother\, and other members of their
   tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
  r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
- December 14th screening!\n\nTickets: https://vidiotsfoundation.org/purchas
- e/5007708/\n\nDetails: https://vidiotsfoundation.org/movies/theydream/
+ December 14th screening\, 18th\, and 19th screenings!\n\nTickets: https://
+ vidiotsfoundation.org/purchase/5007708/\n\nDetails: https://vidiotsfoundat
+ ion.org/movies/theydream/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918303@vidiotsfoundation.org
@@ -644,9 +647,10 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918312/
 DESCRIPTION:Run time: 142 min | Format: Digital | Rating: PG\n\nSeries: Fil
- ms for Everyone\, In the Eagle\, TeenTix LA\n\nWhat if Peter Pan grew up?\
- n\nTickets: https://vidiotsfoundation.org/purchase/4918312/\n\nDetails: ht
- tps://vidiotsfoundation.org/movies/hook/
+ ms for Everyone\, In the Eagle\, TeenTix LA\n\nBring your pixie dust and i
+ magination for Steven Spielberg's magical tale of arrested development!\n\
+ nTickets: https://vidiotsfoundation.org/purchase/4918312/\n\nDetails: http
+ s://vidiotsfoundation.org/movies/hook/
 END:VEVENT
 BEGIN:VEVENT
 UID:5007711@vidiotsfoundation.org
@@ -666,8 +670,9 @@ DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
  ture of grief\, for the director\, his mother\, and other members of their
   tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
  r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
- December 14th screening!\n\nTickets: https://vidiotsfoundation.org/purchas
- e/5007711/\n\nDetails: https://vidiotsfoundation.org/movies/theydream/
+ December 14th screening\, 18th\, and 19th screenings!\n\nTickets: https://
+ vidiotsfoundation.org/purchase/5007711/\n\nDetails: https://vidiotsfoundat
+ ion.org/movies/theydream/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918322@vidiotsfoundation.org
@@ -815,15 +820,18 @@ BEGIN:VEVENT
 UID:4918327@vidiotsfoundation.org
 DTSTAMP:20261223T033000Z
 DTSTART;TZID=America/Los_Angeles:20261222T193000
-DTEND;TZID=America/Los_Angeles:20261222T214000
-SUMMARY:Dreamgirls
+DTEND;TZID=America/Los_Angeles:20261222T215300
+SUMMARY:Brazil
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918327/
-DESCRIPTION:Run time: 130 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\, TeenTix LA\n\nAll you have to do is dream.\n\nTickets: http
- s://vidiotsfoundation.org/purchase/4918327/\n\nDetails: https://vidiotsfou
- ndation.org/movies/dreamgirls/
+DESCRIPTION:Run time: 143 min | Format: 4K Digital | Rating: R\n\nSeries: I
+ n the Eagle\n\nOne of the most wildly surreal and inventive science fictio
+ n films ever\, Terry Gilliam's mind-blowing Brazil paints a bleak dystopia
+ n portrait of bureaucracy\, police overreach\, and terrorism suffused with
+  astonishing visuals and absurd humor.\nNew 4K Restoration of the Director
+ 's Cut\n\nTickets: https://vidiotsfoundation.org/purchase/4918327/\n\nDeta
+ ils: https://vidiotsfoundation.org/movies/brazil/
 END:VEVENT
 BEGIN:VEVENT
 UID:5043966@vidiotsfoundation.org
