@@ -8,67 +8,52 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4918278@vidiotsfoundation.org
-DTSTAMP:20261212T210000Z
-DTSTART;TZID=America/Los_Angeles:20261212T130000
-DTEND;TZID=America/Los_Angeles:20261212T143500
-SUMMARY:Nausicaä of the Valley of the Wind (English Dubbed)
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918278/
-DESCRIPTION:Run time: 95 min | Format: Digital | Rating: PG | Release year:
-  1984\n\nSeries: Films for Everyone\, In the Eagle\n\nFrom visionary anima
- tion master Hayao Miyazaki\, comes this epic masterpiece of sweeping scope
-  and grandeur that remains one of the most breathtaking and exhilarating a
- nimated films of all time.\n\nTickets: https://vidiotsfoundation.org/purch
- ase/4918278/\n\nDetails: https://vidiotsfoundation.org/movies/nausicaa/
+UID:5003325@vidiotsfoundation.org
+DTSTAMP:20261212T220000Z
+DTSTART;TZID=America/Los_Angeles:20261212T140000
+DTEND;TZID=America/Los_Angeles:20261212T161100
+SUMMARY:Wildwood
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5003325/
+DESCRIPTION:Run time: 131 min | Format: Digital | Rating: PG-13\n\nSeries: 
+ Additional Shows\, In the MUBI Microcinema\n\nA handmade stop-motion sweep
+ ing adventure about love\, sacrifice\, and the magic that reveals itself w
+ hen we dare to look beyond the familiar.\nMore Screenings added by popular
+  demand!\n\nTickets: https://vidiotsfoundation.org/purchase/5003325/\n\nDe
+ tails: https://vidiotsfoundation.org/movies/wildwood/
 END:VEVENT
 BEGIN:VEVENT
-UID:4918280@vidiotsfoundation.org
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=America/Los_Angeles:20261212T160000
-DTEND;TZID=America/Los_Angeles:20261212T174300
-SUMMARY:Grumpy Old Men on 35mm
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918280/
-DESCRIPTION:Run time: 103 min | Format: 35mm Film | Rating: PG-13\n\nSeries
- : 35mm Film\, In the Eagle\, TeenTix LA\n\nTwo of our favorite curmudgeons
-  are teaming up for a comedy that's equal parts snark and feel-good fun!\n
- \nTickets: https://vidiotsfoundation.org/purchase/4918280/\n\nDetails: htt
- ps://vidiotsfoundation.org/movies/grumpy-old-men/
+UID:5003326@vidiotsfoundation.org
+DTSTAMP:20261213T013000Z
+DTSTART;TZID=America/Los_Angeles:20261212T173000
+DTEND;TZID=America/Los_Angeles:20261212T193000
+SUMMARY:Mouse
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5003326/
+DESCRIPTION:Run time: 120 min | Format: Digital | Rating: R\n\nSeries: Addi
+ tional Shows\, In the MUBI Microcinema\n\nBring your mom and a box of tiss
+ ues and get ready to feel all the feels with this exceptional\, naturalist
+ ic\, and incredibly moving queer coming-of-age triumph!\n\nTickets: https:
+ //vidiotsfoundation.org/purchase/5003326/\n\nDetails: https://vidiotsfound
+ ation.org/movies/mouse/
 END:VEVENT
 BEGIN:VEVENT
-UID:4918281@vidiotsfoundation.org
-DTSTAMP:20261213T030000Z
-DTSTART;TZID=America/Los_Angeles:20261212T190000
-DTEND;TZID=America/Los_Angeles:20261212T205300
-SUMMARY:Vidiots Hornyfest – Body Heat on 35mm
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918281/
-DESCRIPTION:Run time: 113 min | Format: 35mm Film | Rating: R\n\nSeries: 35
- mm Film\, In the Eagle\, Vidiots Hornyfest\n\nKathleen Turner scorches the
-  screen in this overtly erotic Neo-Noir from Lawrence Kasdan.\n\nTickets: 
- https://vidiotsfoundation.org/purchase/4918281/\n\nDetails: https://vidiot
- sfoundation.org/movies/body-heat/
-END:VEVENT
-BEGIN:VEVENT
-UID:5039863@vidiotsfoundation.org
-DTSTAMP:20261213T054500Z
-DTSTART;TZID=America/Los_Angeles:20261212T214500
-DTEND;TZID=America/Los_Angeles:20261213T000000
-SUMMARY:Twin Peaks: Fire Walk with Me
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/5039863/
-DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R\n\nSeries: In t
- he Eagle\, The Lynchian Legacy\n\nAn unparalleled cinematic nightmare with
-  some of the most disturbing imagery of Lynch's vast career - and certainl
- y within the mythology of the Twin Peaks universe - you won't want to slee
- p on this big screen treasure.\n\nTickets: https://vidiotsfoundation.org/p
- urchase/5039863/\n\nDetails: https://vidiotsfoundation.org/movies/twin-pea
- ks-fire-walk-with-me/
+UID:5033421@vidiotsfoundation.org
+DTSTAMP:20261213T043000Z
+DTSTART;TZID=America/Los_Angeles:20261212T203000
+DTEND;TZID=America/Los_Angeles:20261212T223000
+SUMMARY:Mouse
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5033421/
+DESCRIPTION:Run time: 120 min | Format: Digital | Rating: R\n\nSeries: Addi
+ tional Shows\, In the MUBI Microcinema\n\nBring your mom and a box of tiss
+ ues and get ready to feel all the feels with this exceptional\, naturalist
+ ic\, and incredibly moving queer coming-of-age triumph!\n\nTickets: https:
+ //vidiotsfoundation.org/purchase/5033421/\n\nDetails: https://vidiotsfound
+ ation.org/movies/mouse/
 END:VEVENT
 BEGIN:VEVENT
 UID:4912781@vidiotsfoundation.org
@@ -89,6 +74,22 @@ DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 120 min |
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:5007759@vidiotsfoundation.org
+DTSTAMP:20261213T203000Z
+DTSTART;TZID=America/Los_Angeles:20261213T123000
+DTEND;TZID=America/Los_Angeles:20261213T144100
+SUMMARY:Wildwood
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007759/
+DESCRIPTION:Run time: 131 min | Format: Digital | Rating: PG-13\n\nSeries: 
+ Additional Shows\, In the MUBI Microcinema\n\nA handmade stop-motion sweep
+ ing adventure about love\, sacrifice\, and the magic that reveals itself w
+ hen we dare to look beyond the familiar.\nMore Screenings added by popular
+  demand!\n\nTickets: https://vidiotsfoundation.org/purchase/5007759/\n\nDe
+ tails: https://vidiotsfoundation.org/movies/wildwood/
+END:VEVENT
+BEGIN:VEVENT
 UID:4912777@vidiotsfoundation.org
 DTSTAMP:20261213T233000Z
 DTSTART;TZID=America/Los_Angeles:20261213T153000
@@ -104,6 +105,22 @@ DESCRIPTION:Run time: 95 min | Format: Digital\n\nSeries: Community Partner
  na labor activist Dolores Huerta .\nCome early for a live DJ Set from DJ J
  oey T from 2:30-3:30pm!\n\nTickets: https://vidiotsfoundation.org/purchase
  /4912777/\n\nDetails: https://vidiotsfoundation.org/movies/dolores/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007760@vidiotsfoundation.org
+DTSTAMP:20261213T234500Z
+DTSTART;TZID=America/Los_Angeles:20261213T154500
+DTEND;TZID=America/Los_Angeles:20261213T174500
+SUMMARY:Mouse
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007760/
+DESCRIPTION:Run time: 120 min | Format: Digital | Rating: R\n\nSeries: Addi
+ tional Shows\, In the MUBI Microcinema\n\nBring your mom and a box of tiss
+ ues and get ready to feel all the feels with this exceptional\, naturalist
+ ic\, and incredibly moving queer coming-of-age triumph!\n\nTickets: https:
+ //vidiotsfoundation.org/purchase/5007760/\n\nDetails: https://vidiotsfound
+ ation.org/movies/mouse/
 END:VEVENT
 BEGIN:VEVENT
 UID:4912784@vidiotsfoundation.org
@@ -161,6 +178,22 @@ DESCRIPTION:Run time: 120 min | Format: Digital | Rating: R\n\nSeries: Door
   legendary Leonard Cohen\, McCabe & Mrs. Miller is a masterpiece on every 
  level.\n\nTickets: https://vidiotsfoundation.org/purchase/4918289/\n\nDeta
  ils: https://vidiotsfoundation.org/movies/mccabe-mrs-miller/
+END:VEVENT
+BEGIN:VEVENT
+UID:4968324@vidiotsfoundation.org
+DTSTAMP:20261216T030000Z
+DTSTART;TZID=America/Los_Angeles:20261215T190000
+DTEND;TZID=America/Los_Angeles:20261215T213700
+SUMMARY:Project Hail Mary
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4968324/
+DESCRIPTION:Run time: 157 min | Format: 35mm Film\n\nSeries: Free Events\, 
+ In the Eagle\, Special Guests in Attendance\n\nVidiots and MGM Amazon Stud
+ ios invite you to a special screening of Project Hail Mary followed by a c
+ onversation with screenwriter Drew Goddard !\n\nTickets: https://vidiotsfo
+ undation.org/purchase/4968324/\n\nDetails: https://vidiotsfoundation.org/m
+ ovies/project-hail-mary/
 END:VEVENT
 BEGIN:VEVENT
 UID:4933208@vidiotsfoundation.org
@@ -1316,96 +1349,66 @@ DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
  ails: https://vidiotsfoundation.org/movies/bitter-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:4942886@vidiotsfoundation.org
-DTSTAMP:20261211T231500Z
-DTSTART;TZID=America/Los_Angeles:20261211T151500
-DTEND;TZID=America/Los_Angeles:20261211T174000
-SUMMARY:Paris\, Texas
+UID:4918278@vidiotsfoundation.org
+DTSTAMP:20261212T210000Z
+DTSTART;TZID=America/Los_Angeles:20261212T130000
+DTEND;TZID=America/Los_Angeles:20261212T143500
+SUMMARY:Nausicaä of the Valley of the Wind (English Dubbed)
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4942886/
-DESCRIPTION:Run time: 145 min | Format: 4K Digital\n\nSeries: 100 Years of 
- Harry Dean Stanton\, In the Eagle\n\nOur beloved Harry Dean Stanton stars 
- in Wim Wenders' dreamy and ponderous Paris\, Texas \, a profoundly moving 
- character study written by Pulitzer Prize–winning playwright Sam Shepard
- .\n4K Restoration\n\nTickets: https://vidiotsfoundation.org/purchase/49428
- 86/\n\nDetails: https://vidiotsfoundation.org/movies/paris-texas/
+URL:https://vidiotsfoundation.org/purchase/4918278/
+DESCRIPTION:Run time: 95 min | Format: Digital | Rating: PG | Release year:
+  1984\n\nSeries: Films for Everyone\, In the Eagle\n\nFrom visionary anima
+ tion master Hayao Miyazaki\, comes this epic masterpiece of sweeping scope
+  and grandeur that remains one of the most breathtaking and exhilarating a
+ nimated films of all time.\n\nTickets: https://vidiotsfoundation.org/purch
+ ase/4918278/\n\nDetails: https://vidiotsfoundation.org/movies/nausicaa/
 END:VEVENT
 BEGIN:VEVENT
-UID:5003316@vidiotsfoundation.org
-DTSTAMP:20261211T233000Z
-DTSTART;TZID=America/Los_Angeles:20261211T153000
-DTEND;TZID=America/Los_Angeles:20261211T173000
-SUMMARY:Mouse
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5003316/
-DESCRIPTION:Run time: 120 min | Format: Digital | Rating: R\n\nSeries: Addi
- tional Shows\, In the MUBI Microcinema\n\nBring your mom and a box of tiss
- ues and get ready to feel all the feels with this exceptional\, naturalist
- ic\, and incredibly moving queer coming-of-age triumph!\n\nTickets: https:
- //vidiotsfoundation.org/purchase/5003316/\n\nDetails: https://vidiotsfound
- ation.org/movies/mouse/
-END:VEVENT
-BEGIN:VEVENT
-UID:5003310@vidiotsfoundation.org
-DTSTAMP:20261212T023000Z
-DTSTART;TZID=America/Los_Angeles:20261211T183000
-DTEND;TZID=America/Los_Angeles:20261211T203000
-SUMMARY:Mouse
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5003310/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 120 min | 
- Format: Digital | Rating: R\n\nSeries: Additional Shows\, In the MUBI Micr
- ocinema\n\nBring your mom and a box of tissues and get ready to feel all t
- he feels with this exceptional\, naturalistic\, and incredibly moving quee
- r coming-of-age triumph!\n\nTickets: https://vidiotsfoundation.org/purchas
- e/5003310/\n\nDetails: https://vidiotsfoundation.org/movies/mouse/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4918276@vidiotsfoundation.org
-DTSTAMP:20261212T030000Z
-DTSTART;TZID=America/Los_Angeles:20261211T190000
-DTEND;TZID=America/Los_Angeles:20261211T211600
-SUMMARY:The Holiday
+UID:4918280@vidiotsfoundation.org
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=America/Los_Angeles:20261212T160000
+DTEND;TZID=America/Los_Angeles:20261212T174300
+SUMMARY:Grumpy Old Men on 35mm
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918276/
-DESCRIPTION:Run time: 136 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\n\nCome thaw your frozen hearts at Vidiots with Nancy Meyers'
-  beloved switcheroo rom-com!\n\nTickets: https://vidiotsfoundation.org/pur
- chase/4918276/\n\nDetails: https://vidiotsfoundation.org/movies/the-holida
- y/
+URL:https://vidiotsfoundation.org/purchase/4918280/
+DESCRIPTION:Run time: 103 min | Format: 35mm Film | Rating: PG-13\n\nSeries
+ : 35mm Film\, In the Eagle\, TeenTix LA\n\nTwo of our favorite curmudgeons
+  are teaming up for a comedy that's equal parts snark and feel-good fun!\n
+ \nTickets: https://vidiotsfoundation.org/purchase/4918280/\n\nDetails: htt
+ ps://vidiotsfoundation.org/movies/grumpy-old-men/
 END:VEVENT
 BEGIN:VEVENT
-UID:5003312@vidiotsfoundation.org
-DTSTAMP:20261212T053000Z
-DTSTART;TZID=America/Los_Angeles:20261211T213000
-DTEND;TZID=America/Los_Angeles:20261211T234100
-SUMMARY:Wildwood
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5003312/
-DESCRIPTION:Run time: 131 min | Format: Digital | Rating: PG-13\n\nSeries: 
- Additional Shows\, In the MUBI Microcinema\n\nA handmade stop-motion sweep
- ing adventure about love\, sacrifice\, and the magic that reveals itself w
- hen we dare to look beyond the familiar.\nMore Screenings added by popular
-  demand!\n\nTickets: https://vidiotsfoundation.org/purchase/5003312/\n\nDe
- tails: https://vidiotsfoundation.org/movies/wildwood/
-END:VEVENT
-BEGIN:VEVENT
-UID:4918277@vidiotsfoundation.org
-DTSTAMP:20261212T055500Z
-DTSTART;TZID=America/Los_Angeles:20261211T215500
-DTEND;TZID=America/Los_Angeles:20261211T234300
-SUMMARY:In Bruges
+UID:4918281@vidiotsfoundation.org
+DTSTAMP:20261213T030000Z
+DTSTART;TZID=America/Los_Angeles:20261212T190000
+DTEND;TZID=America/Los_Angeles:20261212T205300
+SUMMARY:Vidiots Hornyfest – Body Heat on 35mm
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918277/
-DESCRIPTION:Run time: 108 min | Format: Digital\n\nSeries: In the Eagle\n\n
- Shoot first. Sightsee later.\n\nTickets: https://vidiotsfoundation.org/pur
- chase/4918277/\n\nDetails: https://vidiotsfoundation.org/movies/in-bruges/
+URL:https://vidiotsfoundation.org/purchase/4918281/
+DESCRIPTION:Run time: 113 min | Format: 35mm Film | Rating: R\n\nSeries: 35
+ mm Film\, In the Eagle\, Vidiots Hornyfest\n\nKathleen Turner scorches the
+  screen in this overtly erotic Neo-Noir from Lawrence Kasdan.\n\nTickets: 
+ https://vidiotsfoundation.org/purchase/4918281/\n\nDetails: https://vidiot
+ sfoundation.org/movies/body-heat/
+END:VEVENT
+BEGIN:VEVENT
+UID:5039863@vidiotsfoundation.org
+DTSTAMP:20261213T054500Z
+DTSTART;TZID=America/Los_Angeles:20261212T214500
+DTEND;TZID=America/Los_Angeles:20261213T000000
+SUMMARY:Twin Peaks: Fire Walk with Me
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5039863/
+DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R\n\nSeries: In t
+ he Eagle\, The Lynchian Legacy\n\nAn unparalleled cinematic nightmare with
+  some of the most disturbing imagery of Lynch's vast career - and certainl
+ y within the mythology of the Twin Peaks universe - you won't want to slee
+ p on this big screen treasure.\n\nTickets: https://vidiotsfoundation.org/p
+ urchase/5039863/\n\nDetails: https://vidiotsfoundation.org/movies/twin-pea
+ ks-fire-walk-with-me/
 END:VEVENT
 END:VCALENDAR
