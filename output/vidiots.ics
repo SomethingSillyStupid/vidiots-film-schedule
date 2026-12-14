@@ -8,45 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4946180@vidiotsfoundation.org
-DTSTAMP:20261215T030000Z
-DTSTART;TZID=America/Los_Angeles:20261214T190000
-DTEND;TZID=America/Los_Angeles:20261214T203100
-SUMMARY:TheyDream
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4946180/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 91 min | F
- ormat: Digital | Release year: 2026\n\nSeries: Additional Shows\, Groundbr
- eaking Non-Fiction\, In the MUBI Microcinema\, Special Guests in Attendanc
- e\n\nJoin us in the microcinema for one of the most heartfelt and imaginat
- ive documentaries of all time - William Caballero's wonderfully creative a
- nd moving TheyDream. Presented in a variety of animation styles\, this mix
- ed media gem examines the transformative nature of grief\, for the directo
- r\, his mother\, and other members of their tight knit Puerto Rican family
-  in Fayetteville\, North Carolina.\nDirector William D. Caballero and prod
- ucer Erin Ploss-Campoamor in person at the December 14th screening\, 18th\
- , and 19th screenings!\n\nTickets: https://vidiotsfoundation.org/purchase/
- 4946180/\n\nDetails: https://vidiotsfoundation.org/movies/theydream/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4918289@vidiotsfoundation.org
-DTSTAMP:20261215T033000Z
-DTSTART;TZID=America/Los_Angeles:20261214T193000
-DTEND;TZID=America/Los_Angeles:20261214T213000
-SUMMARY:McCabe & Mrs. Miller
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918289/
-DESCRIPTION:Run time: 120 min | Format: Digital | Rating: R\n\nSeries: Door
- s Open at 6\, In the Eagle\n\nWith subtle wit\, authentic emotion\, stunni
- ng cinematography from Vilmos Zsigmund\, and an iconic soundtrack from the
-  legendary Leonard Cohen\, McCabe & Mrs. Miller is a masterpiece on every 
- level.\n\nTickets: https://vidiotsfoundation.org/purchase/4918289/\n\nDeta
- ils: https://vidiotsfoundation.org/movies/mccabe-mrs-miller/
-END:VEVENT
-BEGIN:VEVENT
 UID:4968324@vidiotsfoundation.org
 DTSTAMP:20261216T030000Z
 DTSTART;TZID=America/Los_Angeles:20261215T190000
@@ -145,28 +106,6 @@ DESCRIPTION:Run time: 117 min | Format: Digital\n\nSeries: In the Eagle\, T
  n\nDetails: https://vidiotsfoundation.org/movies/coming-to-america/
 END:VEVENT
 BEGIN:VEVENT
-UID:5007535@vidiotsfoundation.org
-DTSTAMP:20261219T033000Z
-DTSTART;TZID=America/Los_Angeles:20261218T193000
-DTEND;TZID=America/Los_Angeles:20261218T210100
-SUMMARY:TheyDream
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007535/
-DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
- es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
- a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
- the most heartfelt and imaginative documentaries of all time - William Cab
- allero's wonderfully creative and moving TheyDream. Presented in a variety
-  of animation styles\, this mixed media gem examines the transformative na
- ture of grief\, for the director\, his mother\, and other members of their
-  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
- r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
- December 14th screening\, 18th\, and 19th screenings!\n\nTickets: https://
- vidiotsfoundation.org/purchase/5007535/\n\nDetails: https://vidiotsfoundat
- ion.org/movies/theydream/
-END:VEVENT
-BEGIN:VEVENT
 UID:4918292@vidiotsfoundation.org
 DTSTAMP:20261219T054500Z
 DTSTART;TZID=America/Los_Angeles:20261218T214500
@@ -247,28 +186,6 @@ DESCRIPTION:Run time: 93 min | Format: Digital | Rating: PG-13 | Release ye
   Kon's breathtaking anime marvel!\n\nTickets: https://vidiotsfoundation.or
  g/purchase/4918300/\n\nDetails: https://vidiotsfoundation.org/movies/tokyo
  -godfathers/
-END:VEVENT
-BEGIN:VEVENT
-UID:5007708@vidiotsfoundation.org
-DTSTAMP:20261220T003000Z
-DTSTART;TZID=America/Los_Angeles:20261219T163000
-DTEND;TZID=America/Los_Angeles:20261219T180100
-SUMMARY:TheyDream
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007708/
-DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
- es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
- a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
- the most heartfelt and imaginative documentaries of all time - William Cab
- allero's wonderfully creative and moving TheyDream. Presented in a variety
-  of animation styles\, this mixed media gem examines the transformative na
- ture of grief\, for the director\, his mother\, and other members of their
-  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
- r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
- December 14th screening\, 18th\, and 19th screenings!\n\nTickets: https://
- vidiotsfoundation.org/purchase/5007708/\n\nDetails: https://vidiotsfoundat
- ion.org/movies/theydream/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918303@vidiotsfoundation.org
@@ -380,28 +297,6 @@ DESCRIPTION:Run time: 142 min | Format: Digital | Rating: PG\n\nSeries: Fil
  s://vidiotsfoundation.org/movies/hook/
 END:VEVENT
 BEGIN:VEVENT
-UID:5007711@vidiotsfoundation.org
-DTSTAMP:20261221T003000Z
-DTSTART;TZID=America/Los_Angeles:20261220T163000
-DTEND;TZID=America/Los_Angeles:20261220T180100
-SUMMARY:TheyDream
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007711/
-DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
- es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
- a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
- the most heartfelt and imaginative documentaries of all time - William Cab
- allero's wonderfully creative and moving TheyDream. Presented in a variety
-  of animation styles\, this mixed media gem examines the transformative na
- ture of grief\, for the director\, his mother\, and other members of their
-  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
- r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
- December 14th screening\, 18th\, and 19th screenings!\n\nTickets: https://
- vidiotsfoundation.org/purchase/5007711/\n\nDetails: https://vidiotsfoundat
- ion.org/movies/theydream/
-END:VEVENT
-BEGIN:VEVENT
 UID:4918322@vidiotsfoundation.org
 DTSTAMP:20261221T030000Z
 DTSTART;TZID=America/Los_Angeles:20261220T190000
@@ -476,11 +371,13 @@ SUMMARY:Club Kid
 LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
   CA 90041
 URL:https://vidiotsfoundation.org/purchase/5043947/
-DESCRIPTION:Run time: 122 min | Format: Digital | Rating: R\n\nSeries: Addi
- tional Shows\, In the MUBI Microcinema\n\nThe hottest club in the city is 
- our microcinema as we bring you Jordan Firstman's joyously queer triumph t
- o cure your holiday blues!\n\nTickets: https://vidiotsfoundation.org/purch
- ase/5043947/\n\nDetails: https://vidiotsfoundation.org/movies/club-kid/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 122 min | 
+ Format: Digital | Rating: R\n\nSeries: Additional Shows\, In the MUBI Micr
+ ocinema\n\nThe hottest club in the city is our microcinema as we bring you
+  Jordan Firstman's joyously queer triumph to cure your holiday blues!\n\nT
+ ickets: https://vidiotsfoundation.org/purchase/5043947/\n\nDetails: https:
+ //vidiotsfoundation.org/movies/club-kid/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:4918326@vidiotsfoundation.org
@@ -1216,88 +1113,42 @@ DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
  ails: https://vidiotsfoundation.org/movies/bitter-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:4912781@vidiotsfoundation.org
-DTSTAMP:20261213T200000Z
-DTSTART;TZID=America/Los_Angeles:20261213T120000
-DTEND;TZID=America/Los_Angeles:20261213T140000
-SUMMARY:Home Alone 2: Lost in New York
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4912781/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 120 min | 
- Format: Digital | Rating: PG\n\nSeries: Be It!\, Films for Everyone\, In t
- he Eagle\, Remembering Catherine O'Hara\, Remembering Tim Curry - Don't Dr
- eam It\, Special Guests in Attendance\n\nA second helping of a very specia
- l Culkin Christmas with a special introduction from McCallister Family Mem
- bers!\n\nTickets: https://vidiotsfoundation.org/purchase/4912781/\n\nDetai
- ls: https://vidiotsfoundation.org/movies/home-alone-2-lost-in-new-york/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:5007759@vidiotsfoundation.org
-DTSTAMP:20261213T203000Z
-DTSTART;TZID=America/Los_Angeles:20261213T123000
-DTEND;TZID=America/Los_Angeles:20261213T144100
-SUMMARY:Wildwood
+UID:4946180@vidiotsfoundation.org
+DTSTAMP:20261215T030000Z
+DTSTART;TZID=America/Los_Angeles:20261214T190000
+DTEND;TZID=America/Los_Angeles:20261214T203100
+SUMMARY:TheyDream
 LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
   CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007759/
-DESCRIPTION:Run time: 131 min | Format: Digital | Rating: PG-13\n\nSeries: 
- Additional Shows\, In the MUBI Microcinema\n\nA handmade stop-motion sweep
- ing adventure about love\, sacrifice\, and the magic that reveals itself w
- hen we dare to look beyond the familiar.\nMore Screenings added by popular
-  demand!\n\nTickets: https://vidiotsfoundation.org/purchase/5007759/\n\nDe
- tails: https://vidiotsfoundation.org/movies/wildwood/
-END:VEVENT
-BEGIN:VEVENT
-UID:4912777@vidiotsfoundation.org
-DTSTAMP:20261213T233000Z
-DTSTART;TZID=America/Los_Angeles:20261213T153000
-DTEND;TZID=America/Los_Angeles:20261213T170500
-SUMMARY:Dolores
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4912777/
-DESCRIPTION:Run time: 95 min | Format: Digital\n\nSeries: Community Partner
- s\, In the Eagle\, Live DJ Set\, TeenTix LA\n\nJoin Vidiots and community 
- partners El Cine and The Hello Stranger Foundation for a special screening
-  of the documentary Dolores in celebration of the life and legacy of Chica
- na labor activist Dolores Huerta .\nCome early for a live DJ Set from DJ J
- oey T from 2:30-3:30pm!\n\nTickets: https://vidiotsfoundation.org/purchase
- /4912777/\n\nDetails: https://vidiotsfoundation.org/movies/dolores/
-END:VEVENT
-BEGIN:VEVENT
-UID:5007760@vidiotsfoundation.org
-DTSTAMP:20261213T234500Z
-DTSTART;TZID=America/Los_Angeles:20261213T154500
-DTEND;TZID=America/Los_Angeles:20261213T174500
-SUMMARY:Mouse
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007760/
-DESCRIPTION:Run time: 120 min | Format: Digital | Rating: R\n\nSeries: Addi
- tional Shows\, In the MUBI Microcinema\n\nBring your mom and a box of tiss
- ues and get ready to feel all the feels with this exceptional\, naturalist
- ic\, and incredibly moving queer coming-of-age triumph!\n\nTickets: https:
- //vidiotsfoundation.org/purchase/5007760/\n\nDetails: https://vidiotsfound
- ation.org/movies/mouse/
-END:VEVENT
-BEGIN:VEVENT
-UID:4912784@vidiotsfoundation.org
-DTSTAMP:20261214T030000Z
-DTSTART;TZID=America/Los_Angeles:20261213T190000
-DTEND;TZID=America/Los_Angeles:20261213T203100
-SUMMARY:Desert Hearts
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4912784/
+URL:https://vidiotsfoundation.org/purchase/4946180/
 DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 91 min | F
- ormat: Digital | Rating: R\n\nSeries: Community Partners\, In the Eagle\, 
- Special Guests in Attendance\n\nVidiots and community partners Outfest are
-  thrilled to welcome Director/Producer Donna Deitch for a special 40th Ann
- iversary screening of her seminal sapphic romance Desert Hearts .\n\nTicke
- ts: https://vidiotsfoundation.org/purchase/4912784/\n\nDetails: https://vi
- diotsfoundation.org/movies/desert-hearts/
+ ormat: Digital | Release year: 2026\n\nSeries: Additional Shows\, Groundbr
+ eaking Non-Fiction\, In the MUBI Microcinema\, Special Guests in Attendanc
+ e\n\nJoin us in the microcinema for one of the most heartfelt and imaginat
+ ive documentaries of all time - William Caballero's wonderfully creative a
+ nd moving TheyDream. Presented in a variety of animation styles\, this mix
+ ed media gem examines the transformative nature of grief\, for the directo
+ r\, his mother\, and other members of their tight knit Puerto Rican family
+  in Fayetteville\, North Carolina.\nDirector William D. Caballero and prod
+ ucer Erin Ploss-Campoamor in person at the December 14th screening\, 18th\
+ , and 19th screenings!\n\nTickets: https://vidiotsfoundation.org/purchase/
+ 4946180/\n\nDetails: https://vidiotsfoundation.org/movies/theydream/
 STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:4918289@vidiotsfoundation.org
+DTSTAMP:20261215T033000Z
+DTSTART;TZID=America/Los_Angeles:20261214T193000
+DTEND;TZID=America/Los_Angeles:20261214T213000
+SUMMARY:McCabe & Mrs. Miller
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4918289/
+DESCRIPTION:Run time: 120 min | Format: Digital | Rating: R\n\nSeries: Door
+ s Open at 6\, In the Eagle\n\nWith subtle wit\, authentic emotion\, stunni
+ ng cinematography from Vilmos Zsigmund\, and an iconic soundtrack from the
+  legendary Leonard Cohen\, McCabe & Mrs. Miller is a masterpiece on every 
+ level.\n\nTickets: https://vidiotsfoundation.org/purchase/4918289/\n\nDeta
+ ils: https://vidiotsfoundation.org/movies/mccabe-mrs-miller/
 END:VEVENT
 END:VCALENDAR
