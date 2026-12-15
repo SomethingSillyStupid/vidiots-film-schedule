@@ -8,22 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4968324@vidiotsfoundation.org
-DTSTAMP:20261216T030000Z
-DTSTART;TZID=America/Los_Angeles:20261215T190000
-DTEND;TZID=America/Los_Angeles:20261215T213700
-SUMMARY:Project Hail Mary
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4968324/
-DESCRIPTION:Run time: 157 min | Format: 35mm Film\n\nSeries: Free Events\, 
- In the Eagle\, Special Guests in Attendance\n\nVidiots and MGM Amazon Stud
- ios invite you to a special screening of Project Hail Mary followed by a c
- onversation with screenwriter Drew Goddard !\n\nTickets: https://vidiotsfo
- undation.org/purchase/4968324/\n\nDetails: https://vidiotsfoundation.org/m
- ovies/project-hail-mary/
-END:VEVENT
-BEGIN:VEVENT
 UID:4933208@vidiotsfoundation.org
 DTSTAMP:20261217T033000Z
 DTSTART;TZID=America/Los_Angeles:20261216T193000
@@ -49,14 +33,16 @@ SUMMARY:A Very Cher-y Holiday – Presented by Museum of Home Video
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4942951/
-DESCRIPTION:Run time: 90 min\n\nSeries: Doors Open at 6\, In the Eagle\n\nY
- ou'll believe in life after love watching Cher dazzle through the decades 
- at this glitzy\, groovy\, good-time get-down\, packed with fabulously glam
-  Cher music videos\, concert footage\, and TV rarities!\nPlus\, drag perfo
- rmer extraordinaire Anya Body will be hosting karaoke before and after the
-  screening\, with a costume contest to boot!\n\nTickets: https://vidiotsfo
- undation.org/purchase/4942951/\n\nDetails: https://vidiotsfoundation.org/m
- ovies/a-very-cher-y-holiday-presented-by-museum-of-home-video/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 90 min\n\n
+ Series: Doors Open at 6\, In the Eagle\n\nYou'll believe in life after lov
+ e watching Cher dazzle through the decades at this glitzy\, groovy\, good-
+ time get-down\, packed with fabulously glam Cher music videos\, concert fo
+ otage\, and TV rarities!\nPlus\, drag performer extraordinaire Anya Body w
+ ill be hosting karaoke before and after the screening\, with a costume con
+ test to boot!\n\nTickets: https://vidiotsfoundation.org/purchase/4942951/\
+ n\nDetails: https://vidiotsfoundation.org/movies/a-very-cher-y-holiday-pre
+ sented-by-museum-of-home-video/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:4918290@vidiotsfoundation.org
@@ -104,6 +90,28 @@ DESCRIPTION:Run time: 117 min | Format: Digital\n\nSeries: In the Eagle\, T
  eenTix LA\n\nJoin us all the way from Zamunda for one of the funniest movi
  es ever made!\n\nTickets: https://vidiotsfoundation.org/purchase/4918291/\
  n\nDetails: https://vidiotsfoundation.org/movies/coming-to-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007535@vidiotsfoundation.org
+DTSTAMP:20261219T033000Z
+DTSTART;TZID=America/Los_Angeles:20261218T193000
+DTEND;TZID=America/Los_Angeles:20261218T210100
+SUMMARY:TheyDream
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007535/
+DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
+ es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
+ a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
+ the most heartfelt and imaginative documentaries of all time - William Cab
+ allero's wonderfully creative and moving TheyDream. Presented in a variety
+  of animation styles\, this mixed media gem examines the transformative na
+ ture of grief\, for the director\, his mother\, and other members of their
+  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
+ r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
+ December 14th\, 18th\, and 19th screenings!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5007535/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/theydream/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918292@vidiotsfoundation.org
@@ -186,6 +194,28 @@ DESCRIPTION:Run time: 93 min | Format: Digital | Rating: PG-13 | Release ye
   Kon's breathtaking anime marvel!\n\nTickets: https://vidiotsfoundation.or
  g/purchase/4918300/\n\nDetails: https://vidiotsfoundation.org/movies/tokyo
  -godfathers/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007708@vidiotsfoundation.org
+DTSTAMP:20261220T003000Z
+DTSTART;TZID=America/Los_Angeles:20261219T163000
+DTEND;TZID=America/Los_Angeles:20261219T180100
+SUMMARY:TheyDream
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007708/
+DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
+ es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
+ a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
+ the most heartfelt and imaginative documentaries of all time - William Cab
+ allero's wonderfully creative and moving TheyDream. Presented in a variety
+  of animation styles\, this mixed media gem examines the transformative na
+ ture of grief\, for the director\, his mother\, and other members of their
+  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
+ r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
+ December 14th\, 18th\, and 19th screenings!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5007708/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/theydream/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918303@vidiotsfoundation.org
@@ -297,6 +327,28 @@ DESCRIPTION:Run time: 142 min | Format: Digital | Rating: PG\n\nSeries: Fil
  s://vidiotsfoundation.org/movies/hook/
 END:VEVENT
 BEGIN:VEVENT
+UID:5007711@vidiotsfoundation.org
+DTSTAMP:20261221T003000Z
+DTSTART;TZID=America/Los_Angeles:20261220T163000
+DTEND;TZID=America/Los_Angeles:20261220T180100
+SUMMARY:TheyDream
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007711/
+DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
+ es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
+ a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
+ the most heartfelt and imaginative documentaries of all time - William Cab
+ allero's wonderfully creative and moving TheyDream. Presented in a variety
+  of animation styles\, this mixed media gem examines the transformative na
+ ture of grief\, for the director\, his mother\, and other members of their
+  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
+ r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
+ December 14th\, 18th\, and 19th screenings!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5007711/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/theydream/
+END:VEVENT
+BEGIN:VEVENT
 UID:4918322@vidiotsfoundation.org
 DTSTAMP:20261221T030000Z
 DTSTART;TZID=America/Los_Angeles:20261220T190000
@@ -388,10 +440,11 @@ SUMMARY:Moonstruck
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918326/
-DESCRIPTION:Run time: 102 min | Format: Digital | Rating: PG\n\nSeries: In 
- the Eagle\n\nSnap out of it and Cher the love!\n\nTickets: https://vidiots
- foundation.org/purchase/4918326/\n\nDetails: https://vidiotsfoundation.org
- /movies/moonstruck/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 102 min | 
+ Format: Digital | Rating: PG\n\nSeries: In the Eagle\n\nSnap out of it and
+  Cher the love!\n\nTickets: https://vidiotsfoundation.org/purchase/4918326
+ /\n\nDetails: https://vidiotsfoundation.org/movies/moonstruck/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:5043958@vidiotsfoundation.org
@@ -1113,42 +1166,168 @@ DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
  ails: https://vidiotsfoundation.org/movies/bitter-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:4946180@vidiotsfoundation.org
-DTSTAMP:20261215T030000Z
-DTSTART;TZID=America/Los_Angeles:20261214T190000
-DTEND;TZID=America/Los_Angeles:20261214T203100
-SUMMARY:TheyDream
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/4946180/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 91 min | F
- ormat: Digital | Release year: 2026\n\nSeries: Additional Shows\, Groundbr
- eaking Non-Fiction\, In the MUBI Microcinema\, Special Guests in Attendanc
- e\n\nJoin us in the microcinema for one of the most heartfelt and imaginat
- ive documentaries of all time - William Caballero's wonderfully creative a
- nd moving TheyDream. Presented in a variety of animation styles\, this mix
- ed media gem examines the transformative nature of grief\, for the directo
- r\, his mother\, and other members of their tight knit Puerto Rican family
-  in Fayetteville\, North Carolina.\nDirector William D. Caballero and prod
- ucer Erin Ploss-Campoamor in person at the December 14th screening\, 18th\
- , and 19th screenings!\n\nTickets: https://vidiotsfoundation.org/purchase/
- 4946180/\n\nDetails: https://vidiotsfoundation.org/movies/theydream/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4918289@vidiotsfoundation.org
-DTSTAMP:20261215T033000Z
-DTSTART;TZID=America/Los_Angeles:20261214T193000
-DTEND;TZID=America/Los_Angeles:20261214T213000
-SUMMARY:McCabe & Mrs. Miller
+UID:5063535@vidiotsfoundation.org
+DTSTAMP:20270102T200000Z
+DTSTART;TZID=America/Los_Angeles:20270102T120000
+DTEND;TZID=America/Los_Angeles:20270102T133300
+SUMMARY:The Dark Crystal
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918289/
-DESCRIPTION:Run time: 120 min | Format: Digital | Rating: R\n\nSeries: Door
- s Open at 6\, In the Eagle\n\nWith subtle wit\, authentic emotion\, stunni
- ng cinematography from Vilmos Zsigmund\, and an iconic soundtrack from the
-  legendary Leonard Cohen\, McCabe & Mrs. Miller is a masterpiece on every 
- level.\n\nTickets: https://vidiotsfoundation.org/purchase/4918289/\n\nDeta
- ils: https://vidiotsfoundation.org/movies/mccabe-mrs-miller/
+URL:https://vidiotsfoundation.org/purchase/5063535/
+DESCRIPTION:Run time: 93 min | Format: Digital | Rating: PG\n\nSeries: Film
+ s for Everyone\, In the Eagle\n\nJim Henson's beloved fantasy chock full o
+ f adorable\, creepy\, and fascinating puppets and scenery in an enduring s
+ tory of the little guy taking on an empire of evil creatures.\n\nTickets: 
+ https://vidiotsfoundation.org/purchase/5063535/\n\nDetails: https://vidiot
+ sfoundation.org/movies/the-dark-crystal/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063537@vidiotsfoundation.org
+DTSTAMP:20270102T230000Z
+DTSTART;TZID=America/Los_Angeles:20270102T150000
+DTEND;TZID=America/Los_Angeles:20270102T165300
+SUMMARY:The Philadelphia Story
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063537/
+DESCRIPTION:Run time: 113 min | Format: Digital\n\nSeries: In the Eagle\n\n
+ The quintessential screwball comedy of upper-crust love triangles and quad
+ rangles with a remarkably witty script and phenomenally delightful perform
+ ances from three bonafide Hollywood icons - Katharine Hepburn\, Cary Grant
+ \, and Jimmy Stewart.\n\nTickets: https://vidiotsfoundation.org/purchase/5
+ 063537/\n\nDetails: https://vidiotsfoundation.org/movies/the-philadelphia-
+ story/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063536@vidiotsfoundation.org
+DTSTAMP:20270103T020000Z
+DTSTART;TZID=America/Los_Angeles:20270102T180000
+DTEND;TZID=America/Los_Angeles:20270102T203400
+SUMMARY:Jackie Brown on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063536/
+DESCRIPTION:Run time: 154 min | Format: 35mm Film | Rating: R\n\nSeries: 35
+ mm Film\, In the Eagle\n\nThe coolest woman in the world - Pam notherf$%^i
+ ng Grier stars in this criminally cool caper from the one and only Quentin
+  Tarantino.\n\nTickets: https://vidiotsfoundation.org/purchase/5063536/\n\
+ nDetails: https://vidiotsfoundation.org/movies/jackie-brown/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063540@vidiotsfoundation.org
+DTSTAMP:20270103T053000Z
+DTSTART;TZID=America/Los_Angeles:20270102T213000
+DTEND;TZID=America/Los_Angeles:20270102T235100
+SUMMARY:Vidiots Hornyfest: Magic Mike XXL and My Year of Dicks
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063540/
+DESCRIPTION:Run time: 141 min | Format: Digital | Rating: R\n\nSeries: In t
+ he Eagle\, Special Guests in Attendance\n\nBack to the grind.\nHosted by c
+ omedian and Founding Member Ify Nwadiwe and filmmaker Pamela Ribon!\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5063540/\n\nDetails: https://
+ vidiotsfoundation.org/movies/magic-mike-xxl/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063566@vidiotsfoundation.org
+DTSTAMP:20270104T030000Z
+DTSTART;TZID=America/Los_Angeles:20270103T190000
+DTEND;TZID=America/Los_Angeles:20270103T213200
+SUMMARY:The Dark Knight on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063566/
+DESCRIPTION:Run time: 152 min | Format: 35mm Film | Rating: PG-13\n\nSeries
+ : 35mm Film\, In the Eagle\, Remembering Sir Michael Caine\n\nVidiots reme
+ mbers the legendary Sir Michael Caine with a special screening of Christop
+ her Nolan's The Dark Knight .\n\nTickets: https://vidiotsfoundation.org/pu
+ rchase/5063566/\n\nDetails: https://vidiotsfoundation.org/movies/the-dark-
+ knight/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090593@vidiotsfoundation.org
+DTSTAMP:20270108T033000Z
+DTSTART;TZID=America/Los_Angeles:20270107T193000
+DTEND;TZID=America/Los_Angeles:20270107T210900
+SUMMARY:Metropolitan on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090593/
+DESCRIPTION:Run time: 99 min | Format: 35mm Film | Rating: PG-13\n\nSeries:
+  35mm Film\, Doors Open at 6\, In the Eagle\, Special Guests in Attendance
+ \n\nOne of the wittiest filmmakers to break onto the 1990s indie scene\, W
+ hit Stillman made his feature debut with this magnificently worded wintry 
+ delight of New York debutantes\, wannabes\, and critics that will leave yo
+ u laughing\, thinking\, and even swooning today!\nFilmmaker Whit Stillman 
+ in conversation after the screening!\n\nTickets: https://vidiotsfoundation
+ .org/purchase/5090593/\n\nDetails: https://vidiotsfoundation.org/movies/me
+ tropolitan/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063622@vidiotsfoundation.org
+DTSTAMP:20270110T030000Z
+DTSTART;TZID=America/Los_Angeles:20270109T190000
+DTEND;TZID=America/Los_Angeles:20270109T205400
+SUMMARY:Something Wild
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063622/
+DESCRIPTION:Run time: 114 min | Format: Digital | Rating: R\n\nSeries: In t
+ he Eagle\n\nDirected by our beloved Jonathan Demme\, Something Wild sports
+  delightfully quirky performances from Melanie Griffith and Jeff Daniels\,
+  an incendiary performance from Ray Liotta\, cameos from John Sayles and J
+ ohn Waters\, tons of 80s musical and fashionable flair\, and a trunkload o
+ f unexpected turns.\n\nTickets: https://vidiotsfoundation.org/purchase/506
+ 3622/\n\nDetails: https://vidiotsfoundation.org/movies/something-wild/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063634@vidiotsfoundation.org
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/Los_Angeles:20270110T160000
+DTEND;TZID=America/Los_Angeles:20270110T172500
+SUMMARY:Viva Las Vegas on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063634/
+DESCRIPTION:Run time: 85 min | Format: 35mm Film\n\nSeries: 35mm Film\, In 
+ the Eagle\, Live Show\n\nGet your hips ready for shaking when Elvis and An
+ n-Margret team up for an ultra-groovy ultra-saturated action-packed romant
+ ic musical extravaganza!\nWith a special pre-screening performance from El
+ vis Impersonator-extraordinaire Dr. Elvis!\n\nTickets: https://vidiotsfoun
+ dation.org/purchase/5063634/\n\nDetails: https://vidiotsfoundation.org/mov
+ ies/viva-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063643@vidiotsfoundation.org
+DTSTAMP:20270116T030000Z
+DTSTART;TZID=America/Los_Angeles:20270115T190000
+DTEND;TZID=America/Los_Angeles:20270115T205000
+SUMMARY:Miss Congeniality
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063643/
+DESCRIPTION:Run time: 110 min | Format: Digital | Rating: PG-13\n\nSeries: 
+ In the Eagle\, Remembering Sir Michael Caine\n\nVidiots remembers the lege
+ ndary Sir Michael Caine with a special screening of the beloved comedy Mis
+ s Congeniality!\nDescribe your favorite date and get ready to take over th
+ e pageant world with Sandra Bullock and Michael Caine!\n\nTickets: https:/
+ /vidiotsfoundation.org/purchase/5063643/\n\nDetails: https://vidiotsfounda
+ tion.org/movies/miss-congeniality/
+END:VEVENT
+BEGIN:VEVENT
+UID:4968324@vidiotsfoundation.org
+DTSTAMP:20261216T030000Z
+DTSTART;TZID=America/Los_Angeles:20261215T190000
+DTEND;TZID=America/Los_Angeles:20261215T213700
+SUMMARY:Project Hail Mary
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4968324/
+DESCRIPTION:Run time: 157 min | Format: 35mm Film\n\nSeries: Free Events\, 
+ In the Eagle\, Special Guests in Attendance\n\nVidiots and MGM Amazon Stud
+ ios invite you to a special screening of Project Hail Mary followed by a c
+ onversation with screenwriter Drew Goddard !\n\nTickets: https://vidiotsfo
+ undation.org/purchase/4968324/\n\nDetails: https://vidiotsfoundation.org/m
+ ovies/project-hail-mary/
 END:VEVENT
 END:VCALENDAR
