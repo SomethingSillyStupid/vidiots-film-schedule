@@ -8,21 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4933208@vidiotsfoundation.org
-DTSTAMP:20261217T033000Z
-DTSTART;TZID=America/Los_Angeles:20261216T193000
-DTEND;TZID=America/Los_Angeles:20261216T213000
-SUMMARY:Vidiots Hornyfest – Portrait of a Lady on Fire
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4933208/
-DESCRIPTION:Run time: 120 min | Format: Digital | Release year: 2019\n\nSer
- ies: Doors Open at 6\, In the Eagle\, Vidiots Hornyfest\n\nCéline Sciamma
- 's sumptuous eighteenth-century romance between an artist and her subject.
- \n\nTickets: https://vidiotsfoundation.org/purchase/4933208/\n\nDetails: h
- ttps://vidiotsfoundation.org/movies/portrait-of-a-lady-on-fire/
-END:VEVENT
-BEGIN:VEVENT
 UID:4942951@vidiotsfoundation.org
 DTSTAMP:20261218T033000Z
 DTSTART;TZID=America/Los_Angeles:20261217T193000
@@ -1164,39 +1149,6 @@ DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
  ails: https://vidiotsfoundation.org/movies/bitter-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:5063535@vidiotsfoundation.org
-DTSTAMP:20270102T200000Z
-DTSTART;TZID=America/Los_Angeles:20270102T120000
-DTEND;TZID=America/Los_Angeles:20270102T133300
-SUMMARY:The Dark Crystal
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/5063535/
-DESCRIPTION:Run time: 93 min | Format: Digital | Rating: PG\n\nSeries: Film
- s for Everyone\, In the Eagle\n\nJim Henson's beloved fantasy chock full o
- f adorable\, creepy\, and fascinating puppets and scenery in an enduring s
- tory of the little guy taking on an empire of evil creatures.\n\nTickets: 
- https://vidiotsfoundation.org/purchase/5063535/\n\nDetails: https://vidiot
- sfoundation.org/movies/the-dark-crystal/
-END:VEVENT
-BEGIN:VEVENT
-UID:5063537@vidiotsfoundation.org
-DTSTAMP:20270102T230000Z
-DTSTART;TZID=America/Los_Angeles:20270102T150000
-DTEND;TZID=America/Los_Angeles:20270102T165300
-SUMMARY:The Philadelphia Story
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/5063537/
-DESCRIPTION:Run time: 113 min | Format: Digital\n\nSeries: In the Eagle\n\n
- The quintessential screwball comedy of upper-crust love triangles and quad
- rangles with a remarkably witty script and phenomenally delightful perform
- ances from three bonafide Hollywood icons - Katharine Hepburn\, Cary Grant
- \, and Jimmy Stewart.\n\nTickets: https://vidiotsfoundation.org/purchase/5
- 063537/\n\nDetails: https://vidiotsfoundation.org/movies/the-philadelphia-
- story/
-END:VEVENT
-BEGIN:VEVENT
 UID:5063542@vidiotsfoundation.org
 DTSTAMP:20270103T203000Z
 DTSTART;TZID=America/Los_Angeles:20270103T123000
@@ -1363,5 +1315,20 @@ DESCRIPTION:Run time: 110 min | Format: Digital | Rating: PG-13\n\nSeries:
  e pageant world with Sandra Bullock and Michael Caine!\n\nTickets: https:/
  /vidiotsfoundation.org/purchase/5063643/\n\nDetails: https://vidiotsfounda
  tion.org/movies/miss-congeniality/
+END:VEVENT
+BEGIN:VEVENT
+UID:4933208@vidiotsfoundation.org
+DTSTAMP:20261217T033000Z
+DTSTART;TZID=America/Los_Angeles:20261216T193000
+DTEND;TZID=America/Los_Angeles:20261216T213000
+SUMMARY:Vidiots Hornyfest – Portrait of a Lady on Fire
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4933208/
+DESCRIPTION:Run time: 120 min | Format: Digital | Release year: 2019\n\nSer
+ ies: Doors Open at 6\, In the Eagle\, Vidiots Hornyfest\n\nCéline Sciamma
+ 's sumptuous eighteenth-century romance between an artist and her subject.
+ \n\nTickets: https://vidiotsfoundation.org/purchase/4933208/\n\nDetails: h
+ ttps://vidiotsfoundation.org/movies/portrait-of-a-lady-on-fire/
 END:VEVENT
 END:VCALENDAR
