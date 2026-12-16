@@ -16,13 +16,11 @@ SUMMARY:Vidiots Hornyfest – Portrait of a Lady on Fire
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4933208/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 120 min | 
- Format: Digital | Release year: 2019\n\nSeries: Doors Open at 6\, In the E
- agle\, Vidiots Hornyfest\n\nCéline Sciamma's sumptuous eighteenth-century
-  romance between an artist and her subject.\n\nTickets: https://vidiotsfou
- ndation.org/purchase/4933208/\n\nDetails: https://vidiotsfoundation.org/mo
- vies/portrait-of-a-lady-on-fire/
-STATUS:TENTATIVE
+DESCRIPTION:Run time: 120 min | Format: Digital | Release year: 2019\n\nSer
+ ies: Doors Open at 6\, In the Eagle\, Vidiots Hornyfest\n\nCéline Sciamma
+ 's sumptuous eighteenth-century romance between an artist and her subject.
+ \n\nTickets: https://vidiotsfoundation.org/purchase/4933208/\n\nDetails: h
+ ttps://vidiotsfoundation.org/movies/portrait-of-a-lady-on-fire/
 END:VEVENT
 BEGIN:VEVENT
 UID:4942951@vidiotsfoundation.org
@@ -1199,34 +1197,52 @@ DESCRIPTION:Run time: 113 min | Format: Digital\n\nSeries: In the Eagle\n\n
  story/
 END:VEVENT
 BEGIN:VEVENT
-UID:5063536@vidiotsfoundation.org
-DTSTAMP:20270103T020000Z
-DTSTART;TZID=America/Los_Angeles:20270102T180000
-DTEND;TZID=America/Los_Angeles:20270102T203400
-SUMMARY:Jackie Brown on 35mm
+UID:5063542@vidiotsfoundation.org
+DTSTAMP:20270103T203000Z
+DTSTART;TZID=America/Los_Angeles:20270103T123000
+DTEND;TZID=America/Los_Angeles:20270103T141300
+SUMMARY:Kiki’s Delivery Service (English Dubbed)
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/5063536/
-DESCRIPTION:Run time: 154 min | Format: 35mm Film | Rating: R\n\nSeries: 35
- mm Film\, In the Eagle\n\nThe coolest woman in the world - Pam notherf$%^i
- ng Grier stars in this criminally cool caper from the one and only Quentin
-  Tarantino.\n\nTickets: https://vidiotsfoundation.org/purchase/5063536/\n\
- nDetails: https://vidiotsfoundation.org/movies/jackie-brown/
+URL:https://vidiotsfoundation.org/purchase/5063542/
+DESCRIPTION:Run time: 103 min | Format: Digital | Rating: All Ages | Releas
+ e year: 1989\n\nSeries: Films for Everyone\, In the Eagle\n\nA magical mov
+ ie for witches of all ages!\n\nTickets: https://vidiotsfoundation.org/purc
+ hase/5063542/\n\nDetails: https://vidiotsfoundation.org/movies/kikis-deliv
+ ery-service/
 END:VEVENT
 BEGIN:VEVENT
-UID:5063540@vidiotsfoundation.org
-DTSTAMP:20270103T053000Z
-DTSTART;TZID=America/Los_Angeles:20270102T213000
-DTEND;TZID=America/Los_Angeles:20270102T235100
-SUMMARY:Vidiots Hornyfest: Magic Mike XXL and My Year of Dicks
+UID:5063547@vidiotsfoundation.org
+DTSTAMP:20270103T234500Z
+DTSTART;TZID=America/Los_Angeles:20270103T154500
+DTEND;TZID=America/Los_Angeles:20270103T175300
+SUMMARY:Vertigo
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/5063540/
-DESCRIPTION:Run time: 141 min | Format: Digital | Rating: R\n\nSeries: In t
- he Eagle\, Special Guests in Attendance\n\nBack to the grind.\nHosted by c
- omedian and Founding Member Ify Nwadiwe and filmmaker Pamela Ribon!\n\nTic
- kets: https://vidiotsfoundation.org/purchase/5063540/\n\nDetails: https://
- vidiotsfoundation.org/movies/magic-mike-xxl/
+URL:https://vidiotsfoundation.org/purchase/5063547/
+DESCRIPTION:Run time: 128 min | Format: Digital\n\nSeries: In the Eagle\n\n
+ Set against the Technicolor backdrop of Mid-Century San Francisco\, with n
+ otes of the haunted nature of its Colonial past\, Vertigo is a gorgeous ni
+ ghtmare of doppelgangers\, madness\, mystery\, and murder.\n\nTickets: htt
+ ps://vidiotsfoundation.org/purchase/5063547/\n\nDetails: https://vidiotsfo
+ undation.org/movies/vertigo/
+END:VEVENT
+BEGIN:VEVENT
+UID:5069755@vidiotsfoundation.org
+DTSTAMP:20270104T000000Z
+DTSTART;TZID=America/Los_Angeles:20270103T160000
+DTEND;TZID=America/Los_Angeles:20270103T182200
+SUMMARY:Minotaur
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5069755/
+DESCRIPTION:Run time: 142 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nIntrigue\, corruption\,
+  betrayal\, survival: the walls of the maze are closing in. The latest fro
+ m Academy Award® nominated writer-director Andrey Zvyagintsev \, Cannes G
+ rand Prix winner MINOTAUR is a twist-laden parable for our times.\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/5069755/\n\nDetails: https://vi
+ diotsfoundation.org/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
 UID:5063566@vidiotsfoundation.org
@@ -1243,6 +1259,40 @@ DESCRIPTION:Run time: 152 min | Format: 35mm Film | Rating: PG-13\n\nSeries
  her Nolan's The Dark Knight .\n\nTickets: https://vidiotsfoundation.org/pu
  rchase/5063566/\n\nDetails: https://vidiotsfoundation.org/movies/the-dark-
  knight/
+END:VEVENT
+BEGIN:VEVENT
+UID:5069754@vidiotsfoundation.org
+DTSTAMP:20270104T033000Z
+DTSTART;TZID=America/Los_Angeles:20270103T193000
+DTEND;TZID=America/Los_Angeles:20270103T215200
+SUMMARY:Minotaur
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5069754/
+DESCRIPTION:Run time: 142 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nIntrigue\, corruption\,
+  betrayal\, survival: the walls of the maze are closing in. The latest fro
+ m Academy Award® nominated writer-director Andrey Zvyagintsev \, Cannes G
+ rand Prix winner MINOTAUR is a twist-laden parable for our times.\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/5069754/\n\nDetails: https://vi
+ diotsfoundation.org/movies/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094592@vidiotsfoundation.org
+DTSTAMP:20270106T030000Z
+DTSTART;TZID=America/Los_Angeles:20270105T190000
+DTEND;TZID=America/Los_Angeles:20270105T212200
+SUMMARY:Minotaur
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094592/
+DESCRIPTION:Run time: 142 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nIntrigue\, corruption\,
+  betrayal\, survival: the walls of the maze are closing in. The latest fro
+ m Academy Award® nominated writer-director Andrey Zvyagintsev \, Cannes G
+ rand Prix winner MINOTAUR is a twist-laden parable for our times.\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/5094592/\n\nDetails: https://vi
+ diotsfoundation.org/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
 UID:5090593@vidiotsfoundation.org
@@ -1313,21 +1363,5 @@ DESCRIPTION:Run time: 110 min | Format: Digital | Rating: PG-13\n\nSeries:
  e pageant world with Sandra Bullock and Michael Caine!\n\nTickets: https:/
  /vidiotsfoundation.org/purchase/5063643/\n\nDetails: https://vidiotsfounda
  tion.org/movies/miss-congeniality/
-END:VEVENT
-BEGIN:VEVENT
-UID:4968324@vidiotsfoundation.org
-DTSTAMP:20261216T030000Z
-DTSTART;TZID=America/Los_Angeles:20261215T190000
-DTEND;TZID=America/Los_Angeles:20261215T213700
-SUMMARY:Project Hail Mary
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4968324/
-DESCRIPTION:Run time: 157 min | Format: 35mm Film\n\nSeries: Free Events\, 
- In the Eagle\, Special Guests in Attendance\n\nVidiots and MGM Amazon Stud
- ios invite you to a special screening of Project Hail Mary followed by a c
- onversation with screenwriter Drew Goddard !\n\nTickets: https://vidiotsfo
- undation.org/purchase/4968324/\n\nDetails: https://vidiotsfoundation.org/m
- ovies/project-hail-mary/
 END:VEVENT
 END:VCALENDAR
