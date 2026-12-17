@@ -450,11 +450,13 @@ SUMMARY:Club Kid
 LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
   CA 90041
 URL:https://vidiotsfoundation.org/purchase/5043957/
-DESCRIPTION:Run time: 122 min | Format: Digital | Rating: R\n\nSeries: Addi
- tional Shows\, In the MUBI Microcinema\n\nThe hottest club in the city is 
- our microcinema as we bring you Jordan Firstman's joyously queer triumph t
- o cure your holiday blues!\n\nTickets: https://vidiotsfoundation.org/purch
- ase/5043957/\n\nDetails: https://vidiotsfoundation.org/movies/club-kid/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 122 min | 
+ Format: Digital | Rating: R\n\nSeries: Additional Shows\, In the MUBI Micr
+ ocinema\n\nThe hottest club in the city is our microcinema as we bring you
+  Jordan Firstman's joyously queer triumph to cure your holiday blues!\n\nT
+ ickets: https://vidiotsfoundation.org/purchase/5043957/\n\nDetails: https:
+ //vidiotsfoundation.org/movies/club-kid/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:4918327@vidiotsfoundation.org
@@ -497,11 +499,13 @@ SUMMARY:Elf
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918332/
-DESCRIPTION:Run time: 97 min | Format: Digital | Rating: PG\n\nSeries: Film
- s for Everyone\, In the Eagle\n\nBring the whole family (or your fellow el
- ves) to Vidiots to revel in the magic of this classic with a crowd!\n\nTic
- kets: https://vidiotsfoundation.org/purchase/4918332/\n\nDetails: https://
- vidiotsfoundation.org/movies/elf/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 97 min | F
+ ormat: Digital | Rating: PG\n\nSeries: Films for Everyone\, In the Eagle\n
+ \nBring the whole family (or your fellow elves) to Vidiots to revel in the
+  magic of this classic with a crowd!\n\nTickets: https://vidiotsfoundation
+ .org/purchase/4918332/\n\nDetails: https://vidiotsfoundation.org/movies/el
+ f/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:5043967@vidiotsfoundation.org
@@ -1132,6 +1136,122 @@ DESCRIPTION:Run time: 111 min | Format: Digital | Rating: R | Release year:
  ails: https://vidiotsfoundation.org/movies/bitter-christmas/
 END:VEVENT
 BEGIN:VEVENT
+UID:5063535@vidiotsfoundation.org
+DTSTAMP:20270102T193000Z
+DTSTART;TZID=America/Los_Angeles:20270102T113000
+DTEND;TZID=America/Los_Angeles:20270102T130300
+SUMMARY:The Dark Crystal
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063535/
+DESCRIPTION:Run time: 93 min | Format: Digital | Rating: PG\n\nSeries: Film
+ s for Everyone\, In the Eagle\n\nJim Henson's beloved fantasy chock full o
+ f adorable\, creepy\, and fascinating puppets and scenery in an enduring s
+ tory of the little guy taking on an empire of evil creatures.\n\nTickets: 
+ https://vidiotsfoundation.org/purchase/5063535/\n\nDetails: https://vidiot
+ sfoundation.org/movies/the-dark-crystal/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090556@vidiotsfoundation.org
+DTSTAMP:20270102T201500Z
+DTSTART;TZID=America/Los_Angeles:20270102T121500
+DTEND;TZID=America/Los_Angeles:20270102T134400
+SUMMARY:Nuisance Bear
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090556/
+DESCRIPTION:Run time: 89 min | Format: Digital\n\nSeries: Additional Shows\
+ , Groundbreaking Non-Fiction\, In the MUBI Microcinema\n\nThe bear is back
+ .\nNuisance Bear immerses viewers in the experience of a polar bear forced
+  to navigate tourists\, wildlife officers\, and hunters as climate change 
+ delays the freeze and pushes bears closer to human settlements.\n\nTickets
+ : https://vidiotsfoundation.org/purchase/5090556/\n\nDetails: https://vidi
+ otsfoundation.org/movies/nuisance-bear/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063537@vidiotsfoundation.org
+DTSTAMP:20270102T220000Z
+DTSTART;TZID=America/Los_Angeles:20270102T140000
+DTEND;TZID=America/Los_Angeles:20270102T155300
+SUMMARY:The Philadelphia Story
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063537/
+DESCRIPTION:Run time: 113 min | Format: Digital\n\nSeries: In the Eagle\n\n
+ The quintessential screwball comedy of upper-crust love triangles and quad
+ rangles with a remarkably witty script and phenomenally delightful perform
+ ances from three bonafide Hollywood icons - Katharine Hepburn\, Cary Grant
+ \, and Jimmy Stewart.\n\nTickets: https://vidiotsfoundation.org/purchase/5
+ 063537/\n\nDetails: https://vidiotsfoundation.org/movies/the-philadelphia-
+ story/
+END:VEVENT
+BEGIN:VEVENT
+UID:5069713@vidiotsfoundation.org
+DTSTAMP:20270102T224500Z
+DTSTART;TZID=America/Los_Angeles:20270102T144500
+DTEND;TZID=America/Los_Angeles:20270102T161400
+SUMMARY:Nuisance Bear
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5069713/
+DESCRIPTION:Run time: 89 min | Format: Digital\n\nSeries: Additional Shows\
+ , Groundbreaking Non-Fiction\, In the MUBI Microcinema\n\nThe bear is back
+ .\nNuisance Bear immerses viewers in the experience of a polar bear forced
+  to navigate tourists\, wildlife officers\, and hunters as climate change 
+ delays the freeze and pushes bears closer to human settlements.\n\nTickets
+ : https://vidiotsfoundation.org/purchase/5069713/\n\nDetails: https://vidi
+ otsfoundation.org/movies/nuisance-bear/
+END:VEVENT
+BEGIN:VEVENT
+UID:5069714@vidiotsfoundation.org
+DTSTAMP:20270103T013000Z
+DTSTART;TZID=America/Los_Angeles:20270102T173000
+DTEND;TZID=America/Los_Angeles:20270102T195200
+SUMMARY:Minotaur
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5069714/
+DESCRIPTION:Run time: 142 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nIntrigue\, corruption\,
+  betrayal\, survival: the walls of the maze are closing in. The latest fro
+ m Academy Award® nominated writer-director Andrey Zvyagintsev \, Cannes G
+ rand Prix winner MINOTAUR is a twist-laden parable for our times.\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/5069714/\n\nDetails: https://vi
+ diotsfoundation.org/movies/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063540@vidiotsfoundation.org
+DTSTAMP:20270103T043000Z
+DTSTART;TZID=America/Los_Angeles:20270102T203000
+DTEND;TZID=America/Los_Angeles:20270102T225100
+SUMMARY:Vidiots Hornyfest: Magic Mike XXL and My Year of Dicks
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063540/
+DESCRIPTION:Run time: 141 min | Format: Digital | Rating: R\n\nSeries: In t
+ he Eagle\, Special Guests in Attendance\n\nBack to the grind.\nHosted by c
+ omedian and Founding Member Ify Nwadiwe and filmmaker Pamela Ribon!\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5063540/\n\nDetails: https://
+ vidiotsfoundation.org/movies/magic-mike-xxl/
+END:VEVENT
+BEGIN:VEVENT
+UID:5069715@vidiotsfoundation.org
+DTSTAMP:20270103T050000Z
+DTSTART;TZID=America/Los_Angeles:20270102T210000
+DTEND;TZID=America/Los_Angeles:20270102T232200
+SUMMARY:Minotaur
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5069715/
+DESCRIPTION:Run time: 142 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nIntrigue\, corruption\,
+  betrayal\, survival: the walls of the maze are closing in. The latest fro
+ m Academy Award® nominated writer-director Andrey Zvyagintsev \, Cannes G
+ rand Prix winner MINOTAUR is a twist-laden parable for our times.\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/5069715/\n\nDetails: https://vi
+ diotsfoundation.org/movies/minotaur/
+END:VEVENT
+BEGIN:VEVENT
 UID:5063542@vidiotsfoundation.org
 DTSTAMP:20270103T203000Z
 DTSTART;TZID=America/Los_Angeles:20270103T123000
@@ -1145,6 +1265,23 @@ DESCRIPTION:Run time: 103 min | Format: Digital | Rating: All Ages | Releas
  ie for witches of all ages!\n\nTickets: https://vidiotsfoundation.org/purc
  hase/5063542/\n\nDetails: https://vidiotsfoundation.org/movies/kikis-deliv
  ery-service/
+END:VEVENT
+BEGIN:VEVENT
+UID:5069749@vidiotsfoundation.org
+DTSTAMP:20270103T210000Z
+DTSTART;TZID=America/Los_Angeles:20270103T130000
+DTEND;TZID=America/Los_Angeles:20270103T142900
+SUMMARY:Nuisance Bear
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5069749/
+DESCRIPTION:Run time: 89 min | Format: Digital\n\nSeries: Additional Shows\
+ , Groundbreaking Non-Fiction\, In the MUBI Microcinema\n\nThe bear is back
+ .\nNuisance Bear immerses viewers in the experience of a polar bear forced
+  to navigate tourists\, wildlife officers\, and hunters as climate change 
+ delays the freeze and pushes bears closer to human settlements.\n\nTickets
+ : https://vidiotsfoundation.org/purchase/5069749/\n\nDetails: https://vidi
+ otsfoundation.org/movies/nuisance-bear/
 END:VEVENT
 BEGIN:VEVENT
 UID:5063547@vidiotsfoundation.org
@@ -1213,6 +1350,23 @@ DESCRIPTION:Run time: 142 min | Format: Digital | Release year: 2026\n\nSer
  diotsfoundation.org/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
+UID:5094591@vidiotsfoundation.org
+DTSTAMP:20270105T033000Z
+DTSTART;TZID=America/Los_Angeles:20270104T193000
+DTEND;TZID=America/Los_Angeles:20270104T215200
+SUMMARY:Minotaur
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094591/
+DESCRIPTION:Run time: 142 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nIntrigue\, corruption\,
+  betrayal\, survival: the walls of the maze are closing in. The latest fro
+ m Academy Award® nominated writer-director Andrey Zvyagintsev \, Cannes G
+ rand Prix winner MINOTAUR is a twist-laden parable for our times.\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/5094591/\n\nDetails: https://vi
+ diotsfoundation.org/movies/minotaur/
+END:VEVENT
+BEGIN:VEVENT
 UID:5094592@vidiotsfoundation.org
 DTSTAMP:20270106T030000Z
 DTSTART;TZID=America/Los_Angeles:20270105T190000
@@ -1265,6 +1419,50 @@ DESCRIPTION:Run time: 99 min | Format: 35mm Film | Rating: PG-13\n\nSeries:
  tropolitan/
 END:VEVENT
 BEGIN:VEVENT
+UID:5071552@vidiotsfoundation.org
+DTSTAMP:20270109T030000Z
+DTSTART;TZID=America/Los_Angeles:20270108T190000
+DTEND;TZID=America/Los_Angeles:20270108T221700
+SUMMARY:All of a Sudden
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5071552/
+DESCRIPTION:Run time: 197 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nJoin us in the microcin
+ ema for Ryûsuke Hamaguchi's universally lauded masterpiece of humanity an
+ d understanding.\n\nTickets: https://vidiotsfoundation.org/purchase/507155
+ 2/\n\nDetails: https://vidiotsfoundation.org/movies/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063619@vidiotsfoundation.org
+DTSTAMP:20270109T200000Z
+DTSTART;TZID=America/Los_Angeles:20270109T120000
+DTEND;TZID=America/Los_Angeles:20270109T133500
+SUMMARY:Inside Out
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063619/
+DESCRIPTION:Run time: 95 min | Format: Digital | Rating: PG\n\nSeries: Film
+ s for Everyone\, In the Eagle\n\nMeet the little voices inside your head.\
+ n\nTickets: https://vidiotsfoundation.org/purchase/5063619/\n\nDetails: ht
+ tps://vidiotsfoundation.org/movies/inside-out/
+END:VEVENT
+BEGIN:VEVENT
+UID:5071562@vidiotsfoundation.org
+DTSTAMP:20270110T011500Z
+DTSTART;TZID=America/Los_Angeles:20270109T171500
+DTEND;TZID=America/Los_Angeles:20270109T203200
+SUMMARY:All of a Sudden
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5071562/
+DESCRIPTION:Run time: 197 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nJoin us in the microcin
+ ema for Ryûsuke Hamaguchi's universally lauded masterpiece of humanity an
+ d understanding.\n\nTickets: https://vidiotsfoundation.org/purchase/507156
+ 2/\n\nDetails: https://vidiotsfoundation.org/movies/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
 UID:5063622@vidiotsfoundation.org
 DTSTAMP:20270110T030000Z
 DTSTART;TZID=America/Los_Angeles:20270109T190000
@@ -1282,6 +1480,24 @@ DESCRIPTION:Run time: 114 min | Format: Digital | Rating: R\n\nSeries: In t
  3622/\n\nDetails: https://vidiotsfoundation.org/movies/something-wild/
 END:VEVENT
 BEGIN:VEVENT
+UID:5071566@vidiotsfoundation.org
+DTSTAMP:20270110T053000Z
+DTSTART;TZID=America/Los_Angeles:20270109T213000
+DTEND;TZID=America/Los_Angeles:20270109T230300
+SUMMARY:Screamplay
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5071566/
+DESCRIPTION:Run time: 93 min | Format: Digital\n\nSeries: Additional Shows\
+ , In the MUBI Microcinema\n\nInventively produced using a host of early ci
+ nematic techniques and featuring a memorable performance by underground fi
+ lm legend George Kuchar\, Rufus Butler Seder's Screamplay is a singularly 
+ charming tribute to Old Hollywood and a marvel of low-budget but high-conc
+ ept filmmaking.\nNew Restoration!\n\nTickets: https://vidiotsfoundation.or
+ g/purchase/5071566/\n\nDetails: https://vidiotsfoundation.org/movies/screa
+ mplay/
+END:VEVENT
+BEGIN:VEVENT
 UID:5090715@vidiotsfoundation.org
 DTSTAMP:20270110T054500Z
 DTSTART;TZID=America/Los_Angeles:20270109T214500
@@ -1297,6 +1513,24 @@ DESCRIPTION:Run time: 103 min | Format: 35mm Film | Rating: R\n\nSeries: 35
  -states/
 END:VEVENT
 BEGIN:VEVENT
+UID:5071593@vidiotsfoundation.org
+DTSTAMP:20270110T210000Z
+DTSTART;TZID=America/Los_Angeles:20270110T130000
+DTEND;TZID=America/Los_Angeles:20270110T143300
+SUMMARY:Screamplay
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5071593/
+DESCRIPTION:Run time: 93 min | Format: Digital\n\nSeries: Additional Shows\
+ , In the MUBI Microcinema\n\nInventively produced using a host of early ci
+ nematic techniques and featuring a memorable performance by underground fi
+ lm legend George Kuchar\, Rufus Butler Seder's Screamplay is a singularly 
+ charming tribute to Old Hollywood and a marvel of low-budget but high-conc
+ ept filmmaking.\nNew Restoration!\n\nTickets: https://vidiotsfoundation.or
+ g/purchase/5071593/\n\nDetails: https://vidiotsfoundation.org/movies/screa
+ mplay/
+END:VEVENT
+BEGIN:VEVENT
 UID:5063633@vidiotsfoundation.org
 DTSTAMP:20270110T211500Z
 DTSTART;TZID=America/Los_Angeles:20270110T131500
@@ -1309,6 +1543,21 @@ DESCRIPTION:Run time: 73 min | Format: Digital | Rating: All Ages\n\nSeries
  : Films for Everyone\, In the Eagle\n\nThe Good\, The Bad and The Stinky.\
  n\nTickets: https://vidiotsfoundation.org/purchase/5063633/\n\nDetails: ht
  tps://vidiotsfoundation.org/movies/the-adventures-of-elmo-in-grouchland/
+END:VEVENT
+BEGIN:VEVENT
+UID:5071567@vidiotsfoundation.org
+DTSTAMP:20270110T233000Z
+DTSTART;TZID=America/Los_Angeles:20270110T153000
+DTEND;TZID=America/Los_Angeles:20270110T184700
+SUMMARY:All of a Sudden
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5071567/
+DESCRIPTION:Run time: 197 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nJoin us in the microcin
+ ema for Ryûsuke Hamaguchi's universally lauded masterpiece of humanity an
+ d understanding.\n\nTickets: https://vidiotsfoundation.org/purchase/507156
+ 7/\n\nDetails: https://vidiotsfoundation.org/movies/all-of-a-sudden/
 END:VEVENT
 BEGIN:VEVENT
 UID:5063634@vidiotsfoundation.org
@@ -1341,6 +1590,54 @@ DESCRIPTION:Run time: 94 min | Format: 4K Digital | Rating: PG\n\nSeries: I
  s a quiet\, ethereal\, and existential visual poem of a film.\n\nTickets: 
  https://vidiotsfoundation.org/purchase/5063635/\n\nDetails: https://vidiot
  sfoundation.org/movies/days-of-heaven/
+END:VEVENT
+BEGIN:VEVENT
+UID:5071569@vidiotsfoundation.org
+DTSTAMP:20270111T034500Z
+DTSTART;TZID=America/Los_Angeles:20270110T194500
+DTEND;TZID=America/Los_Angeles:20270110T211800
+SUMMARY:Screamplay
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5071569/
+DESCRIPTION:Run time: 93 min | Format: Digital\n\nSeries: Additional Shows\
+ , In the MUBI Microcinema\n\nInventively produced using a host of early ci
+ nematic techniques and featuring a memorable performance by underground fi
+ lm legend George Kuchar\, Rufus Butler Seder's Screamplay is a singularly 
+ charming tribute to Old Hollywood and a marvel of low-budget but high-conc
+ ept filmmaking.\nNew Restoration!\n\nTickets: https://vidiotsfoundation.or
+ g/purchase/5071569/\n\nDetails: https://vidiotsfoundation.org/movies/screa
+ mplay/
+END:VEVENT
+BEGIN:VEVENT
+UID:5100559@vidiotsfoundation.org
+DTSTAMP:20270112T030000Z
+DTSTART;TZID=America/Los_Angeles:20270111T190000
+DTEND;TZID=America/Los_Angeles:20270111T221700
+SUMMARY:All of a Sudden
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5100559/
+DESCRIPTION:Run time: 197 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nJoin us in the microcin
+ ema for Ryûsuke Hamaguchi's universally lauded masterpiece of humanity an
+ d understanding.\n\nTickets: https://vidiotsfoundation.org/purchase/510055
+ 9/\n\nDetails: https://vidiotsfoundation.org/movies/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+UID:5100563@vidiotsfoundation.org
+DTSTAMP:20270114T023000Z
+DTSTART;TZID=America/Los_Angeles:20270113T183000
+DTEND;TZID=America/Los_Angeles:20270113T214700
+SUMMARY:All of a Sudden
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5100563/
+DESCRIPTION:Run time: 197 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nJoin us in the microcin
+ ema for Ryûsuke Hamaguchi's universally lauded masterpiece of humanity an
+ d understanding.\n\nTickets: https://vidiotsfoundation.org/purchase/510056
+ 3/\n\nDetails: https://vidiotsfoundation.org/movies/all-of-a-sudden/
 END:VEVENT
 BEGIN:VEVENT
 UID:5094315@vidiotsfoundation.org
@@ -1407,6 +1704,23 @@ DESCRIPTION:Run time: 110 min | Format: Digital | Rating: PG-13\n\nSeries:
  nDetails: https://vidiotsfoundation.org/movies/miss-congeniality/
 END:VEVENT
 BEGIN:VEVENT
+UID:5063644@vidiotsfoundation.org
+DTSTAMP:20270116T054500Z
+DTSTART;TZID=America/Los_Angeles:20270115T214500
+DTEND;TZID=America/Los_Angeles:20270115T231200
+SUMMARY:Death Spa
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063644/
+DESCRIPTION:Run time: 87 min | Format: Digital | Rating: R\n\nSeries: In th
+ e Eagle\, What the Friday?!?\n\nVidiots has got your New Year's resolution
+  handled with an all-access membership to the hottest health club in town 
+ - Death Spa! Just one word of warning - there's apparently a ghost in the 
+ machine and she just might turn that stairmaster into a killing machine!\n
+ \nTickets: https://vidiotsfoundation.org/purchase/5063644/\n\nDetails: htt
+ ps://vidiotsfoundation.org/movies/death-spa/
+END:VEVENT
+BEGIN:VEVENT
 UID:5063648@vidiotsfoundation.org
 DTSTAMP:20270116T210000Z
 DTSTART;TZID=America/Los_Angeles:20270116T130000
@@ -1466,6 +1780,37 @@ DESCRIPTION:Run time: 106 min | Format: Digital | Rating: All Ages\n\nSerie
  c automobiles are back and in for some international intrigue in this acti
  on-packed animated sequel.\n\nTickets: https://vidiotsfoundation.org/purch
  ase/5090821/\n\nDetails: https://vidiotsfoundation.org/movies/cars-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090822@vidiotsfoundation.org
+DTSTAMP:20270117T234500Z
+DTSTART;TZID=America/Los_Angeles:20270117T154500
+DTEND;TZID=America/Los_Angeles:20270117T174700
+SUMMARY:The Namesake
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090822/
+DESCRIPTION:Run time: 122 min | Format: Digital | Rating: PG-13\n\nSeries: 
+ In the Eagle\n\nJoin us for Mira Nair's gorgeous and moving triumph of fam
+ ily\, history\, and tradition.\n\nTickets: https://vidiotsfoundation.org/p
+ urchase/5090822/\n\nDetails: https://vidiotsfoundation.org/movies/the-name
+ sake/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090825@vidiotsfoundation.org
+DTSTAMP:20270118T030000Z
+DTSTART;TZID=America/Los_Angeles:20270117T190000
+DTEND;TZID=America/Los_Angeles:20270117T203200
+SUMMARY:Beau Travail
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090825/
+DESCRIPTION:Run time: 92 min | Format: Digital | Release year: 2000\n\nSeri
+ es: In the Eagle\, Special Guests in Attendance\n\nLet Claire Denis' langu
+ id and muscular masterpiece of thwarted homosexuality and toxic masculinit
+ y floor you all over again.\n\nTickets: https://vidiotsfoundation.org/purc
+ hase/5090825/\n\nDetails: https://vidiotsfoundation.org/movies/beau-travai
+ l/
 END:VEVENT
 BEGIN:VEVENT
 UID:5090837@vidiotsfoundation.org
@@ -1574,6 +1919,36 @@ DESCRIPTION:Run time: 130 min | Format: 35mm Film | Release year: 2008\n\nS
  eries: In the Eagle\n\nOne map. Three villains. Winner takes all.\n\nTicke
  ts: https://vidiotsfoundation.org/purchase/5090872/\n\nDetails: https://vi
  diotsfoundation.org/movies/the-good-the-bad-the-weird/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094340@vidiotsfoundation.org
+DTSTAMP:20270124T210000Z
+DTSTART;TZID=America/Los_Angeles:20270124T130000
+DTEND;TZID=America/Los_Angeles:20270124T143000
+SUMMARY:Kung Fu Panda
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094340/
+DESCRIPTION:Run time: 90 min | Format: Digital | Rating: PG\n\nSeries: Film
+ s for Everyone\, In the Eagle\n\nPrepare for awesomeness.\n\nTickets: http
+ s://vidiotsfoundation.org/purchase/5094340/\n\nDetails: https://vidiotsfou
+ ndation.org/movies/kung-fu-panda/
+END:VEVENT
+BEGIN:VEVENT
+UID:5097240@vidiotsfoundation.org
+DTSTAMP:20270125T000000Z
+DTSTART;TZID=America/Los_Angeles:20270124T160000
+DTEND;TZID=America/Los_Angeles:20270124T174000
+SUMMARY:Black Narcissus
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5097240/
+DESCRIPTION:Run time: 100 min | Format: Digital\n\nSeries: In the Eagle\n\n
+ Powell and Pressburger's monumental work of isolation and temptation of a 
+ group of cloistered nuns in the mountains of the Himalayas is a towering a
+ chievement of visuals\, atmosphere\, acting\, and sensuality.\n\nTickets: 
+ https://vidiotsfoundation.org/purchase/5097240/\n\nDetails: https://vidiot
+ sfoundation.org/movies/black-narcissus/
 END:VEVENT
 BEGIN:VEVENT
 UID:5094342@vidiotsfoundation.org
