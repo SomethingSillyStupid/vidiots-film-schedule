@@ -611,11 +611,12 @@ SUMMARY:Die Hard
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4918336/
-DESCRIPTION:Run time: 132 min | Format: Digital | Rating: R\n\nSeries: In t
- he Eagle\n\nYou know we couldn't bring you a holiday season without this a
- ction-packed Christmas Banger!\n\nTickets: https://vidiotsfoundation.org/p
- urchase/4918336/\n\nDetails: https://vidiotsfoundation.org/movies/die-hard
- /
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 132 min | 
+ Format: Digital | Rating: R\n\nSeries: In the Eagle\n\nYou know we couldn'
+ t bring you a holiday season without this action-packed Christmas Banger!\
+ n\nTickets: https://vidiotsfoundation.org/purchase/4918336/\n\nDetails: ht
+ tps://vidiotsfoundation.org/movies/die-hard/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:5043990@vidiotsfoundation.org
@@ -720,10 +721,12 @@ SUMMARY:The Apartment
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/4914089/
-DESCRIPTION:Run time: 125 min | Format: Digital\n\nSeries: In the Eagle\, T
- eenTix LA\n\nJoin us for this adorably romantic classic from Billy Wilder!
- \n\nTickets: https://vidiotsfoundation.org/purchase/4914089/\n\nDetails: h
- ttps://vidiotsfoundation.org/movies/the-apartment/
+DESCRIPTION:Run time: 125 min | Format: Digital\n\nSeries: In the Eagle\, S
+ pecial Guests in Attendance\, TeenTix LA\n\nJoin us for this adorably roma
+ ntic classic from Billy Wilder!\nWith a special introduction from Vidiots 
+ Founding Member\, writer/producer Jaclyn Moore!\n\nTickets: https://vidiot
+ sfoundation.org/purchase/4914089/\n\nDetails: https://vidiotsfoundation.or
+ g/movies/the-apartment/
 END:VEVENT
 BEGIN:VEVENT
 UID:5044013@vidiotsfoundation.org
@@ -1247,6 +1250,22 @@ DESCRIPTION:Run time: 142 min | Format: Digital | Release year: 2026\n\nSer
  diotsfoundation.org/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
+UID:5094297@vidiotsfoundation.org
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=America/Los_Angeles:20270107T160000
+DTEND;TZID=America/Los_Angeles:20270107T180800
+SUMMARY:Vertigo
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094297/
+DESCRIPTION:Run time: 128 min | Format: Digital\n\nSeries: In the Eagle\n\n
+ Set against the Technicolor backdrop of Mid-Century San Francisco\, with n
+ otes of the haunted nature of its Colonial past\, Vertigo is a gorgeous ni
+ ghtmare of doppelgangers\, madness\, mystery\, and murder.\n\nTickets: htt
+ ps://vidiotsfoundation.org/purchase/5094297/\n\nDetails: https://vidiotsfo
+ undation.org/movies/vertigo/
+END:VEVENT
+BEGIN:VEVENT
 UID:5090593@vidiotsfoundation.org
 DTSTAMP:20270108T033000Z
 DTSTART;TZID=America/Los_Angeles:20270107T193000
@@ -1283,6 +1302,35 @@ DESCRIPTION:Run time: 114 min | Format: Digital | Rating: R\n\nSeries: In t
  3622/\n\nDetails: https://vidiotsfoundation.org/movies/something-wild/
 END:VEVENT
 BEGIN:VEVENT
+UID:5090715@vidiotsfoundation.org
+DTSTAMP:20270110T054500Z
+DTSTART;TZID=America/Los_Angeles:20270109T214500
+DTEND;TZID=America/Los_Angeles:20270109T232800
+SUMMARY:Altered States on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090715/
+DESCRIPTION:Run time: 103 min | Format: 35mm Film | Rating: R\n\nSeries: 35
+ mm Film\, In the Eagle\n\nPack your bags for a psychedelic trip like no ot
+ her from the great Ken Russell!\n\nTickets: https://vidiotsfoundation.org/
+ purchase/5090715/\n\nDetails: https://vidiotsfoundation.org/movies/altered
+ -states/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063633@vidiotsfoundation.org
+DTSTAMP:20270110T211500Z
+DTSTART;TZID=America/Los_Angeles:20270110T131500
+DTEND;TZID=America/Los_Angeles:20270110T142800
+SUMMARY:The Adventures of Elmo in Grouchland
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063633/
+DESCRIPTION:Run time: 73 min | Format: Digital | Rating: All Ages\n\nSeries
+ : Films for Everyone\, In the Eagle\n\nThe Good\, The Bad and The Stinky.\
+ n\nTickets: https://vidiotsfoundation.org/purchase/5063633/\n\nDetails: ht
+ tps://vidiotsfoundation.org/movies/the-adventures-of-elmo-in-grouchland/
+END:VEVENT
+BEGIN:VEVENT
 UID:5063634@vidiotsfoundation.org
 DTSTAMP:20270111T000000Z
 DTSTART;TZID=America/Los_Angeles:20270110T160000
@@ -1300,6 +1348,70 @@ DESCRIPTION:Run time: 85 min | Format: 35mm Film\n\nSeries: 35mm Film\, In
  ies/viva-las-vegas/
 END:VEVENT
 BEGIN:VEVENT
+UID:5063635@vidiotsfoundation.org
+DTSTAMP:20270111T030000Z
+DTSTART;TZID=America/Los_Angeles:20270110T190000
+DTEND;TZID=America/Los_Angeles:20270110T203400
+SUMMARY:Days of Heaven
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063635/
+DESCRIPTION:Run time: 94 min | Format: 4K Digital | Rating: PG\n\nSeries: I
+ n the Eagle\n\nAstoundingly beautiful\, Terrence Malick's Days of Heaven i
+ s a quiet\, ethereal\, and existential visual poem of a film.\n\nTickets: 
+ https://vidiotsfoundation.org/purchase/5063635/\n\nDetails: https://vidiot
+ sfoundation.org/movies/days-of-heaven/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094315@vidiotsfoundation.org
+DTSTAMP:20270114T030000Z
+DTSTART;TZID=America/Los_Angeles:20270113T190000
+DTEND;TZID=America/Los_Angeles:20270113T203900
+SUMMARY:Matinee
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094315/
+DESCRIPTION:Run time: 99 min | Format: Digital | Rating: PG\n\nSeries: Door
+ s Open at 6\, In the Eagle\, Special Guests in Attendance\n\nJoe Dante's l
+ ove letter to B-movies and the theatrics of William Castle - Matinee is an
+  explosive dark comedy of giant ants\, Cold War-era nuclear hysteria\, and
+  teen dreams with John Goodman at peak charisma.\nDirector Joe Dante in Co
+ nversation after the screening!\n\nTickets: https://vidiotsfoundation.org/
+ purchase/5094315/\n\nDetails: https://vidiotsfoundation.org/movies/matinee
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:5094317@vidiotsfoundation.org
+DTSTAMP:20270115T033000Z
+DTSTART;TZID=America/Los_Angeles:20270114T193000
+DTEND;TZID=America/Los_Angeles:20270114T211900
+SUMMARY:Mahogany
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094317/
+DESCRIPTION:Run time: 109 min | Format: Digital | Rating: PG\n\nSeries: Doo
+ rs Open at 6\, In the Eagle\n\nMahogany – the woman every woman wants to
+  be – and every man wants to have!\n\nTickets: https://vidiotsfoundation
+ .org/purchase/5094317/\n\nDetails: https://vidiotsfoundation.org/movies/ma
+ hogany/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063636@vidiotsfoundation.org
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=America/Los_Angeles:20270115T160000
+DTEND;TZID=America/Los_Angeles:20270115T174300
+SUMMARY:Kiki’s Delivery Service (Japanese with Subtitles)
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063636/
+DESCRIPTION:Run time: 103 min | Format: Digital | Rating: All Ages | Releas
+ e year: 1989\n\nSeries: Films for Everyone\, In the Eagle\n\nHayao Miyazak
+ i casts his magic spell over this enchanting and beloved animated adventur
+ e.\n\nTickets: https://vidiotsfoundation.org/purchase/5063636/\n\nDetails:
+  https://vidiotsfoundation.org/movies/kikis-delivery-service-japanese-with
+ -subtitles/
+END:VEVENT
+BEGIN:VEVENT
 UID:5063643@vidiotsfoundation.org
 DTSTAMP:20270116T030000Z
 DTSTART;TZID=America/Los_Angeles:20270115T190000
@@ -1309,12 +1421,348 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/5063643/
 DESCRIPTION:Run time: 110 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\, Remembering Sir Michael Caine\n\nVidiots remembers the lege
- ndary Sir Michael Caine with a special screening of the beloved comedy Mis
- s Congeniality!\nDescribe your favorite date and get ready to take over th
- e pageant world with Sandra Bullock and Michael Caine!\n\nTickets: https:/
- /vidiotsfoundation.org/purchase/5063643/\n\nDetails: https://vidiotsfounda
- tion.org/movies/miss-congeniality/
+ In the Eagle\, Remembering Sir Michael Caine\n\nDescribe your favorite dat
+ e and get ready to take over the pageant world with Sandra Bullock and Mic
+ hael Caine!\n\nTickets: https://vidiotsfoundation.org/purchase/5063643/\n\
+ nDetails: https://vidiotsfoundation.org/movies/miss-congeniality/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063648@vidiotsfoundation.org
+DTSTAMP:20270116T210000Z
+DTSTART;TZID=America/Los_Angeles:20270116T130000
+DTEND;TZID=America/Los_Angeles:20270116T141500
+SUMMARY:Cats Don’t Dance on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063648/
+DESCRIPTION:Run time: 75 min | Format: 35mm Film | Rating: All Ages\n\nSeri
+ es: 35mm Film\, Films for Everyone\, In the Eagle\n\nFor a bunch of funny 
+ friends trying to break into show business... it's a jungle out there!\n\n
+ Tickets: https://vidiotsfoundation.org/purchase/5063648/\n\nDetails: https
+ ://vidiotsfoundation.org/movies/cats-dont-dance/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063649@vidiotsfoundation.org
+DTSTAMP:20270116T234500Z
+DTSTART;TZID=America/Los_Angeles:20270116T154500
+DTEND;TZID=America/Los_Angeles:20270116T173500
+SUMMARY:The Rules of the Game
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063649/
+DESCRIPTION:Run time: 110 min | Format: Digital | Release year: 1939\n\nSer
+ ies: In the Eagle\n\nOriginally censored\, edited and banned for corruptin
+ g the youth of France\, Jean Renoir’s sumptuously satiric The Rules of t
+ he Game is now considered by many to be one of the greatest films ever mad
+ e.\n\nTickets: https://vidiotsfoundation.org/purchase/5063649/\n\nDetails:
+  https://vidiotsfoundation.org/movies/the-rules-of-the-game/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090819@vidiotsfoundation.org
+DTSTAMP:20270117T054500Z
+DTSTART;TZID=America/Los_Angeles:20270116T214500
+DTEND;TZID=America/Los_Angeles:20270116T234500
+SUMMARY:The Skin I Live In on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090819/
+DESCRIPTION:Run time: 120 min | Format: 35mm Film | Rating: R | Release yea
+ r: 2011\n\nSeries: 35mm Film\, In the Eagle\n\nA sick and sinister slice o
+ f suspense from maestro Pedro Almodóvar\n\nTickets: https://vidiotsfounda
+ tion.org/purchase/5090819/\n\nDetails: https://vidiotsfoundation.org/movie
+ s/the-skin-i-live-in/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090821@vidiotsfoundation.org
+DTSTAMP:20270117T203000Z
+DTSTART;TZID=America/Los_Angeles:20270117T123000
+DTEND;TZID=America/Los_Angeles:20270117T141600
+SUMMARY:Cars 2
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090821/
+DESCRIPTION:Run time: 106 min | Format: Digital | Rating: All Ages\n\nSerie
+ s: Films for Everyone\, In the Eagle\n\nEveryone's favorite anthropomorphi
+ c automobiles are back and in for some international intrigue in this acti
+ on-packed animated sequel.\n\nTickets: https://vidiotsfoundation.org/purch
+ ase/5090821/\n\nDetails: https://vidiotsfoundation.org/movies/cars-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090837@vidiotsfoundation.org
+DTSTAMP:20270121T033000Z
+DTSTART;TZID=America/Los_Angeles:20270120T193000
+DTEND;TZID=America/Los_Angeles:20270120T213500
+SUMMARY:Raise the Red Lantern
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090837/
+DESCRIPTION:Run time: 125 min | Format: 4K Digital | Release year: 1991\n\n
+ Series: Community Partners\, Doors Open at 6\, In the Eagle\n\nVidiots and
+  community partners CAPE are thrilled to unveil the new 4K Restoration of 
+ Zhang Yimou's lush and provocative masterpiece Raise the Red Lantern!\n\nT
+ ickets: https://vidiotsfoundation.org/purchase/5090837/\n\nDetails: https:
+ //vidiotsfoundation.org/movies/raise-the-red-lantern/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090835@vidiotsfoundation.org
+DTSTAMP:20270123T030000Z
+DTSTART;TZID=America/Los_Angeles:20270122T190000
+DTEND;TZID=America/Los_Angeles:20270122T205300
+SUMMARY:The Conversation on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090835/
+DESCRIPTION:Run time: 113 min | Format: 35mm Film | Rating: R\n\nSeries: 35
+ mm Film\, In the Eagle\n\nA brilliantly paranoid thriller with a masterful
+  use of sound\, Francis Ford Coppola's Palme d'Or winner The Conversation 
+ is one of the all-time classics of American cinema.\n\nTickets: https://vi
+ diotsfoundation.org/purchase/5090835/\n\nDetails: https://vidiotsfoundatio
+ n.org/movies/the-conversation/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090836@vidiotsfoundation.org
+DTSTAMP:20270123T054500Z
+DTSTART;TZID=America/Los_Angeles:20270122T214500
+DTEND;TZID=America/Los_Angeles:20270122T232600
+SUMMARY:Alien vs. Predator
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090836/
+DESCRIPTION:Run time: 101 min | Format: Digital | Rating: PG-13\n\nSeries: 
+ In the Eagle\, What the Friday?!?\n\nThe ultimate battle between two alien
+  icons with a team of human scientists caught in the middle\, this monstro
+ us mash-up brings together the best of both worlds to bring you an explosi
+ ve intergalactic face-off!\n\nTickets: https://vidiotsfoundation.org/purch
+ ase/5090836/\n\nDetails: https://vidiotsfoundation.org/movies/alien-vs-pre
+ dator/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090838@vidiotsfoundation.org
+DTSTAMP:20270123T204500Z
+DTSTART;TZID=America/Los_Angeles:20270123T124500
+DTEND;TZID=America/Los_Angeles:20270123T142300
+SUMMARY:Matilda
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090838/
+DESCRIPTION:Run time: 98 min | Format: Digital | Rating: PG\n\nSeries: Film
+ s for Everyone\, In the Eagle\n\nDanny DeVito directs this delightfully sp
+ iteful adaptation of Roald Dahl's beloved novel.\n\nTickets: https://vidio
+ tsfoundation.org/purchase/5090838/\n\nDetails: https://vidiotsfoundation.o
+ rg/movies/matilda/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090839@vidiotsfoundation.org
+DTSTAMP:20270123T234500Z
+DTSTART;TZID=America/Los_Angeles:20270123T154500
+DTEND;TZID=America/Los_Angeles:20270123T174700
+SUMMARY:Some Like It Hot
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090839/
+DESCRIPTION:Run time: 122 min | Format: Digital\n\nSeries: In the Eagle\n\n
+ Effervescent\, delightful\, and rolling on the floor funny\, this is one c
+ omedy that never drags!\n\nTickets: https://vidiotsfoundation.org/purchase
+ /5090839/\n\nDetails: https://vidiotsfoundation.org/movies/some-like-it-ho
+ t/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090840@vidiotsfoundation.org
+DTSTAMP:20270124T030000Z
+DTSTART;TZID=America/Los_Angeles:20270123T190000
+DTEND;TZID=America/Los_Angeles:20270123T203700
+SUMMARY:The Wedding Singer
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090840/
+DESCRIPTION:Run time: 97 min | Format: Digital | Rating: PG-13\n\nSeries: I
+ n the Eagle\n\nYou'll want to party like it's 1985 with this hilarious rom
+  com that hits all the right notes!\n\nTickets: https://vidiotsfoundation.
+ org/purchase/5090840/\n\nDetails: https://vidiotsfoundation.org/movies/the
+ -wedding-singer/
+END:VEVENT
+BEGIN:VEVENT
+UID:5090872@vidiotsfoundation.org
+DTSTAMP:20270124T054500Z
+DTSTART;TZID=America/Los_Angeles:20270123T214500
+DTEND;TZID=America/Los_Angeles:20270123T235500
+SUMMARY:The Good\, the Bad\, the Weird on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5090872/
+DESCRIPTION:Run time: 130 min | Format: 35mm Film | Release year: 2008\n\nS
+ eries: In the Eagle\n\nOne map. Three villains. Winner takes all.\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/5090872/\n\nDetails: https://vi
+ diotsfoundation.org/movies/the-good-the-bad-the-weird/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094342@vidiotsfoundation.org
+DTSTAMP:20270125T030000Z
+DTSTART;TZID=America/Los_Angeles:20270124T190000
+DTEND;TZID=America/Los_Angeles:20270124T210500
+SUMMARY:Coal Miner’s Daughter
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094342/
+DESCRIPTION:Run time: 125 min | Format: Digital | Rating: PG\n\nSeries: In 
+ the Eagle\n\nSaddle up for all the music\, the melodrama\, and the torture
+ d romance of Michael Apted's beloved biopic on Country Music Queen Loretta
+  Lynn starring Sissy Spacek in her Oscar-winning role.\n\nTickets: https:/
+ /vidiotsfoundation.org/purchase/5094342/\n\nDetails: https://vidiotsfounda
+ tion.org/movies/coal-miners-daughter/
+END:VEVENT
+BEGIN:VEVENT
+UID:5097514@vidiotsfoundation.org
+DTSTAMP:20270127T033000Z
+DTSTART;TZID=America/Los_Angeles:20270126T193000
+DTEND;TZID=America/Los_Angeles:20270126T205300
+SUMMARY:Persona
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5097514/
+DESCRIPTION:Run time: 83 min | Format: Digital | Release year: 1966\n\nSeri
+ es: Doors Open at 6\, In the Eagle\n\nSlip into the exquisite dreamworld o
+ f Ingmar Bergman's astounding shape-shifting masterpiece.\n\nTickets: http
+ s://vidiotsfoundation.org/purchase/5097514/\n\nDetails: https://vidiotsfou
+ ndation.org/movies/persona/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094839@vidiotsfoundation.org
+DTSTAMP:20270129T033000Z
+DTSTART;TZID=America/Los_Angeles:20270128T193000
+DTEND;TZID=America/Los_Angeles:20270128T212800
+SUMMARY:The Wind Will Carry Us
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094839/
+DESCRIPTION:Run time: 118 min | Format: Digital | Release year: 1999\n\nSer
+ ies: Doors Open at 6\, In the Eagle\n\nOne of Abbas Kiarostami's most cher
+ ished films\, this painterly parable is a mesmerizing and contemplative pa
+ storal masterpiece.\n\nTickets: https://vidiotsfoundation.org/purchase/509
+ 4839/\n\nDetails: https://vidiotsfoundation.org/movies/the-wind-will-carry
+ -us/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094800@vidiotsfoundation.org
+DTSTAMP:20270130T054500Z
+DTSTART;TZID=America/Los_Angeles:20270129T214500
+DTEND;TZID=America/Los_Angeles:20270129T233000
+SUMMARY:Snakes on a Plane
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094800/
+DESCRIPTION:Run time: 105 min | Format: Digital | Rating: R\n\nSeries: In t
+ he Eagle\n\nThis film is the kind of bonkers\, balls-to-the-wall ridiculou
+ s slithery fun that is best enjoyed with a rowdy crowd\, and we can't wait
+  for you to board this aircraft of insanity!\n\nTickets: https://vidiotsfo
+ undation.org/purchase/5094800/\n\nDetails: https://vidiotsfoundation.org/m
+ ovies/snakes-on-a-plane/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094826@vidiotsfoundation.org
+DTSTAMP:20270130T210000Z
+DTSTART;TZID=America/Los_Angeles:20270130T130000
+DTEND;TZID=America/Los_Angeles:20270130T141900
+SUMMARY:One Hundred and One Dalmatians
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094826/
+DESCRIPTION:Run time: 79 min | Format: Digital | Rating: All Ages\n\nSeries
+ : Films for Everyone\, In the Eagle\n\nWhat's better than one puppy? Over 
+ one hundred puppies of course!\n\nTickets: https://vidiotsfoundation.org/p
+ urchase/5094826/\n\nDetails: https://vidiotsfoundation.org/movies/one-hund
+ red-and-one-dalmatians/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094823@vidiotsfoundation.org
+DTSTAMP:20270131T000000Z
+DTSTART;TZID=America/Los_Angeles:20270130T160000
+DTEND;TZID=America/Los_Angeles:20270130T174100
+SUMMARY:Mothra
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094823/
+DESCRIPTION:Run time: 101 min | Format: Digital | Release year: 1961\n\nSer
+ ies: In the Eagle\n\nMightiest monster in all creation! Ravaging a univers
+ e for love!\n\nTickets: https://vidiotsfoundation.org/purchase/5094823/\n\
+ nDetails: https://vidiotsfoundation.org/movies/mothra/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094821@vidiotsfoundation.org
+DTSTAMP:20270131T030000Z
+DTSTART;TZID=America/Los_Angeles:20270130T190000
+DTEND;TZID=America/Los_Angeles:20270130T205500
+SUMMARY:Adaptation. on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094821/
+DESCRIPTION:Run time: 115 min | Format: 35mm Film | Rating: R\n\nSeries: 35
+ mm Film\, In the Eagle\n\nGet twice the Nicolas Cage and twice the brain t
+ wisting meta-madness of Spike Jonze and Charlie Kaufman with this inimitab
+ le interpretation of the creative process.\n\nTickets: https://vidiotsfoun
+ dation.org/purchase/5094821/\n\nDetails: https://vidiotsfoundation.org/mov
+ ies/adaptation/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094822@vidiotsfoundation.org
+DTSTAMP:20270131T054500Z
+DTSTART;TZID=America/Los_Angeles:20270130T214500
+DTEND;TZID=America/Los_Angeles:20270130T232400
+SUMMARY:Drag Me to Hell
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094822/
+DESCRIPTION:Run time: 99 min | Format: Digital | Rating: PG-13\n\nSeries: I
+ n the Eagle\n\nSam Raimi's gorrific return to horror is a disgusting thril
+ l ride of excessive blood and bodily fluids!\n\nTickets: https://vidiotsfo
+ undation.org/purchase/5094822/\n\nDetails: https://vidiotsfoundation.org/m
+ ovies/drag-me-to-hell/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094830@vidiotsfoundation.org
+DTSTAMP:20270131T210000Z
+DTSTART;TZID=America/Los_Angeles:20270131T130000
+DTEND;TZID=America/Los_Angeles:20270131T144800
+SUMMARY:Back to the Future Part II
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094830/
+DESCRIPTION:Run time: 108 min | Format: Digital | Rating: PG\n\nSeries: Fil
+ ms for Everyone\, In the Eagle\n\nGonna go BACK in time\, again!\nRide you
+ r hoverboard down to Vidiots for a trip to 2015 by way of 1989 with this t
+ ime-hopping sequel from the great Robert Zemeckis!\n\nTickets: https://vid
+ iotsfoundation.org/purchase/5094830/\n\nDetails: https://vidiotsfoundation
+ .org/movies/back-to-the-future-part-ii/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094831@vidiotsfoundation.org
+DTSTAMP:20270201T001500Z
+DTSTART;TZID=America/Los_Angeles:20270131T161500
+DTEND;TZID=America/Los_Angeles:20270131T174700
+SUMMARY:Hiroshima Mon Amour
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094831/
+DESCRIPTION:Run time: 92 min | Format: Digital | Release year: 1959\n\nSeri
+ es: In the Eagle\n\nLose yourself in this cinematic dream. Both a visual p
+ oem and a profound exploration of personal and historical scars\, Alain Re
+ snais' celebrated masterpiece is a cornerstone of the French New Wave.\n\n
+ Tickets: https://vidiotsfoundation.org/purchase/5094831/\n\nDetails: https
+ ://vidiotsfoundation.org/movies/hiroshima-mon-amour/
+END:VEVENT
+BEGIN:VEVENT
+UID:5094837@vidiotsfoundation.org
+DTSTAMP:20270201T030000Z
+DTSTART;TZID=America/Los_Angeles:20270131T190000
+DTEND;TZID=America/Los_Angeles:20270131T204700
+SUMMARY:The Trip
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5094837/
+DESCRIPTION:Run time: 107 min | Format: Digital\n\nSeries: In the Eagle\n\n
+ Eat\, drink and try not to kill each other!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5094837/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/the-trip-2011/
 END:VEVENT
 BEGIN:VEVENT
 UID:4933208@vidiotsfoundation.org
