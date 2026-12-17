@@ -8,26 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4942951@vidiotsfoundation.org
-DTSTAMP:20261218T033000Z
-DTSTART;TZID=America/Los_Angeles:20261217T193000
-DTEND;TZID=America/Los_Angeles:20261217T210000
-SUMMARY:A Very Cher-y Holiday – Presented by Museum of Home Video
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4942951/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 90 min\n\n
- Series: Doors Open at 6\, In the Eagle\n\nYou'll believe in life after lov
- e watching Cher dazzle through the decades at this glitzy\, groovy\, good-
- time get-down\, packed with fabulously glam Cher music videos\, concert fo
- otage\, and TV rarities!\nPlus\, drag performer extraordinaire Anya Body w
- ill be hosting karaoke before and after the screening\, with a costume con
- test to boot!\n\nTickets: https://vidiotsfoundation.org/purchase/4942951/\
- n\nDetails: https://vidiotsfoundation.org/movies/a-very-cher-y-holiday-pre
- sented-by-museum-of-home-video/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:4918290@vidiotsfoundation.org
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=America/Los_Angeles:20261218T160000
@@ -1765,18 +1745,23 @@ DESCRIPTION:Run time: 107 min | Format: Digital\n\nSeries: In the Eagle\n\n
  vies/the-trip-2011/
 END:VEVENT
 BEGIN:VEVENT
-UID:4933208@vidiotsfoundation.org
-DTSTAMP:20261217T033000Z
-DTSTART;TZID=America/Los_Angeles:20261216T193000
-DTEND;TZID=America/Los_Angeles:20261216T213000
-SUMMARY:Vidiots Hornyfest – Portrait of a Lady on Fire
+UID:4942951@vidiotsfoundation.org
+DTSTAMP:20261218T033000Z
+DTSTART;TZID=America/Los_Angeles:20261217T193000
+DTEND;TZID=America/Los_Angeles:20261217T210000
+SUMMARY:A Very Cher-y Holiday – Presented by Museum of Home Video
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4933208/
-DESCRIPTION:Run time: 120 min | Format: Digital | Release year: 2019\n\nSer
- ies: Doors Open at 6\, In the Eagle\, Vidiots Hornyfest\n\nCéline Sciamma
- 's sumptuous eighteenth-century romance between an artist and her subject.
- \n\nTickets: https://vidiotsfoundation.org/purchase/4933208/\n\nDetails: h
- ttps://vidiotsfoundation.org/movies/portrait-of-a-lady-on-fire/
+URL:https://vidiotsfoundation.org/purchase/4942951/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 90 min\n\n
+ Series: Doors Open at 6\, In the Eagle\n\nYou'll believe in life after lov
+ e watching Cher dazzle through the decades at this glitzy\, groovy\, good-
+ time get-down\, packed with fabulously glam Cher music videos\, concert fo
+ otage\, and TV rarities!\nPlus\, drag performer extraordinaire Anya Body w
+ ill be hosting karaoke before and after the screening\, with a costume con
+ test to boot!\n\nTickets: https://vidiotsfoundation.org/purchase/4942951/\
+ n\nDetails: https://vidiotsfoundation.org/movies/a-very-cher-y-holiday-pre
+ sented-by-museum-of-home-video/
+STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
