@@ -1448,6 +1448,21 @@ DESCRIPTION:Run time: 95 min | Format: Digital | Rating: PG\n\nSeries: Film
  tps://vidiotsfoundation.org/movies/inside-out/
 END:VEVENT
 BEGIN:VEVENT
+UID:5063620@vidiotsfoundation.org
+DTSTAMP:20270109T230000Z
+DTSTART;TZID=America/Los_Angeles:20270109T150000
+DTEND;TZID=America/Los_Angeles:20270109T174200
+SUMMARY:Toni Erdmann
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063620/
+DESCRIPTION:Run time: 162 min | Format: Digital | Rating: R | Release year:
+  2016\n\nSeries: In the Eagle\n\nIt's Sandra Hüller season and we can't w
+ ait to share Maren Ade's absurd and heartfelt triumph Toni Erdmann with a 
+ crowd of Vidiots!\n\nTickets: https://vidiotsfoundation.org/purchase/50636
+ 20/\n\nDetails: https://vidiotsfoundation.org/movies/toni-erdmann/
+END:VEVENT
+BEGIN:VEVENT
 UID:5071562@vidiotsfoundation.org
 DTSTAMP:20270110T011500Z
 DTSTART;TZID=America/Los_Angeles:20270109T171500
@@ -1658,6 +1673,26 @@ DESCRIPTION:Run time: 99 min | Format: Digital | Rating: PG\n\nSeries: Door
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:5101145@vidiotsfoundation.org
+DTSTAMP:20270115T030000Z
+DTSTART;TZID=America/Los_Angeles:20270114T190000
+DTEND;TZID=America/Los_Angeles:20270114T203000
+SUMMARY:Sweet 16mm – Shape-Shifting Animation
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5101145/
+DESCRIPTION:Run time: 90 min\n\nSeries: In the MUBI Microcinema\, Sweet 16m
+ m\n\nA host of innovative and obsolete delights including a terrifying vis
+ ion of nuclear annihilation\, a lost Czech stop-motion treasure made entir
+ ely from broken glass\, one of the earliest computer animations with a lit
+ eral Eat The Rich allegory\, as well as masterful\, lyrical\, surreal\, an
+ d exquisite works from visionaries Norman McLaren\, Ishu Patel\, Peter and
+  Joan Foldes\, Bruno Bozzetto\, Will Vinton\, Jan Svankmajer\, and more - 
+ all screened on 16mm film!\n\nTickets: https://vidiotsfoundation.org/purch
+ ase/5101145/\n\nDetails: https://vidiotsfoundation.org/movies/sweet-16mm-s
+ hape-shifting-animation/
+END:VEVENT
+BEGIN:VEVENT
 UID:5094317@vidiotsfoundation.org
 DTSTAMP:20270115T033000Z
 DTSTART;TZID=America/Los_Angeles:20270114T193000
@@ -1730,10 +1765,11 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/5063648/
 DESCRIPTION:Run time: 75 min | Format: 35mm Film | Rating: All Ages\n\nSeri
- es: 35mm Film\, Films for Everyone\, In the Eagle\n\nFor a bunch of funny 
- friends trying to break into show business... it's a jungle out there!\n\n
- Tickets: https://vidiotsfoundation.org/purchase/5063648/\n\nDetails: https
- ://vidiotsfoundation.org/movies/cats-dont-dance/
+ es: 35mm Film\, Films for Everyone\, In the Eagle\n\nFeaturing six spectac
+ ular songs from the legendary Randy Newman\, Cats Don't Dance is a clever 
+ and delightful tribute to Hollywood's Golden Age\n\nTickets: https://vidio
+ tsfoundation.org/purchase/5063648/\n\nDetails: https://vidiotsfoundation.o
+ rg/movies/cats-dont-dance/
 END:VEVENT
 BEGIN:VEVENT
 UID:5063649@vidiotsfoundation.org
@@ -1811,6 +1847,23 @@ DESCRIPTION:Run time: 92 min | Format: Digital | Release year: 2000\n\nSeri
  y floor you all over again.\n\nTickets: https://vidiotsfoundation.org/purc
  hase/5090825/\n\nDetails: https://vidiotsfoundation.org/movies/beau-travai
  l/
+END:VEVENT
+BEGIN:VEVENT
+UID:5100611@vidiotsfoundation.org
+DTSTAMP:20270120T033000Z
+DTSTART;TZID=America/Los_Angeles:20270119T193000
+DTEND;TZID=America/Los_Angeles:20270119T210700
+SUMMARY:Clerks II
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5100611/
+DESCRIPTION:Run time: 97 min | Format: Digital | Rating: R\n\nSeries: Doors
+  Open at 6\, In the Eagle\, Special Guests in Attendance\n\nVidiots and Li
+ onsgate are excited to welcome filmmaker Kevin Smith for a special 20th An
+ niversary screening of Clerks II in celebration of the special new VHS and
+  4K Steelbook release of the film!\n\nTickets: https://vidiotsfoundation.o
+ rg/purchase/5100611/\n\nDetails: https://vidiotsfoundation.org/movies/cler
+ ks-ii/
 END:VEVENT
 BEGIN:VEVENT
 UID:5090837@vidiotsfoundation.org
@@ -1980,6 +2033,21 @@ DESCRIPTION:Run time: 83 min | Format: Digital | Release year: 1966\n\nSeri
  f Ingmar Bergman's astounding shape-shifting masterpiece.\n\nTickets: http
  s://vidiotsfoundation.org/purchase/5097514/\n\nDetails: https://vidiotsfou
  ndation.org/movies/persona/
+END:VEVENT
+BEGIN:VEVENT
+UID:5097581@vidiotsfoundation.org
+DTSTAMP:20270128T033000Z
+DTSTART;TZID=America/Los_Angeles:20270127T193000
+DTEND;TZID=America/Los_Angeles:20270127T212000
+SUMMARY:End of the Century: The Story of the Ramones
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5097581/
+DESCRIPTION:Run time: 110 min | Format: 4K Digital\n\nSeries: Doors Open at
+  6\, Groundbreaking Non-Fiction\, In the Eagle\n\nGet ready to rock with t
+ he brand new 4k restoration of this punk classic!\n\nTickets: https://vidi
+ otsfoundation.org/purchase/5097581/\n\nDetails: https://vidiotsfoundation.
+ org/movies/end-of-the-century-the-story-of-the-ramones/
 END:VEVENT
 BEGIN:VEVENT
 UID:5094839@vidiotsfoundation.org
