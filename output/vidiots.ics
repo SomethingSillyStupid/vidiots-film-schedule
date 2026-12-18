@@ -8,6 +8,60 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
+UID:5007536@vidiotsfoundation.org
+DTSTAMP:20261219T001500Z
+DTSTART;TZID=America/Los_Angeles:20261218T161500
+DTEND;TZID=America/Los_Angeles:20261218T183000
+SUMMARY:Godzilla Minus Zero
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007536/
+DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
+  the Monsters is about to invade our microcinema\, and the original Kaiju 
+ baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5007536/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/godzilla-minus-zero-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007535@vidiotsfoundation.org
+DTSTAMP:20261219T033000Z
+DTSTART;TZID=America/Los_Angeles:20261218T193000
+DTEND;TZID=America/Los_Angeles:20261218T210100
+SUMMARY:TheyDream
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007535/
+DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
+ es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
+ a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
+ the most heartfelt and imaginative documentaries of all time - William Cab
+ allero's wonderfully creative and moving TheyDream. Presented in a variety
+  of animation styles\, this mixed media gem examines the transformative na
+ ture of grief\, for the director\, his mother\, and other members of their
+  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
+ r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
+ December 14th\, 18th\, and 19th screenings!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5007535/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/theydream/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007533@vidiotsfoundation.org
+DTSTAMP:20261219T060000Z
+DTSTART;TZID=America/Los_Angeles:20261218T220000
+DTEND;TZID=America/Los_Angeles:20261218T231400
+SUMMARY:Orfeo
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007533/
+DESCRIPTION:Run time: 74 min | Format: Digital | Release year: 2025\n\nSeri
+ es: Additional Shows\, In the MUBI Microcinema\n\nHold onto your eyeballs\
+ , because our microcinema is heading into the jaw-dropping depths of the u
+ nderworld with this phenomenally creative phantasmagorical fantasy!\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5007533/\n\nDetails: https://
+ vidiotsfoundation.org/movies/orfeo/
+END:VEVENT
+BEGIN:VEVENT
 UID:4968912@vidiotsfoundation.org
 DTSTAMP:20261219T210000Z
 DTSTART;TZID=America/Los_Angeles:20261219T130000
@@ -28,6 +82,22 @@ DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 87 min | F
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:5043944@vidiotsfoundation.org
+DTSTAMP:20261219T211500Z
+DTSTART;TZID=America/Los_Angeles:20261219T131500
+DTEND;TZID=America/Los_Angeles:20261219T153000
+SUMMARY:Godzilla Minus Zero
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5043944/
+DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
+  the Monsters is about to invade our microcinema\, and the original Kaiju 
+ baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5043944/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/godzilla-minus-zero-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:4918300@vidiotsfoundation.org
 DTSTAMP:20261220T000000Z
 DTSTART;TZID=America/Los_Angeles:20261219T160000
@@ -41,6 +111,28 @@ DESCRIPTION:Run time: 93 min | Format: Digital | Rating: PG-13 | Release ye
   Kon's breathtaking anime marvel!\n\nTickets: https://vidiotsfoundation.or
  g/purchase/4918300/\n\nDetails: https://vidiotsfoundation.org/movies/tokyo
  -godfathers/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007708@vidiotsfoundation.org
+DTSTAMP:20261220T003000Z
+DTSTART;TZID=America/Los_Angeles:20261219T163000
+DTEND;TZID=America/Los_Angeles:20261219T180100
+SUMMARY:TheyDream
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007708/
+DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
+ es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
+ a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
+ the most heartfelt and imaginative documentaries of all time - William Cab
+ allero's wonderfully creative and moving TheyDream. Presented in a variety
+  of animation styles\, this mixed media gem examines the transformative na
+ ture of grief\, for the director\, his mother\, and other members of their
+  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
+ r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
+ December 14th\, 18th\, and 19th screenings!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5007708/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/theydream/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918303@vidiotsfoundation.org
@@ -57,6 +149,38 @@ DESCRIPTION:Run time: 104 min | Format: Digital | Rating: R\n\nSeries: In t
  utter blast on the big screen!\n\nTickets: https://vidiotsfoundation.org/p
  urchase/4918303/\n\nDetails: https://vidiotsfoundation.org/movies/married-
  to-the-mob/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007706@vidiotsfoundation.org
+DTSTAMP:20261220T032000Z
+DTSTART;TZID=America/Los_Angeles:20261219T192000
+DTEND;TZID=America/Los_Angeles:20261219T203400
+SUMMARY:Orfeo
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007706/
+DESCRIPTION:Run time: 74 min | Format: Digital | Release year: 2025\n\nSeri
+ es: Additional Shows\, In the MUBI Microcinema\n\nHold onto your eyeballs\
+ , because our microcinema is heading into the jaw-dropping depths of the u
+ nderworld with this phenomenally creative phantasmagorical fantasy!\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5007706/\n\nDetails: https://
+ vidiotsfoundation.org/movies/orfeo/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007705@vidiotsfoundation.org
+DTSTAMP:20261220T053000Z
+DTSTART;TZID=America/Los_Angeles:20261219T213000
+DTEND;TZID=America/Los_Angeles:20261219T224400
+SUMMARY:Orfeo
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007705/
+DESCRIPTION:Run time: 74 min | Format: Digital | Release year: 2025\n\nSeri
+ es: Additional Shows\, In the MUBI Microcinema\n\nHold onto your eyeballs\
+ , because our microcinema is heading into the jaw-dropping depths of the u
+ nderworld with this phenomenally creative phantasmagorical fantasy!\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5007705/\n\nDetails: https://
+ vidiotsfoundation.org/movies/orfeo/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918310@vidiotsfoundation.org
@@ -89,6 +213,22 @@ DESCRIPTION:Run time: 96 min | Format: Digital | Rating: All Ages\n\nSeries
  iracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
+UID:5043946@vidiotsfoundation.org
+DTSTAMP:20261220T210000Z
+DTSTART;TZID=America/Los_Angeles:20261220T130000
+DTEND;TZID=America/Los_Angeles:20261220T151500
+SUMMARY:Godzilla Minus Zero
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5043946/
+DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
+  the Monsters is about to invade our microcinema\, and the original Kaiju 
+ baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5043946/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/godzilla-minus-zero-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:4918312@vidiotsfoundation.org
 DTSTAMP:20261220T233000Z
 DTSTART;TZID=America/Los_Angeles:20261220T153000
@@ -102,6 +242,28 @@ DESCRIPTION:Run time: 142 min | Format: Digital | Rating: PG\n\nSeries: Fil
  magination for Steven Spielberg's magical tale of arrested development!\n\
  nTickets: https://vidiotsfoundation.org/purchase/4918312/\n\nDetails: http
  s://vidiotsfoundation.org/movies/hook/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007711@vidiotsfoundation.org
+DTSTAMP:20261221T003000Z
+DTSTART;TZID=America/Los_Angeles:20261220T163000
+DTEND;TZID=America/Los_Angeles:20261220T180100
+SUMMARY:TheyDream
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007711/
+DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
+ es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
+ a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
+ the most heartfelt and imaginative documentaries of all time - William Cab
+ allero's wonderfully creative and moving TheyDream. Presented in a variety
+  of animation styles\, this mixed media gem examines the transformative na
+ ture of grief\, for the director\, his mother\, and other members of their
+  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
+ r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
+ December 14th\, 18th\, and 19th screenings!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5007711/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/theydream/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918322@vidiotsfoundation.org
@@ -119,6 +281,38 @@ DESCRIPTION:Run time: 132 min | Format: Digital | Rating: PG\n\nSeries: In
  f gender\, tradition\, and forbidden romance.\n\nTickets: https://vidiotsf
  oundation.org/purchase/4918322/\n\nDetails: https://vidiotsfoundation.org/
  movies/yentl/
+END:VEVENT
+BEGIN:VEVENT
+UID:5007712@vidiotsfoundation.org
+DTSTAMP:20261221T033000Z
+DTSTART;TZID=America/Los_Angeles:20261220T193000
+DTEND;TZID=America/Los_Angeles:20261220T204400
+SUMMARY:Orfeo
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5007712/
+DESCRIPTION:Run time: 74 min | Format: Digital | Release year: 2025\n\nSeri
+ es: Additional Shows\, In the MUBI Microcinema\n\nHold onto your eyeballs\
+ , because our microcinema is heading into the jaw-dropping depths of the u
+ nderworld with this phenomenally creative phantasmagorical fantasy!\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5007712/\n\nDetails: https://
+ vidiotsfoundation.org/movies/orfeo/
+END:VEVENT
+BEGIN:VEVENT
+UID:5043948@vidiotsfoundation.org
+DTSTAMP:20261221T233000Z
+DTSTART;TZID=America/Los_Angeles:20261221T153000
+DTEND;TZID=America/Los_Angeles:20261221T174500
+SUMMARY:Godzilla Minus Zero
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5043948/
+DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
+  the Monsters is about to invade our microcinema\, and the original Kaiju 
+ baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5043948/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/godzilla-minus-zero-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918324@vidiotsfoundation.org
@@ -168,6 +362,22 @@ DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 102 min |
   Cher the love!\n\nTickets: https://vidiotsfoundation.org/purchase/4918326
  /\n\nDetails: https://vidiotsfoundation.org/movies/moonstruck/
 STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:5043958@vidiotsfoundation.org
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Los_Angeles:20261222T160000
+DTEND;TZID=America/Los_Angeles:20261222T181500
+SUMMARY:Godzilla Minus Zero
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5043958/
+DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
+  the Monsters is about to invade our microcinema\, and the original Kaiju 
+ baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5043958/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/godzilla-minus-zero-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918330@vidiotsfoundation.org
@@ -252,6 +462,22 @@ DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 97 min | F
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:5043967@vidiotsfoundation.org
+DTSTAMP:20261224T030000Z
+DTSTART;TZID=America/Los_Angeles:20261223T190000
+DTEND;TZID=America/Los_Angeles:20261223T211500
+SUMMARY:Godzilla Minus Zero
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5043967/
+DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
+  the Monsters is about to invade our microcinema\, and the original Kaiju 
+ baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5043967/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/godzilla-minus-zero-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:4918334@vidiotsfoundation.org
 DTSTAMP:20261224T033000Z
 DTSTART;TZID=America/Los_Angeles:20261223T193000
@@ -299,6 +525,22 @@ DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 89 min | F
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:5043986@vidiotsfoundation.org
+DTSTAMP:20261224T233000Z
+DTSTART;TZID=America/Los_Angeles:20261224T153000
+DTEND;TZID=America/Los_Angeles:20261224T174500
+SUMMARY:Godzilla Minus Zero
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5043986/
+DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
+  the Monsters is about to invade our microcinema\, and the original Kaiju 
+ baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5043986/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/godzilla-minus-zero-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:4918336@vidiotsfoundation.org
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Los_Angeles:20261224T160000
@@ -313,6 +555,22 @@ DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 132 min |
  n\nTickets: https://vidiotsfoundation.org/purchase/4918336/\n\nDetails: ht
  tps://vidiotsfoundation.org/movies/die-hard/
 STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:5043990@vidiotsfoundation.org
+DTSTAMP:20261225T234500Z
+DTSTART;TZID=America/Los_Angeles:20261225T154500
+DTEND;TZID=America/Los_Angeles:20261225T180000
+SUMMARY:Godzilla Minus Zero
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5043990/
+DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
+  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
+  the Monsters is about to invade our microcinema\, and the original Kaiju 
+ baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5043990/\n\nDetails: https://vidiotsfoundation.org/mo
+ vies/godzilla-minus-zero-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918337@vidiotsfoundation.org
@@ -1139,9 +1397,10 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/5063619/
 DESCRIPTION:Run time: 95 min | Format: Digital | Rating: PG\n\nSeries: Film
- s for Everyone\, In the Eagle\n\nMeet the little voices inside your head.\
- n\nTickets: https://vidiotsfoundation.org/purchase/5063619/\n\nDetails: ht
- tps://vidiotsfoundation.org/movies/inside-out/
+ s for Everyone\, In the Eagle\n\nGet in touch with your emotions with this
+  animated salute to all the feelings!\n\nTickets: https://vidiotsfoundatio
+ n.org/purchase/5063619/\n\nDetails: https://vidiotsfoundation.org/movies/i
+ nside-out/
 END:VEVENT
 BEGIN:VEVENT
 UID:5063620@vidiotsfoundation.org
@@ -1218,10 +1477,10 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/5090715/
 DESCRIPTION:Run time: 103 min | Format: 35mm Film | Rating: R\n\nSeries: 35
- mm Film\, In the Eagle\n\nPack your bags for a psychedelic trip like no ot
- her from the great Ken Russell!\n\nTickets: https://vidiotsfoundation.org/
- purchase/5090715/\n\nDetails: https://vidiotsfoundation.org/movies/altered
- -states/
+ mm Film\, In the Eagle\n\nPack your bags for the ultimate psychedelic trip
+  from the always audacious Ken Russell!\n\nTickets: https://vidiotsfoundat
+ ion.org/purchase/5090715/\n\nDetails: https://vidiotsfoundation.org/movies
+ /altered-states/
 END:VEVENT
 BEGIN:VEVENT
 UID:5071593@vidiotsfoundation.org
@@ -1251,9 +1510,11 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/5063633/
 DESCRIPTION:Run time: 73 min | Format: Digital | Rating: All Ages\n\nSeries
- : Films for Everyone\, In the Eagle\n\nThe Good\, The Bad and The Stinky.\
- n\nTickets: https://vidiotsfoundation.org/purchase/5063633/\n\nDetails: ht
- tps://vidiotsfoundation.org/movies/the-adventures-of-elmo-in-grouchland/
+ : Films for Everyone\, In the Eagle\n\nHow far would you go for the things
+  you love the most? Join everybody's favorite perennially infantilized mon
+ ster on an adventure to save his beloved blanky!\n\nTickets: https://vidio
+ tsfoundation.org/purchase/5063633/\n\nDetails: https://vidiotsfoundation.o
+ rg/movies/the-adventures-of-elmo-in-grouchland/
 END:VEVENT
 BEGIN:VEVENT
 UID:5071567@vidiotsfoundation.org
@@ -1334,6 +1595,21 @@ DESCRIPTION:Run time: 197 min | Format: Digital | Release year: 2026\n\nSer
  ema for Ryûsuke Hamaguchi's universally lauded masterpiece of humanity an
  d understanding.\n\nTickets: https://vidiotsfoundation.org/purchase/510055
  9/\n\nDetails: https://vidiotsfoundation.org/movies/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+UID:5100561@vidiotsfoundation.org
+DTSTAMP:20270113T023000Z
+DTSTART;TZID=America/Los_Angeles:20270112T183000
+DTEND;TZID=America/Los_Angeles:20270112T214700
+SUMMARY:All of a Sudden
+LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
+  CA 90041
+URL:https://vidiotsfoundation.org/purchase/5100561/
+DESCRIPTION:Run time: 197 min | Format: Digital | Release year: 2026\n\nSer
+ ies: Additional Shows\, In the MUBI Microcinema\n\nJoin us in the microcin
+ ema for Ryûsuke Hamaguchi's universally lauded masterpiece of humanity an
+ d understanding.\n\nTickets: https://vidiotsfoundation.org/purchase/510056
+ 1/\n\nDetails: https://vidiotsfoundation.org/movies/all-of-a-sudden/
 END:VEVENT
 BEGIN:VEVENT
 UID:5100563@vidiotsfoundation.org
@@ -1461,11 +1737,10 @@ LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
 URL:https://vidiotsfoundation.org/purchase/5063648/
 DESCRIPTION:Run time: 75 min | Format: 35mm Film | Rating: All Ages\n\nSeri
- es: 35mm Film\, Films for Everyone\, In the Eagle\n\nFeaturing six spectac
- ular songs from the legendary Randy Newman\, Cats Don't Dance is a clever 
- and delightful tribute to Hollywood's Golden Age\n\nTickets: https://vidio
- tsfoundation.org/purchase/5063648/\n\nDetails: https://vidiotsfoundation.o
- rg/movies/cats-dont-dance/
+ es: 35mm Film\, Films for Everyone\, In the Eagle\n\nFor a bunch of funny 
+ friends trying to break into show business... it's a jungle out there!\n\n
+ Tickets: https://vidiotsfoundation.org/purchase/5063648/\n\nDetails: https
+ ://vidiotsfoundation.org/movies/cats-dont-dance/
 END:VEVENT
 BEGIN:VEVENT
 UID:5063649@vidiotsfoundation.org
@@ -1543,6 +1818,22 @@ DESCRIPTION:Run time: 92 min | Format: Digital | Release year: 2000\n\nSeri
  y floor you all over again.\n\nTickets: https://vidiotsfoundation.org/purc
  hase/5090825/\n\nDetails: https://vidiotsfoundation.org/movies/beau-travai
  l/
+END:VEVENT
+BEGIN:VEVENT
+UID:5063536@vidiotsfoundation.org
+DTSTAMP:20270119T033000Z
+DTSTART;TZID=America/Los_Angeles:20270118T193000
+DTEND;TZID=America/Los_Angeles:20270118T220400
+SUMMARY:Jackie Brown on 35mm
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5063536/
+DESCRIPTION:Run time: 154 min | Format: 35mm Film | Rating: R\n\nSeries: 35
+ mm Film\, Doors Open at 6\, In the Eagle\n\nThe coolest woman in the world
+  - Pam notherf$%^ing Grier stars in this criminally cool caper from the on
+ e and only Quentin Tarantino.\n\nTickets: https://vidiotsfoundation.org/pu
+ rchase/5063536/\n\nDetails: https://vidiotsfoundation.org/movies/jackie-br
+ own/
 END:VEVENT
 BEGIN:VEVENT
 UID:5100611@vidiotsfoundation.org
@@ -1901,22 +2192,6 @@ DESCRIPTION:Run time: 95 min | Format: Digital | Rating: PG | Release year:
  d-japanese-language/
 END:VEVENT
 BEGIN:VEVENT
-UID:5007536@vidiotsfoundation.org
-DTSTAMP:20261219T001500Z
-DTSTART;TZID=America/Los_Angeles:20261218T161500
-DTEND;TZID=America/Los_Angeles:20261218T183000
-SUMMARY:Godzilla Minus Zero
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007536/
-DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
-  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
-  the Monsters is about to invade our microcinema\, and the original Kaiju 
- baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
- ndation.org/purchase/5007536/\n\nDetails: https://vidiotsfoundation.org/mo
- vies/godzilla-minus-zero-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:4918291@vidiotsfoundation.org
 DTSTAMP:20261219T030000Z
 DTSTART;TZID=America/Los_Angeles:20261218T190000
@@ -1929,28 +2204,6 @@ DESCRIPTION:Run time: 117 min | Format: Digital\n\nSeries: In the Eagle\, T
  eenTix LA\n\nJoin us all the way from Zamunda for one of the funniest movi
  es ever made!\n\nTickets: https://vidiotsfoundation.org/purchase/4918291/\
  n\nDetails: https://vidiotsfoundation.org/movies/coming-to-america/
-END:VEVENT
-BEGIN:VEVENT
-UID:5007535@vidiotsfoundation.org
-DTSTAMP:20261219T033000Z
-DTSTART;TZID=America/Los_Angeles:20261218T193000
-DTEND;TZID=America/Los_Angeles:20261218T210100
-SUMMARY:TheyDream
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007535/
-DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
- es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
- a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
- the most heartfelt and imaginative documentaries of all time - William Cab
- allero's wonderfully creative and moving TheyDream. Presented in a variety
-  of animation styles\, this mixed media gem examines the transformative na
- ture of grief\, for the director\, his mother\, and other members of their
-  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
- r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
- December 14th\, 18th\, and 19th screenings!\n\nTickets: https://vidiotsfou
- ndation.org/purchase/5007535/\n\nDetails: https://vidiotsfoundation.org/mo
- vies/theydream/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918292@vidiotsfoundation.org
@@ -1966,21 +2219,5 @@ DESCRIPTION:Run time: 135 min | Format: Digital | Rating: PG-13\n\nSeries:
  in us for a big and loud screening of Rent .\n\nTickets: https://vidiotsfo
  undation.org/purchase/4918292/\n\nDetails: https://vidiotsfoundation.org/m
  ovies/rent/
-END:VEVENT
-BEGIN:VEVENT
-UID:5007533@vidiotsfoundation.org
-DTSTAMP:20261219T060000Z
-DTSTART;TZID=America/Los_Angeles:20261218T220000
-DTEND;TZID=America/Los_Angeles:20261218T231400
-SUMMARY:Orfeo
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007533/
-DESCRIPTION:Run time: 74 min | Format: Digital | Release year: 2025\n\nSeri
- es: Additional Shows\, In the MUBI Microcinema\n\nHold onto your eyeballs\
- , because our microcinema is heading into the jaw-dropping depths of the u
- nderworld with this phenomenally creative phantasmagorical fantasy!\n\nTic
- kets: https://vidiotsfoundation.org/purchase/5007533/\n\nDetails: https://
- vidiotsfoundation.org/movies/orfeo/
 END:VEVENT
 END:VCALENDAR
