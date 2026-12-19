@@ -8,80 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:5007536@vidiotsfoundation.org
-DTSTAMP:20261219T001500Z
-DTSTART;TZID=America/Los_Angeles:20261218T161500
-DTEND;TZID=America/Los_Angeles:20261218T183000
-SUMMARY:Godzilla Minus Zero
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007536/
-DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
-  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
-  the Monsters is about to invade our microcinema\, and the original Kaiju 
- baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
- ndation.org/purchase/5007536/\n\nDetails: https://vidiotsfoundation.org/mo
- vies/godzilla-minus-zero-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:5007535@vidiotsfoundation.org
-DTSTAMP:20261219T033000Z
-DTSTART;TZID=America/Los_Angeles:20261218T193000
-DTEND;TZID=America/Los_Angeles:20261218T210100
-SUMMARY:TheyDream
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007535/
-DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
- es: Additional Shows\, Groundbreaking Non-Fiction\, In the MUBI Microcinem
- a\, Special Guests in Attendance\n\nJoin us in the microcinema for one of 
- the most heartfelt and imaginative documentaries of all time - William Cab
- allero's wonderfully creative and moving TheyDream. Presented in a variety
-  of animation styles\, this mixed media gem examines the transformative na
- ture of grief\, for the director\, his mother\, and other members of their
-  tight knit Puerto Rican family in Fayetteville\, North Carolina.\nDirecto
- r William D. Caballero and producer Erin Ploss-Campoamor in person at the 
- December 14th\, 18th\, and 19th screenings!\n\nTickets: https://vidiotsfou
- ndation.org/purchase/5007535/\n\nDetails: https://vidiotsfoundation.org/mo
- vies/theydream/
-END:VEVENT
-BEGIN:VEVENT
-UID:5007533@vidiotsfoundation.org
-DTSTAMP:20261219T060000Z
-DTSTART;TZID=America/Los_Angeles:20261218T220000
-DTEND;TZID=America/Los_Angeles:20261218T231400
-SUMMARY:Orfeo
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5007533/
-DESCRIPTION:Run time: 74 min | Format: Digital | Release year: 2025\n\nSeri
- es: Additional Shows\, In the MUBI Microcinema\n\nHold onto your eyeballs\
- , because our microcinema is heading into the jaw-dropping depths of the u
- nderworld with this phenomenally creative phantasmagorical fantasy!\n\nTic
- kets: https://vidiotsfoundation.org/purchase/5007533/\n\nDetails: https://
- vidiotsfoundation.org/movies/orfeo/
-END:VEVENT
-BEGIN:VEVENT
-UID:4968912@vidiotsfoundation.org
-DTSTAMP:20261219T210000Z
-DTSTART;TZID=America/Los_Angeles:20261219T130000
-DTEND;TZID=America/Los_Angeles:20261219T142700
-SUMMARY:Emmet Otter’s Jug-band Christmas + Pee-wee’s Playhouse Christma
- s Special
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4968912/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 87 min | F
- ormat: Digital | Rating: All Ages\n\nSeries: Films for Everyone\, In the E
- agle\n\nBring your little ones\, or your adult besties\, for a delightful 
- double feature of epic holiday proportions when Vidiots lights up our scre
- en with two of the most enchanting holiday specials of all time!\nSpecial 
- Discounted Tickets!\n\nTickets: https://vidiotsfoundation.org/purchase/496
- 8912/\n\nDetails: https://vidiotsfoundation.org/movies/emmet-otters-jugban
- d-christmas-pee-wees-playhouse-christmas-special/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:5043944@vidiotsfoundation.org
 DTSTAMP:20261219T211500Z
 DTSTART;TZID=America/Los_Angeles:20261219T131500
@@ -96,21 +22,6 @@ DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
  baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
  ndation.org/purchase/5043944/\n\nDetails: https://vidiotsfoundation.org/mo
  vies/godzilla-minus-zero-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:4918300@vidiotsfoundation.org
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=America/Los_Angeles:20261219T160000
-DTEND;TZID=America/Los_Angeles:20261219T173300
-SUMMARY:Tokyo Godfathers
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918300/
-DESCRIPTION:Run time: 93 min | Format: Digital | Rating: PG-13 | Release ye
- ar: 2003\n\nSeries: In the Eagle\n\nGet in the holiday spirit with Satoshi
-  Kon's breathtaking anime marvel!\n\nTickets: https://vidiotsfoundation.or
- g/purchase/4918300/\n\nDetails: https://vidiotsfoundation.org/movies/tokyo
- -godfathers/
 END:VEVENT
 BEGIN:VEVENT
 UID:5007708@vidiotsfoundation.org
@@ -133,22 +44,6 @@ DESCRIPTION:Run time: 91 min | Format: Digital | Release year: 2026\n\nSeri
  December 14th\, 18th\, and 19th screenings!\n\nTickets: https://vidiotsfou
  ndation.org/purchase/5007708/\n\nDetails: https://vidiotsfoundation.org/mo
  vies/theydream/
-END:VEVENT
-BEGIN:VEVENT
-UID:4918303@vidiotsfoundation.org
-DTSTAMP:20261220T030000Z
-DTSTART;TZID=America/Los_Angeles:20261219T190000
-DTEND;TZID=America/Los_Angeles:20261219T204400
-SUMMARY:Married to the Mob
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918303/
-DESCRIPTION:Run time: 104 min | Format: Digital | Rating: R\n\nSeries: In t
- he Eagle\n\nWith a dynamite cast\, iconic 80s fashion\, and Demme's deligh
- tful direction\, you will never have more fun with the mafia than in this 
- utter blast on the big screen!\n\nTickets: https://vidiotsfoundation.org/p
- urchase/4918303/\n\nDetails: https://vidiotsfoundation.org/movies/married-
- to-the-mob/
 END:VEVENT
 BEGIN:VEVENT
 UID:5007706@vidiotsfoundation.org
@@ -181,21 +76,6 @@ DESCRIPTION:Run time: 74 min | Format: Digital | Release year: 2025\n\nSeri
  nderworld with this phenomenally creative phantasmagorical fantasy!\n\nTic
  kets: https://vidiotsfoundation.org/purchase/5007705/\n\nDetails: https://
  vidiotsfoundation.org/movies/orfeo/
-END:VEVENT
-BEGIN:VEVENT
-UID:4918310@vidiotsfoundation.org
-DTSTAMP:20261220T054500Z
-DTSTART;TZID=America/Los_Angeles:20261219T214500
-DTEND;TZID=America/Los_Angeles:20261219T231700
-SUMMARY:Phantom of the Paradise
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918310/
-DESCRIPTION:Run time: 92 min | Format: Digital | Rating: PG\n\nSeries: In t
- he Eagle\n\nBrian De Palma joins forces with songwriting superstar Paul Wi
- lliams for one hell of a Faustian rock opera!\n\nTickets: https://vidiotsf
- oundation.org/purchase/4918310/\n\nDetails: https://vidiotsfoundation.org/
- movies/phantom-of-the-paradise/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918311@vidiotsfoundation.org
@@ -2223,49 +2103,69 @@ DESCRIPTION:Series: In the Eagle\, Live Show\n\nJoin us for a mind-blowing
  events/interstellar-sound-immersion-a-sci-fi-sound-bath/
 END:VEVENT
 BEGIN:VEVENT
-UID:4918290@vidiotsfoundation.org
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=America/Los_Angeles:20261218T160000
-DTEND;TZID=America/Los_Angeles:20261218T173500
-SUMMARY:Nausicaä of the Valley of the Wind (Japanese Language)
+UID:4968912@vidiotsfoundation.org
+DTSTAMP:20261219T210000Z
+DTSTART;TZID=America/Los_Angeles:20261219T130000
+DTEND;TZID=America/Los_Angeles:20261219T142700
+SUMMARY:Emmet Otter’s Jug-band Christmas + Pee-wee’s Playhouse Christma
+ s Special
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918290/
-DESCRIPTION:Run time: 95 min | Format: Digital | Rating: PG | Release year:
-  1984\n\nSeries: In the Eagle\n\nFrom visionary animation master Hayao Miy
- azaki\, comes this epic masterpiece of sweeping scope and grandeur that re
- mains one of the most breathtaking and exhilarating animated films of all 
- time.\n\nTickets: https://vidiotsfoundation.org/purchase/4918290/\n\nDetai
- ls: https://vidiotsfoundation.org/movies/nausicaa-of-the-valley-of-the-win
- d-japanese-language/
+URL:https://vidiotsfoundation.org/purchase/4968912/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 87 min | F
+ ormat: Digital | Rating: All Ages\n\nSeries: Films for Everyone\, In the E
+ agle\n\nBring your little ones\, or your adult besties\, for a delightful 
+ double feature of epic holiday proportions when Vidiots lights up our scre
+ en with two of the most enchanting holiday specials of all time!\nSpecial 
+ Discounted Tickets!\n\nTickets: https://vidiotsfoundation.org/purchase/496
+ 8912/\n\nDetails: https://vidiotsfoundation.org/movies/emmet-otters-jugban
+ d-christmas-pee-wees-playhouse-christmas-special/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:4918291@vidiotsfoundation.org
-DTSTAMP:20261219T030000Z
-DTSTART;TZID=America/Los_Angeles:20261218T190000
-DTEND;TZID=America/Los_Angeles:20261218T205700
-SUMMARY:Coming to America
+UID:4918300@vidiotsfoundation.org
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Los_Angeles:20261219T160000
+DTEND;TZID=America/Los_Angeles:20261219T173300
+SUMMARY:Tokyo Godfathers
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918291/
-DESCRIPTION:Run time: 117 min | Format: Digital\n\nSeries: In the Eagle\, T
- eenTix LA\n\nJoin us all the way from Zamunda for one of the funniest movi
- es ever made!\n\nTickets: https://vidiotsfoundation.org/purchase/4918291/\
- n\nDetails: https://vidiotsfoundation.org/movies/coming-to-america/
+URL:https://vidiotsfoundation.org/purchase/4918300/
+DESCRIPTION:Run time: 93 min | Format: Digital | Rating: PG-13 | Release ye
+ ar: 2003\n\nSeries: In the Eagle\n\nGet in the holiday spirit with Satoshi
+  Kon's breathtaking anime marvel!\n\nTickets: https://vidiotsfoundation.or
+ g/purchase/4918300/\n\nDetails: https://vidiotsfoundation.org/movies/tokyo
+ -godfathers/
 END:VEVENT
 BEGIN:VEVENT
-UID:4918292@vidiotsfoundation.org
-DTSTAMP:20261219T054500Z
-DTSTART;TZID=America/Los_Angeles:20261218T214500
-DTEND;TZID=America/Los_Angeles:20261219T000000
-SUMMARY:Rent
+UID:4918303@vidiotsfoundation.org
+DTSTAMP:20261220T030000Z
+DTSTART;TZID=America/Los_Angeles:20261219T190000
+DTEND;TZID=America/Los_Angeles:20261219T204400
+SUMMARY:Married to the Mob
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918292/
-DESCRIPTION:Run time: 135 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\, What the Friday?!?\n\nEmbrace your inner theater kid and jo
- in us for a big and loud screening of Rent .\n\nTickets: https://vidiotsfo
- undation.org/purchase/4918292/\n\nDetails: https://vidiotsfoundation.org/m
- ovies/rent/
+URL:https://vidiotsfoundation.org/purchase/4918303/
+DESCRIPTION:Run time: 104 min | Format: Digital | Rating: R\n\nSeries: In t
+ he Eagle\n\nWith a dynamite cast\, iconic 80s fashion\, and Demme's deligh
+ tful direction\, you will never have more fun with the mafia than in this 
+ utter blast on the big screen!\n\nTickets: https://vidiotsfoundation.org/p
+ urchase/4918303/\n\nDetails: https://vidiotsfoundation.org/movies/married-
+ to-the-mob/
+END:VEVENT
+BEGIN:VEVENT
+UID:4918310@vidiotsfoundation.org
+DTSTAMP:20261220T054500Z
+DTSTART;TZID=America/Los_Angeles:20261219T214500
+DTEND;TZID=America/Los_Angeles:20261219T231700
+SUMMARY:Phantom of the Paradise
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/4918310/
+DESCRIPTION:Run time: 92 min | Format: Digital | Rating: PG\n\nSeries: In t
+ he Eagle\n\nBrian De Palma joins forces with songwriting superstar Paul Wi
+ lliams for one hell of a Faustian rock opera!\n\nTickets: https://vidiotsf
+ oundation.org/purchase/4918310/\n\nDetails: https://vidiotsfoundation.org/
+ movies/phantom-of-the-paradise/
 END:VEVENT
 END:VCALENDAR
