@@ -1338,6 +1338,22 @@ DESCRIPTION:Run time: 142 min | Format: Digital | Release year: 2026\n\nSer
  diotsfoundation.org/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
+UID:5104319@vidiotsfoundation.org
+DTSTAMP:20270106T033000Z
+DTSTART;TZID=America/Los_Angeles:20270105T193000
+DTEND;TZID=America/Los_Angeles:20270105T212100
+SUMMARY:Blow-Up
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5104319/
+DESCRIPTION:Run time: 111 min | Format: Digital\n\nSeries: Doors Open at 6\
+ , In the Eagle\n\nMichelangelo Antonioni's classic international thriller 
+ of fashion\, photography\, and murder is as chic and stunning as it is fil
+ led with intrigue and mystery and continues to be one of the most breathta
+ king films of all time.\n\nTickets: https://vidiotsfoundation.org/purchase
+ /5104319/\n\nDetails: https://vidiotsfoundation.org/movies/blow-up/
+END:VEVENT
+BEGIN:VEVENT
 UID:5094297@vidiotsfoundation.org
 DTSTAMP:20270108T000000Z
 DTSTART;TZID=America/Los_Angeles:20270107T160000
@@ -1759,6 +1775,23 @@ DESCRIPTION:Run time: 110 min | Format: Digital | Release year: 1939\n\nSer
   https://vidiotsfoundation.org/movies/the-rules-of-the-game/
 END:VEVENT
 BEGIN:VEVENT
+UID:5066201@vidiotsfoundation.org
+DTSTAMP:20270117T030000Z
+DTSTART;TZID=America/Los_Angeles:20270116T190000
+DTEND;TZID=America/Los_Angeles:20270116T205400
+SUMMARY:Road House
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5066201/
+DESCRIPTION:Run time: 114 min\n\nSeries: In the Eagle\n\nIt's got ass-kicki
+ ng\, love-making\, tai chi\, philosophy\, explosions\, a stellar cast\, an
+ d an underdog story for the ages - in short\, it's got it ALL. There is on
+ ly one Road House\, and we saved you a seat at the bar!\nWith an intro by 
+ Vidiot extraordinaire Jen Yamato!\n\nTickets: https://vidiotsfoundation.or
+ g/purchase/5066201/\n\nDetails: https://vidiotsfoundation.org/movies/road-
+ house/
+END:VEVENT
+BEGIN:VEVENT
 UID:5090819@vidiotsfoundation.org
 DTSTAMP:20270117T054500Z
 DTSTART;TZID=America/Los_Angeles:20270116T214500
@@ -2173,6 +2206,21 @@ DESCRIPTION:Run time: 107 min | Format: Digital\n\nSeries: In the Eagle\n\n
  Eat\, drink and try not to kill each other!\n\nTickets: https://vidiotsfou
  ndation.org/purchase/5094837/\n\nDetails: https://vidiotsfoundation.org/mo
  vies/the-trip-2011/
+END:VEVENT
+BEGIN:VEVENT
+UID:5105101@vidiotsfoundation.org
+DTSTAMP:20270204T033000Z
+DTSTART;TZID=America/Los_Angeles:20270203T193000
+DTEND;TZID=America/Los_Angeles:20270203T213000
+SUMMARY:Interstellar Sound Immersion – A Sci-Fi Sound Bath
+LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
+ , CA 90041
+URL:https://vidiotsfoundation.org/purchase/5105101/
+DESCRIPTION:Series: In the Eagle\, Live Show\n\nJoin us for a mind-blowing 
+ sonic adventure into a universe of immersive sound with cosmic composers S
+ tephen James Taylor and Chuck Jonkey!\n\nTickets: https://vidiotsfoundatio
+ n.org/purchase/5105101/\n\nDetails: https://vidiotsfoundation.org/special_
+ events/interstellar-sound-immersion-a-sci-fi-sound-bath/
 END:VEVENT
 BEGIN:VEVENT
 UID:4918290@vidiotsfoundation.org
