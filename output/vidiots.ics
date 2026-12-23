@@ -8,39 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:5043958@vidiotsfoundation.org
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/Los_Angeles:20261222T160000
-DTEND;TZID=America/Los_Angeles:20261222T181500
-SUMMARY:Godzilla Minus Zero
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5043958/
-DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
-  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
-  the Monsters is about to invade our microcinema\, and the original Kaiju 
- baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
- ndation.org/purchase/5043958/\n\nDetails: https://vidiotsfoundation.org/mo
- vies/godzilla-minus-zero-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:5043957@vidiotsfoundation.org
-DTSTAMP:20261223T031500Z
-DTSTART;TZID=America/Los_Angeles:20261222T191500
-DTEND;TZID=America/Los_Angeles:20261222T211700
-SUMMARY:Club Kid
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5043957/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 122 min | 
- Format: Digital | Rating: R\n\nSeries: Additional Shows\, In the MUBI Micr
- ocinema\n\nThe hottest club in the city is our microcinema as we bring you
-  Jordan Firstman's joyously queer triumph to cure your holiday blues!\n\nT
- ickets: https://vidiotsfoundation.org/purchase/5043957/\n\nDetails: https:
- //vidiotsfoundation.org/movies/club-kid/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:5043966@vidiotsfoundation.org
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=America/Los_Angeles:20261223T160000
@@ -58,23 +25,6 @@ DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 122 min |
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:4918332@vidiotsfoundation.org
-DTSTAMP:20261224T003000Z
-DTSTART;TZID=America/Los_Angeles:20261223T163000
-DTEND;TZID=America/Los_Angeles:20261223T180700
-SUMMARY:Elf
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918332/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 97 min | F
- ormat: Digital | Rating: PG\n\nSeries: Films for Everyone\, In the Eagle\n
- \nBring the whole family (or your fellow elves) to Vidiots to revel in the
-  magic of this classic with a crowd!\n\nTickets: https://vidiotsfoundation
- .org/purchase/4918332/\n\nDetails: https://vidiotsfoundation.org/movies/el
- f/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:5043967@vidiotsfoundation.org
 DTSTAMP:20261224T030000Z
 DTSTART;TZID=America/Los_Angeles:20261223T190000
@@ -89,21 +39,6 @@ DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
  baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
  ndation.org/purchase/5043967/\n\nDetails: https://vidiotsfoundation.org/mo
  vies/godzilla-minus-zero-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:4918334@vidiotsfoundation.org
-DTSTAMP:20261224T033000Z
-DTSTART;TZID=America/Los_Angeles:20261223T193000
-DTEND;TZID=America/Los_Angeles:20261223T210800
-SUMMARY:Female Trouble on 35mm
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918334/
-DESCRIPTION:Run time: 98 min | Format: 35mm Film | Rating: NC-17\n\nSeries:
-  35mm Film\, In the Eagle\n\nBust out those cha-cha heels\, prep that eyel
- iner\, and get ready for John Waters' filthy holiday classic of delightful
-  depravity!\n\nTickets: https://vidiotsfoundation.org/purchase/4918334/\n\
- nDetails: https://vidiotsfoundation.org/movies/female-trouble/
 END:VEVENT
 BEGIN:VEVENT
 UID:5043989@vidiotsfoundation.org
@@ -1843,36 +1778,35 @@ DESCRIPTION:Series: In the Eagle\, Live Show\n\nJoin us for a mind-blowing
  events/interstellar-sound-immersion-a-sci-fi-sound-bath/
 END:VEVENT
 BEGIN:VEVENT
-UID:4918330@vidiotsfoundation.org
-DTSTAMP:20261223T003000Z
-DTSTART;TZID=America/Los_Angeles:20261222T163000
-DTEND;TZID=America/Los_Angeles:20261222T180400
-SUMMARY:Moonrise Kingdom
+UID:4918332@vidiotsfoundation.org
+DTSTAMP:20261224T003000Z
+DTSTART;TZID=America/Los_Angeles:20261223T163000
+DTEND;TZID=America/Los_Angeles:20261223T180700
+SUMMARY:Elf
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918330/
-DESCRIPTION:Run time: 94 min | Format: Digital | Rating: PG-13\n\nSeries: I
- n the Eagle\n\nPut on your coonskin cap\, grab your portable record player
- \, and get ready to run away with Wes Anderson's delightfully designed dar
- ling Moonrise Kingdom .\n\nTickets: https://vidiotsfoundation.org/purchase
- /4918330/\n\nDetails: https://vidiotsfoundation.org/movies/moonrise-kingdo
- m/
+URL:https://vidiotsfoundation.org/purchase/4918332/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 97 min | F
+ ormat: Digital | Rating: PG\n\nSeries: Films for Everyone\, In the Eagle\n
+ \nBring the whole family (or your fellow elves) to Vidiots to revel in the
+  magic of this classic with a crowd!\n\nTickets: https://vidiotsfoundation
+ .org/purchase/4918332/\n\nDetails: https://vidiotsfoundation.org/movies/el
+ f/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:4918327@vidiotsfoundation.org
-DTSTAMP:20261223T033000Z
-DTSTART;TZID=America/Los_Angeles:20261222T193000
-DTEND;TZID=America/Los_Angeles:20261222T215300
-SUMMARY:Brazil
+UID:4918334@vidiotsfoundation.org
+DTSTAMP:20261224T033000Z
+DTSTART;TZID=America/Los_Angeles:20261223T193000
+DTEND;TZID=America/Los_Angeles:20261223T210800
+SUMMARY:Female Trouble on 35mm
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918327/
-DESCRIPTION:Run time: 143 min | Format: 4K Digital | Rating: R\n\nSeries: I
- n the Eagle\n\nOne of the most wildly surreal and inventive science fictio
- n films ever\, Terry Gilliam's mind-blowing Brazil paints a bleak dystopia
- n portrait of bureaucracy\, police overreach\, and terrorism suffused with
-  astonishing visuals and absurd humor.\nNew 4K Restoration of the Director
- 's Cut\n\nTickets: https://vidiotsfoundation.org/purchase/4918327/\n\nDeta
- ils: https://vidiotsfoundation.org/movies/brazil/
+URL:https://vidiotsfoundation.org/purchase/4918334/
+DESCRIPTION:Run time: 98 min | Format: 35mm Film | Rating: NC-17\n\nSeries:
+  35mm Film\, In the Eagle\n\nBust out those cha-cha heels\, prep that eyel
+ iner\, and get ready for John Waters' filthy holiday classic of delightful
+  depravity!\n\nTickets: https://vidiotsfoundation.org/purchase/4918334/\n\
+ nDetails: https://vidiotsfoundation.org/movies/female-trouble/
 END:VEVENT
 END:VCALENDAR
