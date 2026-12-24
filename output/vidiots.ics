@@ -8,39 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:5043966@vidiotsfoundation.org
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=America/Los_Angeles:20261223T160000
-DTEND;TZID=America/Los_Angeles:20261223T180200
-SUMMARY:Club Kid
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5043966/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 122 min | 
- Format: Digital | Rating: R\n\nSeries: Additional Shows\, In the MUBI Micr
- ocinema\n\nThe hottest club in the city is our microcinema as we bring you
-  Jordan Firstman's joyously queer triumph to cure your holiday blues!\n\nT
- ickets: https://vidiotsfoundation.org/purchase/5043966/\n\nDetails: https:
- //vidiotsfoundation.org/movies/club-kid/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:5043967@vidiotsfoundation.org
-DTSTAMP:20261224T030000Z
-DTSTART;TZID=America/Los_Angeles:20261223T190000
-DTEND;TZID=America/Los_Angeles:20261223T211500
-SUMMARY:Godzilla Minus Zero
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5043967/
-DESCRIPTION:Run time: 135 min | Format: Digital | Rating: R | Release year:
-  2026\n\nSeries: Additional Shows\, In the MUBI Microcinema\n\nThe King of
-  the Monsters is about to invade our microcinema\, and the original Kaiju 
- baddie is ready for an onslaught of action!\n\nTickets: https://vidiotsfou
- ndation.org/purchase/5043967/\n\nDetails: https://vidiotsfoundation.org/mo
- vies/godzilla-minus-zero-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:5043989@vidiotsfoundation.org
 DTSTAMP:20261224T203000Z
 DTSTART;TZID=America/Los_Angeles:20261224T123000
@@ -54,23 +21,6 @@ DESCRIPTION:Run time: 122 min | Format: Digital | Rating: R\n\nSeries: Addi
  our microcinema as we bring you Jordan Firstman's joyously queer triumph t
  o cure your holiday blues!\n\nTickets: https://vidiotsfoundation.org/purch
  ase/5043989/\n\nDetails: https://vidiotsfoundation.org/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:4918335@vidiotsfoundation.org
-DTSTAMP:20261224T210000Z
-DTSTART;TZID=America/Los_Angeles:20261224T130000
-DTEND;TZID=America/Los_Angeles:20261224T142900
-SUMMARY:The Muppet Christmas Carol
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918335/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 89 min | F
- ormat: Digital | Rating: All Ages\n\nSeries: Films for Everyone\, In the E
- agle\, Remembering Sir Michael Caine\n\nLearn the true meaning of Christma
- s - with Puppets!\n\nTickets: https://vidiotsfoundation.org/purchase/49183
- 35/\n\nDetails: https://vidiotsfoundation.org/movies/the-muppet-christmas-
- carol/
-STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:5043986@vidiotsfoundation.org
@@ -1779,35 +1729,20 @@ DESCRIPTION:Series: In the Eagle\, Live Show\n\nJoin us for a mind-blowing
  events/interstellar-sound-immersion-a-sci-fi-sound-bath/
 END:VEVENT
 BEGIN:VEVENT
-UID:4918332@vidiotsfoundation.org
-DTSTAMP:20261224T003000Z
-DTSTART;TZID=America/Los_Angeles:20261223T163000
-DTEND;TZID=America/Los_Angeles:20261223T180700
-SUMMARY:Elf
+UID:4918335@vidiotsfoundation.org
+DTSTAMP:20261224T210000Z
+DTSTART;TZID=America/Los_Angeles:20261224T130000
+DTEND;TZID=America/Los_Angeles:20261224T142900
+SUMMARY:The Muppet Christmas Carol
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918332/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 97 min | F
- ormat: Digital | Rating: PG\n\nSeries: Films for Everyone\, In the Eagle\n
- \nBring the whole family (or your fellow elves) to Vidiots to revel in the
-  magic of this classic with a crowd!\n\nTickets: https://vidiotsfoundation
- .org/purchase/4918332/\n\nDetails: https://vidiotsfoundation.org/movies/el
- f/
+URL:https://vidiotsfoundation.org/purchase/4918335/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 89 min | F
+ ormat: Digital | Rating: All Ages\n\nSeries: Films for Everyone\, In the E
+ agle\, Remembering Sir Michael Caine\n\nLearn the true meaning of Christma
+ s - with Puppets!\n\nTickets: https://vidiotsfoundation.org/purchase/49183
+ 35/\n\nDetails: https://vidiotsfoundation.org/movies/the-muppet-christmas-
+ carol/
 STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4918334@vidiotsfoundation.org
-DTSTAMP:20261224T033000Z
-DTSTART;TZID=America/Los_Angeles:20261223T193000
-DTEND;TZID=America/Los_Angeles:20261223T210800
-SUMMARY:Female Trouble on 35mm
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918334/
-DESCRIPTION:Run time: 98 min | Format: 35mm Film | Rating: NC-17\n\nSeries:
-  35mm Film\, In the Eagle\n\nBust out those cha-cha heels\, prep that eyel
- iner\, and get ready for John Waters' filthy holiday classic of delightful
-  depravity!\n\nTickets: https://vidiotsfoundation.org/purchase/4918334/\n\
- nDetails: https://vidiotsfoundation.org/movies/female-trouble/
 END:VEVENT
 END:VCALENDAR
