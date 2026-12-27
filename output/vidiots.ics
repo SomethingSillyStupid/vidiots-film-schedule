@@ -8,112 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4914089@vidiotsfoundation.org
-DTSTAMP:20261226T224500Z
-DTSTART;TZID=America/Los_Angeles:20261226T144500
-DTEND;TZID=America/Los_Angeles:20261226T165000
-SUMMARY:The Apartment
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4914089/
-DESCRIPTION:Run time: 125 min | Format: Digital\n\nSeries: In the Eagle\, S
- pecial Guests in Attendance\, TeenTix LA\n\nJoin us for this adorably roma
- ntic classic from Billy Wilder!\nWith a special introduction from Vidiots 
- Founding Member\, writer/producer Jaclyn Moore!\n\nTickets: https://vidiot
- sfoundation.org/purchase/4914089/\n\nDetails: https://vidiotsfoundation.or
- g/movies/the-apartment/
-END:VEVENT
-BEGIN:VEVENT
-UID:5044021@vidiotsfoundation.org
-DTSTAMP:20261227T054500Z
-DTSTART;TZID=America/Los_Angeles:20261226T214500
-DTEND;TZID=America/Los_Angeles:20261226T234700
-SUMMARY:Club Kid
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5044021/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 122 min | 
- Format: Digital | Rating: R\n\nSeries: Additional Shows\, In the MUBI Micr
- ocinema\n\nThe hottest club in the city is our microcinema as we bring you
-  Jordan Firstman's joyously queer triumph to cure your holiday blues!\n\nT
- ickets: https://vidiotsfoundation.org/purchase/5044021/\n\nDetails: https:
- //vidiotsfoundation.org/movies/club-kid/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4918347@vidiotsfoundation.org
-DTSTAMP:20261227T200000Z
-DTSTART;TZID=America/Los_Angeles:20261227T120000
-DTEND;TZID=America/Los_Angeles:20261227T145900
-SUMMARY:The Lord of the Rings: The Fellowship of the Ring
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918347/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 179 min | 
- Format: Digital | Rating: PG-13\n\nSeries: In the Eagle\n\nVidiots is fina
- lly bringing you the full day of hobbits and elves and masterful fantasy y
- ou've been asking for with an entire day of Peter Jackson's original epic 
- Lord of the Rings trilogy! Start off this magical day with the enchanting 
- first installment - The Fellowship of the Ring!\nJoin us for all three and
-  show the Box Office your tickets for a free prize\, special reserved seat
- ing\, and a chance to win some magical Vidiots merch!\n\nTickets: https://
- vidiotsfoundation.org/purchase/4918347/\n\nDetails: https://vidiotsfoundat
- ion.org/movies/the-lord-of-the-rings-the-fellowship-of-the-ring/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:5044047@vidiotsfoundation.org
-DTSTAMP:20261227T210000Z
-DTSTART;TZID=America/Los_Angeles:20261227T130000
-DTEND;TZID=America/Los_Angeles:20261227T150200
-SUMMARY:Club Kid
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5044047/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 122 min | 
- Format: Digital | Rating: R\n\nSeries: Additional Shows\, In the MUBI Micr
- ocinema\n\nThe hottest club in the city is our microcinema as we bring you
-  Jordan Firstman's joyously queer triumph to cure your holiday blues!\n\nT
- ickets: https://vidiotsfoundation.org/purchase/5044047/\n\nDetails: https:
- //vidiotsfoundation.org/movies/club-kid/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4918348@vidiotsfoundation.org
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Los_Angeles:20261227T160000
-DTEND;TZID=America/Los_Angeles:20261227T185900
-SUMMARY:The Lord of the Rings: The Two Towers
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918348/
-DESCRIPTION:Run time: 179 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\n\nVidiots is finally bringing you the full day of hobbits\, 
- wizards\, elves\, and masterful fantasy you've been asking for with an ent
- ire day of Peter Jackson's original epic Lord of the Rings trilogy! Contin
- ue on the magical journey with The Two Towers!\nJoin us for all three and 
- show the Box Office your tickets for a free prize\, special reserved seati
- ng\, and a chance to win some magical Vidiots merch!\n\nTickets: https://v
- idiotsfoundation.org/purchase/4918348/\n\nDetails: https://vidiotsfoundati
- on.org/movies/the-lord-of-the-rings-the-two-towers/
-END:VEVENT
-BEGIN:VEVENT
-UID:4918349@vidiotsfoundation.org
-DTSTAMP:20261228T034500Z
-DTSTART;TZID=America/Los_Angeles:20261227T194500
-DTEND;TZID=America/Los_Angeles:20261227T230600
-SUMMARY:The Lord of the Rings: The Return of the King
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918349/
-DESCRIPTION:Run time: 201 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\n\nThe journey ends.\nJoin us for all three and show the Box 
- Office your tickets for a free prize\, special reserved seating\, and a ch
- ance to win some magical Vidiots merch!\n\nTickets: https://vidiotsfoundat
- ion.org/purchase/4918349/\n\nDetails: https://vidiotsfoundation.org/movies
- /the-lord-of-the-rings-the-return-of-the-king/
-END:VEVENT
-BEGIN:VEVENT
 UID:4933226@vidiotsfoundation.org
 DTSTAMP:20261229T000000Z
 DTSTART;TZID=America/Los_Angeles:20261228T160000
@@ -1358,85 +1252,76 @@ DESCRIPTION:Series: In the Eagle\, Live Show\n\nJoin us for a mind-blowing
  events/interstellar-sound-immersion-a-sci-fi-sound-bath/
 END:VEVENT
 BEGIN:VEVENT
-UID:4914090@vidiotsfoundation.org
-DTSTAMP:20261226T200000Z
-DTSTART;TZID=America/Los_Angeles:20261226T120000
-DTEND;TZID=America/Los_Angeles:20261226T131500
-SUMMARY:Alice in Wonderland
+UID:4918347@vidiotsfoundation.org
+DTSTAMP:20261227T200000Z
+DTSTART;TZID=America/Los_Angeles:20261227T120000
+DTEND;TZID=America/Los_Angeles:20261227T145900
+SUMMARY:The Lord of the Rings: The Fellowship of the Ring
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4914090/
-DESCRIPTION:Run time: 75 min | Format: Digital | Rating: All Ages\n\nSeries
- : Films for Everyone\, In the Eagle\, TeenTix LA\n\nWe're all mad here!\n\
- nTickets: https://vidiotsfoundation.org/purchase/4914090/\n\nDetails: http
- s://vidiotsfoundation.org/movies/alice-in-wonderland/
-END:VEVENT
-BEGIN:VEVENT
-UID:5044012@vidiotsfoundation.org
-DTSTAMP:20261226T210000Z
-DTSTART;TZID=America/Los_Angeles:20261226T130000
-DTEND;TZID=America/Los_Angeles:20261226T141000
-SUMMARY:CatVideoFest 2026
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5044012/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 70 min | F
- ormat: Digital | Rating: All Ages\n\nSeries: Additional Shows\, Films for 
- Everyone\, In the MUBI Microcinema\n\nOur fuzzy overlords return to the bi
- g screen! There's no cure for the holiday blues like hundreds of kitties!\
- n\nTickets: https://vidiotsfoundation.org/purchase/5044012/\n\nDetails: ht
- tps://vidiotsfoundation.org/movies/catvideofest-2026/
+URL:https://vidiotsfoundation.org/purchase/4918347/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 179 min | 
+ Format: Digital | Rating: PG-13\n\nSeries: In the Eagle\n\nVidiots is fina
+ lly bringing you the full day of hobbits and elves and masterful fantasy y
+ ou've been asking for with an entire day of Peter Jackson's original epic 
+ Lord of the Rings trilogy! Start off this magical day with the enchanting 
+ first installment - The Fellowship of the Ring!\nJoin us for all three and
+  show the Box Office your tickets for a free prize\, special reserved seat
+ ing\, and a chance to win some magical Vidiots merch!\n\nTickets: https://
+ vidiotsfoundation.org/purchase/4918347/\n\nDetails: https://vidiotsfoundat
+ ion.org/movies/the-lord-of-the-rings-the-fellowship-of-the-ring/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:5044013@vidiotsfoundation.org
-DTSTAMP:20261227T000000Z
-DTSTART;TZID=America/Los_Angeles:20261226T160000
-DTEND;TZID=America/Los_Angeles:20261226T173700
-SUMMARY:The Friend’s House is Here
+UID:5044047@vidiotsfoundation.org
+DTSTAMP:20261227T210000Z
+DTSTART;TZID=America/Los_Angeles:20261227T130000
+DTEND;TZID=America/Los_Angeles:20261227T150200
+SUMMARY:Club Kid
 LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
   CA 90041
-URL:https://vidiotsfoundation.org/purchase/5044013/
-DESCRIPTION:Run time: 97 min | Format: Digital | Release year: 2026\n\nSeri
- es: Additional Shows\, In the MUBI Microcinema\n\nShot covertly but far re
- moved from familiar portrayals of Iran\, directors Maryam Ataei and Hossei
- n Keshavarz blur the boundaries between theatrical performance and lived e
- xperience\, crafting a luminous portrait of sisterhood where art becomes i
- nseparable from life and even the smallest creative choices can become act
- s of resistance.\n\nTickets: https://vidiotsfoundation.org/purchase/504401
- 3/\n\nDetails: https://vidiotsfoundation.org/movies/the-friends-house-is-h
- ere/
+URL:https://vidiotsfoundation.org/purchase/5044047/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 122 min | 
+ Format: Digital | Rating: R\n\nSeries: Additional Shows\, In the MUBI Micr
+ ocinema\n\nThe hottest club in the city is our microcinema as we bring you
+  Jordan Firstman's joyously queer triumph to cure your holiday blues!\n\nT
+ ickets: https://vidiotsfoundation.org/purchase/5044047/\n\nDetails: https:
+ //vidiotsfoundation.org/movies/club-kid/
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:4914076@vidiotsfoundation.org
-DTSTAMP:20261227T020000Z
-DTSTART;TZID=America/Los_Angeles:20261226T180000
-DTEND;TZID=America/Los_Angeles:20261226T204300
-SUMMARY:New York\, New York
+UID:4918348@vidiotsfoundation.org
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/Los_Angeles:20261227T160000
+DTEND;TZID=America/Los_Angeles:20261227T185900
+SUMMARY:The Lord of the Rings: The Two Towers
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4914076/
-DESCRIPTION:Run time: 163 min | Format: Digital | Rating: PG\n\nSeries: In 
- the Eagle\n\nGet ready for Martin Scorsese to bring you a little razzle da
- zzle over the holidays with this dazzling musical extravaganza starring a 
- magnetic Liza Minnelli and Robert De Niro.\n\nTickets: https://vidiotsfoun
- dation.org/purchase/4914076/\n\nDetails: https://vidiotsfoundation.org/mov
- ies/new-york-new-york/
+URL:https://vidiotsfoundation.org/purchase/4918348/
+DESCRIPTION:Run time: 179 min | Format: Digital | Rating: PG-13\n\nSeries: 
+ In the Eagle\n\nVidiots is finally bringing you the full day of hobbits\, 
+ wizards\, elves\, and masterful fantasy you've been asking for with an ent
+ ire day of Peter Jackson's original epic Lord of the Rings trilogy! Contin
+ ue on the magical journey with The Two Towers!\nJoin us for all three and 
+ show the Box Office your tickets for a free prize\, special reserved seati
+ ng\, and a chance to win some magical Vidiots merch!\n\nTickets: https://v
+ idiotsfoundation.org/purchase/4918348/\n\nDetails: https://vidiotsfoundati
+ on.org/movies/the-lord-of-the-rings-the-two-towers/
 END:VEVENT
 BEGIN:VEVENT
-UID:4914078@vidiotsfoundation.org
-DTSTAMP:20261227T053000Z
-DTSTART;TZID=America/Los_Angeles:20261226T213000
-DTEND;TZID=America/Los_Angeles:20261227T000800
-SUMMARY:Vidiots Hornyfest – Lust\, Caution
+UID:4918349@vidiotsfoundation.org
+DTSTAMP:20261228T034500Z
+DTSTART;TZID=America/Los_Angeles:20261227T194500
+DTEND;TZID=America/Los_Angeles:20261227T230600
+SUMMARY:The Lord of the Rings: The Return of the King
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4914078/
-DESCRIPTION:Run time: 158 min | Format: Digital | Rating: NC-17 | Release y
- ear: 2007\n\nSeries: In the Eagle\, Vidiots Hornyfest\n\nAn exquisitely to
- rturous romance amidst the backdrop of occupied Shanghai\, Ang Lee's breat
- htaking film of passion and politics will leave you swooning.\n\nTickets: 
- https://vidiotsfoundation.org/purchase/4914078/\n\nDetails: https://vidiot
- sfoundation.org/movies/lust-caution/
+URL:https://vidiotsfoundation.org/purchase/4918349/
+DESCRIPTION:Run time: 201 min | Format: Digital | Rating: PG-13\n\nSeries: 
+ In the Eagle\n\nThe journey ends.\nJoin us for all three and show the Box 
+ Office your tickets for a free prize\, special reserved seating\, and a ch
+ ance to win some magical Vidiots merch!\n\nTickets: https://vidiotsfoundat
+ ion.org/purchase/4918349/\n\nDetails: https://vidiotsfoundation.org/movies
+ /the-lord-of-the-rings-the-return-of-the-king/
 END:VEVENT
 END:VCALENDAR
