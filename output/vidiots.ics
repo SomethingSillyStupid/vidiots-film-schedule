@@ -8,36 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4933226@vidiotsfoundation.org
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=America/Los_Angeles:20261228T160000
-DTEND;TZID=America/Los_Angeles:20261228T182300
-SUMMARY:The Chronicles of Narnia: The Lion\, the Witch and the Wardrobe
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4933226/
-DESCRIPTION:Run time: 143 min | Format: Digital | Rating: PG\n\nSeries: Fil
- ms for Everyone\, In the Eagle\, TeenTix LA\n\nFollow Vidiots through the 
- wardrobe for this fantastical and lush adaptation of the beloved C.S. Lewi
- s novel!\n\nTickets: https://vidiotsfoundation.org/purchase/4933226/\n\nDe
- tails: https://vidiotsfoundation.org/movies/the-chronicles-of-narnia-the-l
- ion-the-witch-and-the-wardrobe/
-END:VEVENT
-BEGIN:VEVENT
-UID:4933227@vidiotsfoundation.org
-DTSTAMP:20261229T033000Z
-DTSTART;TZID=America/Los_Angeles:20261228T193000
-DTEND;TZID=America/Los_Angeles:20261228T214200
-SUMMARY:Vidiots Hornyfest – Call Me by Your Name
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4933227/
-DESCRIPTION:Run time: 132 min | Format: Digital | Rating: R\n\nSeries: Door
- s Open at 6\, In the Eagle\, Vidiots Hornyfest\n\nSummer 1983. Somewhere i
- n Northern Italy.\n\nTickets: https://vidiotsfoundation.org/purchase/49332
- 27/\n\nDetails: https://vidiotsfoundation.org/movies/call-me-by-your-name/
-END:VEVENT
-BEGIN:VEVENT
 UID:4933256@vidiotsfoundation.org
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=America/Los_Angeles:20261229T160000
@@ -1253,76 +1223,33 @@ DESCRIPTION:Series: In the Eagle\, Live Show\n\nJoin us for a mind-blowing
  events/interstellar-sound-immersion-a-sci-fi-sound-bath/
 END:VEVENT
 BEGIN:VEVENT
-UID:4918347@vidiotsfoundation.org
-DTSTAMP:20261227T200000Z
-DTSTART;TZID=America/Los_Angeles:20261227T120000
-DTEND;TZID=America/Los_Angeles:20261227T145900
-SUMMARY:The Lord of the Rings: The Fellowship of the Ring
+UID:4933226@vidiotsfoundation.org
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=America/Los_Angeles:20261228T160000
+DTEND;TZID=America/Los_Angeles:20261228T182300
+SUMMARY:The Chronicles of Narnia: The Lion\, the Witch and the Wardrobe
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918347/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 179 min | 
- Format: Digital | Rating: PG-13\n\nSeries: In the Eagle\n\nVidiots is fina
- lly bringing you the full day of hobbits and elves and masterful fantasy y
- ou've been asking for with an entire day of Peter Jackson's original epic 
- Lord of the Rings trilogy! Start off this magical day with the enchanting 
- first installment - The Fellowship of the Ring!\nJoin us for all three and
-  show the Box Office your tickets for a free prize\, special reserved seat
- ing\, and a chance to win some magical Vidiots merch!\n\nTickets: https://
- vidiotsfoundation.org/purchase/4918347/\n\nDetails: https://vidiotsfoundat
- ion.org/movies/the-lord-of-the-rings-the-fellowship-of-the-ring/
-STATUS:TENTATIVE
+URL:https://vidiotsfoundation.org/purchase/4933226/
+DESCRIPTION:Run time: 143 min | Format: Digital | Rating: PG\n\nSeries: Fil
+ ms for Everyone\, In the Eagle\, TeenTix LA\n\nFollow Vidiots through the 
+ wardrobe for this fantastical and lush adaptation of the beloved C.S. Lewi
+ s novel!\n\nTickets: https://vidiotsfoundation.org/purchase/4933226/\n\nDe
+ tails: https://vidiotsfoundation.org/movies/the-chronicles-of-narnia-the-l
+ ion-the-witch-and-the-wardrobe/
 END:VEVENT
 BEGIN:VEVENT
-UID:5044047@vidiotsfoundation.org
-DTSTAMP:20261227T210000Z
-DTSTART;TZID=America/Los_Angeles:20261227T130000
-DTEND;TZID=America/Los_Angeles:20261227T150200
-SUMMARY:Club Kid
-LOCATION:MUBI Microcinema at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\,
-  CA 90041
-URL:https://vidiotsfoundation.org/purchase/5044047/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 122 min | 
- Format: Digital | Rating: R\n\nSeries: Additional Shows\, In the MUBI Micr
- ocinema\n\nThe hottest club in the city is our microcinema as we bring you
-  Jordan Firstman's joyously queer triumph to cure your holiday blues!\n\nT
- ickets: https://vidiotsfoundation.org/purchase/5044047/\n\nDetails: https:
- //vidiotsfoundation.org/movies/club-kid/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4918348@vidiotsfoundation.org
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Los_Angeles:20261227T160000
-DTEND;TZID=America/Los_Angeles:20261227T185900
-SUMMARY:The Lord of the Rings: The Two Towers
+UID:4933227@vidiotsfoundation.org
+DTSTAMP:20261229T033000Z
+DTSTART;TZID=America/Los_Angeles:20261228T193000
+DTEND;TZID=America/Los_Angeles:20261228T214200
+SUMMARY:Vidiots Hornyfest – Call Me by Your Name
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918348/
-DESCRIPTION:Run time: 179 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\n\nVidiots is finally bringing you the full day of hobbits\, 
- wizards\, elves\, and masterful fantasy you've been asking for with an ent
- ire day of Peter Jackson's original epic Lord of the Rings trilogy! Contin
- ue on the magical journey with The Two Towers!\nJoin us for all three and 
- show the Box Office your tickets for a free prize\, special reserved seati
- ng\, and a chance to win some magical Vidiots merch!\n\nTickets: https://v
- idiotsfoundation.org/purchase/4918348/\n\nDetails: https://vidiotsfoundati
- on.org/movies/the-lord-of-the-rings-the-two-towers/
-END:VEVENT
-BEGIN:VEVENT
-UID:4918349@vidiotsfoundation.org
-DTSTAMP:20261228T034500Z
-DTSTART;TZID=America/Los_Angeles:20261227T194500
-DTEND;TZID=America/Los_Angeles:20261227T230600
-SUMMARY:The Lord of the Rings: The Return of the King
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4918349/
-DESCRIPTION:Run time: 201 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\n\nThe journey ends.\nJoin us for all three and show the Box 
- Office your tickets for a free prize\, special reserved seating\, and a ch
- ance to win some magical Vidiots merch!\n\nTickets: https://vidiotsfoundat
- ion.org/purchase/4918349/\n\nDetails: https://vidiotsfoundation.org/movies
- /the-lord-of-the-rings-the-return-of-the-king/
+URL:https://vidiotsfoundation.org/purchase/4933227/
+DESCRIPTION:Run time: 132 min | Format: Digital | Rating: R\n\nSeries: Door
+ s Open at 6\, In the Eagle\, Vidiots Hornyfest\n\nSummer 1983. Somewhere i
+ n Northern Italy.\n\nTickets: https://vidiotsfoundation.org/purchase/49332
+ 27/\n\nDetails: https://vidiotsfoundation.org/movies/call-me-by-your-name/
 END:VEVENT
 END:VCALENDAR
