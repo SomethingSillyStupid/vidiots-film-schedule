@@ -8,42 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Film screenings from https://vidiotsfoundation.org/coming-soon
  /
 BEGIN:VEVENT
-UID:4933284@vidiotsfoundation.org
-DTSTAMP:20261231T003000Z
-DTSTART;TZID=America/Los_Angeles:20261230T163000
-DTEND;TZID=America/Los_Angeles:20261230T180600
-SUMMARY:When Harry Met Sally…
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4933284/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 96 min | F
- ormat: Digital | Rating: R\n\nSeries: In the Eagle\, Remembering Rob Reine
- r\n\nCome for the ham sandwich orgasm and stay for the New Year's Eve conf
- ession of true love\, and all the hilarity\, romance\, and Carrie Fisher m
- oments in between!\n\nTickets: https://vidiotsfoundation.org/purchase/4933
- 284/\n\nDetails: https://vidiotsfoundation.org/movies/when-harry-met-sally
- /
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:4933285@vidiotsfoundation.org
-DTSTAMP:20261231T033000Z
-DTSTART;TZID=America/Los_Angeles:20261230T193000
-DTEND;TZID=America/Los_Angeles:20261230T214000
-SUMMARY:Phantom Thread
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4933285/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 130 min | 
- Format: Digital\n\nSeries: Doors Open at 6\, In the Eagle\n\nAn exquisite 
- feast of sumptuous set and (Oscar-winning) costume pieces and astounding p
- erformances from Daniel Day-Lewis and Vicky Krieps\, this torturous romanc
- e is a marvel for the senses.\n\nTickets: https://vidiotsfoundation.org/pu
- rchase/4933285/\n\nDetails: https://vidiotsfoundation.org/movies/phantom-t
- hread/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:4933287@vidiotsfoundation.org
 DTSTAMP:20261231T220000Z
 DTSTART;TZID=America/Los_Angeles:20261231T140000
@@ -1195,35 +1159,39 @@ DESCRIPTION:Series: In the Eagle\, Live Show\n\nJoin us for a mind-blowing
  events/interstellar-sound-immersion-a-sci-fi-sound-bath/
 END:VEVENT
 BEGIN:VEVENT
-UID:4933256@vidiotsfoundation.org
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/Los_Angeles:20261229T160000
-DTEND;TZID=America/Los_Angeles:20261229T180700
-SUMMARY:Ocean’s Eleven (1960)
+UID:4933284@vidiotsfoundation.org
+DTSTAMP:20261231T003000Z
+DTSTART;TZID=America/Los_Angeles:20261230T163000
+DTEND;TZID=America/Los_Angeles:20261230T180600
+SUMMARY:When Harry Met Sally…
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4933256/
-DESCRIPTION:Run time: 127 min | Format: Digital\n\nSeries: In the Eagle\, T
- eenTix LA\n\nGet ready to steal all of Las Vegas with the original Rat Pac
- k in this genre-defining hep cat heist movie!\n\nTickets: https://vidiotsf
- oundation.org/purchase/4933256/\n\nDetails: https://vidiotsfoundation.org/
- movies/oceans-eleven-1960/
+URL:https://vidiotsfoundation.org/purchase/4933284/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 96 min | F
+ ormat: Digital | Rating: R\n\nSeries: In the Eagle\, Remembering Rob Reine
+ r\n\nCome for the ham sandwich orgasm and stay for the New Year's Eve conf
+ ession of true love\, and all the hilarity\, romance\, and Carrie Fisher m
+ oments in between!\n\nTickets: https://vidiotsfoundation.org/purchase/4933
+ 284/\n\nDetails: https://vidiotsfoundation.org/movies/when-harry-met-sally
+ /
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:4942966@vidiotsfoundation.org
-DTSTAMP:20261230T033000Z
-DTSTART;TZID=America/Los_Angeles:20261229T193000
-DTEND;TZID=America/Los_Angeles:20261229T212100
-SUMMARY:Star Trek: First Contact
+UID:4933285@vidiotsfoundation.org
+DTSTAMP:20261231T033000Z
+DTSTART;TZID=America/Los_Angeles:20261230T193000
+DTEND;TZID=America/Los_Angeles:20261230T214000
+SUMMARY:Phantom Thread
 LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
  , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4942966/
-DESCRIPTION:Run time: 111 min | Format: Digital | Rating: PG-13\n\nSeries: 
- In the Eagle\, Remembering Sir Patrick Stewart\n\nBeam yourself to the sta
- rship Vidiots for an adventure into the final frontier with the crew of th
- e intergalactic Enterprise.\nRemembering our beloved interstellar captain\
- , Sir Patrick Stewart!\n\nTickets: https://vidiotsfoundation.org/purchase/
- 4942966/\n\nDetails: https://vidiotsfoundation.org/movies/star-trek-first-
- contact/
+URL:https://vidiotsfoundation.org/purchase/4933285/
+DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 130 min | 
+ Format: Digital\n\nSeries: Doors Open at 6\, In the Eagle\n\nAn exquisite 
+ feast of sumptuous set and (Oscar-winning) costume pieces and astounding p
+ erformances from Daniel Day-Lewis and Vicky Krieps\, this torturous romanc
+ e is a marvel for the senses.\n\nTickets: https://vidiotsfoundation.org/pu
+ rchase/4933285/\n\nDetails: https://vidiotsfoundation.org/movies/phantom-t
+ hread/
+STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
