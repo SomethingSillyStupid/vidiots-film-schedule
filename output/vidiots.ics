@@ -1148,20 +1148,4 @@ DESCRIPTION:Series: In the Eagle\, Live Show\n\nJoin us for a mind-blowing
  n.org/purchase/5105101/\n\nDetails: https://vidiotsfoundation.org/special_
  events/interstellar-sound-immersion-a-sci-fi-sound-bath/
 END:VEVENT
-BEGIN:VEVENT
-UID:4933287@vidiotsfoundation.org
-DTSTAMP:20261231T220000Z
-DTSTART;TZID=America/Los_Angeles:20261231T140000
-DTEND;TZID=America/Los_Angeles:20261231T155000
-SUMMARY:Sunset Boulevard
-LOCATION:The Eagle Theatre at Vidiots\, 4884 Eagle Rock Blvd\, Los Angeles\
- , CA 90041
-URL:https://vidiotsfoundation.org/purchase/4933287/
-DESCRIPTION:Online tickets are sold out or limited.\n\nRun time: 110 min | 
- Format: Digital\n\nSeries: In the Eagle\n\nDon your turban and cigarette h
- older and spend your New Year's Eve with Vidiots and Norma Desmond!\n\nTic
- kets: https://vidiotsfoundation.org/purchase/4933287/\n\nDetails: https://
- vidiotsfoundation.org/movies/sunset-boulevard/
-STATUS:TENTATIVE
-END:VEVENT
 END:VCALENDAR
